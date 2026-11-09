@@ -1,0 +1,3270 @@
+Date: Mon, 9 Nov 2026 02:37:07 +0000 (UTC)
+Message-ID: <1741540922.1389.1794191827958@f801050d66eb>
+Subject: Exported From Confluence
+MIME-Version: 1.0
+Content-Type: multipart/related; 
+	boundary="----=_Part_1388_1146571588.1794191827957"
+
+------=_Part_1388_1146571588.1794191827957
+Content-Type: text/html; charset=UTF-8
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/exported.html
+
+<html xmlns:o=3D'urn:schemas-microsoft-com:office:office'
+      xmlns:w=3D'urn:schemas-microsoft-com:office:word'
+      xmlns:v=3D'urn:schemas-microsoft-com:vml'
+      xmlns=3D'urn:w3-org-ns:HTML'>
+<head>
+    <meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8=
+">
+    <title>02.08.02.08 =D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=
+=B5 =D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8 =D0=B8 =D0=BF=D0=B5=D1=80=D0=B5=D1=
+=85=D0=BE=D0=B4=D1=8B</title>
+    <!--[if gte mso 9]>
+    <xml>
+        <o:OfficeDocumentSettings>
+            <o:TargetScreenSize>1024x640</o:TargetScreenSize>
+            <o:PixelsPerInch>72</o:PixelsPerInch>
+            <o:AllowPNG/>
+        </o:OfficeDocumentSettings>
+        <w:WordDocument>
+            <w:View>Print</w:View>
+            <w:Zoom>90</w:Zoom>
+            <w:DoNotOptimizeForBrowser/>
+        </w:WordDocument>
+    </xml>
+    <![endif]-->
+    <style>
+                <!--
+        @page Section1 {
+            size: 8.5in 11.0in;
+            margin: 1.0in;
+            mso-header-margin: .5in;
+            mso-footer-margin: .5in;
+            mso-paper-source: 0;
+        }
+
+        table {
+            border: solid 1px;
+            border-collapse: collapse;
+        }
+
+        table td, table th {
+            border: solid 1px;
+            padding: 5px;
+        }
+
+        td {
+            page-break-inside: avoid;
+        }
+
+        tr {
+            page-break-after: avoid;
+        }
+
+        div.Section1 {
+            page: Section1;
+        }
+
+        /* Confluence print stylesheet. Common to all themes for print medi=
+a */
+/* Full of !important until we improve batching for print CSS */
+
+@media print {
+    #main {
+        padding-bottom: 1em !important; /* The default padding of 6em is to=
+o much for printouts */
+    }
+
+    body {
+        font-family: Arial, Helvetica, FreeSans, sans-serif;
+        font-size: 10pt;
+        line-height: 1.2;
+    }
+
+    body, #full-height-container, #main, #page, #content, .has-personal-sid=
+ebar #content {
+        background: var(--ds-surface, #fff) !important;
+        color: var(--ds-text, #000) !important;
+        border: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    a, a:link, a:visited, a:focus, a:hover, a:active {
+        color: var(--ds-link-pressed, #000);
+    }
+
+    #content h1,
+    #content h2,
+    #content h3,
+    #content h4,
+    #content h5,
+    #content h6 {
+        font-family: Arial, Helvetica, FreeSans, sans-serif;
+        page-break-after: avoid;
+    }
+
+    pre {
+        font-family: Monaco, "Courier New", monospace;
+    }
+
+    #header,
+    .aui-header-inner,
+    #navigation,
+    #sidebar,
+    .sidebar,
+    #personal-info-sidebar,
+    .ia-fixed-sidebar,
+    .page-actions,
+    .navmenu,
+    .ajs-menu-bar,
+    .noprint,
+    .inline-control-link,
+    .inline-control-link a,
+    a.show-labels-editor,
+    .global-comment-actions,
+    .comment-actions,
+    .quick-comment-container,
+    #addcomment {
+        display: none !important;
+    }
+
+    /* CONF-28544 cannot print multiple pages in IE */
+    #splitter-content {
+        position: relative !important;
+    }
+
+    .comment .date::before {
+        content: none !important; /* remove middot for print view */
+    }
+
+    h1.pagetitle img {
+        height: auto;
+        width: auto;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    #footer {
+        position: relative !important; /* CONF-17506 Place the footer at en=
+d of the content */
+        margin: 0;
+        padding: 0;
+        background: none;
+        clear: both;
+    }
+
+    #poweredby {
+        border-top: none;
+        background: none;
+    }
+
+    #poweredby li.print-only {
+        display: list-item;
+        font-style: italic;
+    }
+
+    #poweredby li.noprint {
+        display: none;
+    }
+
+    /* no width controls in print */
+    .wiki-content .table-wrap,
+    .wiki-content p,
+    .panel .codeContent,
+    .panel .codeContent pre,
+    .image-wrap {
+        overflow: visible !important;
+    }
+
+    /* TODO - should this work? */
+    #children-section,
+    #comments-section .comment,
+    #comments-section .comment .comment-body,
+    #comments-section .comment .comment-content,
+    #comments-section .comment p {
+        page-break-inside: avoid;
+    }
+
+    #page-children a {
+        text-decoration: none;
+    }
+
+    /**
+     hide twixies
+
+     the specificity here is a hack because print styles
+     are getting loaded before the base styles. */
+    #comments-section.pageSection .section-header,
+    #comments-section.pageSection .section-title,
+    #children-section.pageSection .section-header,
+    #children-section.pageSection .section-title,
+    .children-show-hide {
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    .children-show-hide.icon {
+        display: none;
+    }
+
+    /* personal sidebar */
+    .has-personal-sidebar #content {
+        margin-right: 0px;
+    }
+
+    .has-personal-sidebar #content .pageSection {
+        margin-right: 0px;
+    }
+
+    .no-print, .no-print * {
+        display: none !important;
+    }
+}
+-->
+    </style>
+</head>
+<body>
+    <h1>02.08.02.08 =D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5 =
+=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8 =D0=B8 =D0=BF=D0=B5=D1=80=D0=B5=D1=85=
+=D0=BE=D0=B4=D1=8B</h1>
+    <div class=3D"Section1">
+        <h1 id=3D"id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=
+=D1=8B=D0=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=
+=B5=D1=85=D0=BE=D0=B4=D1=8B-/*<![CDATA[*/div.rbtoc1794191827914{padding:0px=
+;}div.rbtoc1794191827914ul{margin-left:0px;}div.rbtoc1794191827914li{margin=
+-left:0px;padding-left:0px;}/*]]>*/#id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=
+=D1=83=D1=81=D0=BD=D1=8B=D0=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=
+=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B-=D0=9F=D0=B5=D1=80=D0=B5=D1=
+=85=D0=BE=D0=B4=D1=8B#id-02.08.0">
+<style type=3D"text/css">/*<![CDATA[*/
+div.rbtoc1794191827914 {padding: 0px;}
+div.rbtoc1794191827914 ul {margin-left: 0px;}
+div.rbtoc1794191827914 li {margin-left: 0px;padding-left: 0px;}
+
+/*]]>*/</style>
+<div class=3D"toc-macro rbtoc1794191827914">
+<ul class=3D"toc-indentation">
+<li><a href=3D"#id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=
+=8B=D0=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=
+=D1=85=D0=BE=D0=B4=D1=8B-"></a>
+<ul class=3D"toc-indentation">
+<li><a href=3D"#id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=
+=8B=D0=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=
+=D1=85=D0=BE=D0=B4=D1=8B-=D0=9F=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B">=
+=D0=9F=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B</a>
+<ul class=3D"toc-indentation">
+<li><a href=3D"#id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=
+=8B=D0=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=
+=D1=85=D0=BE=D0=B4=D1=8B-=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=
+=D0=B5=D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B=D0=B4=D0=BB=D1=8F=D1=
+=81=D1=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B8&quot;=D0=9F=D1=80=D0=BE=D1=86=
+=D0=B5=D1=81=D1=81&quot;(&quot;=D0=9C=D0=B0=D1=80=D1=88=D1=80=D1=83=D1=82&q=
+uot;)">=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5 =D0=BF=D0=B5=
+=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B =D0=B4=D0=BB=D1=8F =D1=81=D1=83=D1=89=
+=D0=BD=D0=BE=D1=81=D1=82=D0=B8 "=D0=9F=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81"=
+ ("=D0=9C=D0=B0=D1=80=D1=88=D1=80=D1=83=D1=82")</a></li>
+<li><a href=3D"#id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=
+=8B=D0=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=
+=D1=85=D0=BE=D0=B4=D1=8B-=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=
+=D0=B5=D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B=D0=B4=D0=BB=D1=8F=D1=
+=81=D1=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B8&quot;=D0=AD=D1=82=D0=B0=D0=BF=
+&quot;(=D0=A2=D0=B8=D0=BF=D1=8D=D1=82=D0=B0=D0=BF=D0=B0&quot;=D0=A1=D0=BE=
+=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5&quot;)">=D0=A1=
+=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5 =D0=BF=D0=B5=D1=80=D0=B5=
+=D1=85=D0=BE=D0=B4=D1=8B =D0=B4=D0=BB=D1=8F =D1=81=D1=83=D1=89=D0=BD=D0=BE=
+=D1=81=D1=82=D0=B8 "=D0=AD=D1=82=D0=B0=D0=BF" (=D0=A2=D0=B8=D0=BF =D1=8D=D1=
+=82=D0=B0=D0=BF=D0=B0 "=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=
+=B0=D0=BD=D0=B8=D0=B5")</a></li>
+<li><a href=3D"#id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=
+=8B=D0=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=
+=D1=85=D0=BE=D0=B4=D1=8B-=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=
+=D0=B5=D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B=D0=B4=D0=BB=D1=8F=D1=
+=81=D1=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B8&quot;=D0=AD=D1=82=D0=B0=D0=BF=
+&quot;(=D0=A2=D0=B8=D0=BF=D1=8D=D1=82=D0=B0=D0=BF=D0=B0&quot;=D0=92=D1=85=
+=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9=D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=
+=8C&quot;)">=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5 =D0=BF=
+=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B =D0=B4=D0=BB=D1=8F =D1=81=D1=83=
+=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B8 "=D0=AD=D1=82=D0=B0=D0=BF" (=D0=A2=D0=
+=B8=D0=BF =D1=8D=D1=82=D0=B0=D0=BF=D0=B0 "=D0=92=D1=85=D0=BE=D0=B4=D0=BD=D0=
+=BE=D0=B9 =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C")</a></li>
+<li><a href=3D"#id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=
+=8B=D0=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=
+=D1=85=D0=BE=D0=B4=D1=8B-=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=
+=D0=B5=D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B=D0=B4=D0=BB=D1=8F=D1=
+=81=D1=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B8&quot;=D0=AD=D1=82=D0=B0=D0=BF=
+&quot;(=D0=A2=D0=B8=D0=BF=D1=8D=D1=82=D0=B0=D0=BF=D0=B0&quot;=D0=9F=D0=BE=
+=D0=B4=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=B5&quot;)">=D0=A1=D1=82=D0=B0=
+=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5 =D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=
+=D0=B4=D1=8B =D0=B4=D0=BB=D1=8F =D1=81=D1=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=
+=D0=B8 "=D0=AD=D1=82=D0=B0=D0=BF" (=D0=A2=D0=B8=D0=BF =D1=8D=D1=82=D0=B0=D0=
+=BF=D0=B0 "=D0=9F=D0=BE=D0=B4=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=B5")</=
+a></li>
+<li><a href=3D"#id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=
+=8B=D0=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=
+=D1=85=D0=BE=D0=B4=D1=8B-=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=
+=D0=B5=D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B=D0=B4=D0=BB=D1=8F=D1=
+=81=D1=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B8&quot;=D0=98=D1=82=D0=B5=D1=80=
+=D0=B0=D1=86=D0=B8=D1=8F=D1=8D=D1=82=D0=B0=D0=BF=D0=B0&quot;">=D0=A1=D1=82=
+=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5 =D0=BF=D0=B5=D1=80=D0=B5=D1=85=
+=D0=BE=D0=B4=D1=8B =D0=B4=D0=BB=D1=8F =D1=81=D1=83=D1=89=D0=BD=D0=BE=D1=81=
+=D1=82=D0=B8 "=D0=98=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D1=8F =D1=8D=D1=82=
+=D0=B0=D0=BF=D0=B0"</a></li>
+<li><a href=3D"#id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=
+=8B=D0=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=
+=D1=85=D0=BE=D0=B4=D1=8B-=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=
+=D0=B5=D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B=D0=B4=D0=BB=D1=8F=D1=
+=81=D1=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B8&quot;=D0=A3=D1=87=D0=B0=D1=81=
+=D1=82=D0=BD=D0=B8=D0=BA&quot;(=D1=81=D0=BB=D0=BE=D1=82)">=D0=A1=D1=82=D0=
+=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5 =D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=
+=BE=D0=B4=D1=8B =D0=B4=D0=BB=D1=8F =D1=81=D1=83=D1=89=D0=BD=D0=BE=D1=81=D1=
+=82=D0=B8 "=D0=A3=D1=87=D0=B0=D1=81=D1=82=D0=BD=D0=B8=D0=BA" (=D1=81=D0=BB=
+=D0=BE=D1=82)</a></li>
+<li><a href=3D"#id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=
+=8B=D0=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=
+=D1=85=D0=BE=D0=B4=D1=8B-=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=
+=D0=B5=D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B=D0=B4=D0=BB=D1=8F=D1=
+=81=D1=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B8&quot;=D0=97=D0=B0=D0=BC=D0=B5=
+=D1=87=D0=B0=D0=BD=D0=B8=D0=B5&quot;">=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=
+=D0=BD=D1=8B=D0=B5 =D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B =D0=B4=
+=D0=BB=D1=8F =D1=81=D1=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B8 "=D0=97=D0=B0=
+=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B5"</a></li>
+</ul></li>
+<li><a href=3D"#id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=
+=8B=D0=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=
+=D1=85=D0=BE=D0=B4=D1=8B-=D0=A0=D0=B5=D0=B5=D1=81=D1=82=D1=80=D0=BF=D0=B5=
+=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D0=BE=D0=B2=D0=B4=D0=BB=D1=8F=D1=82=D0=B8=D0=
+=BF=D0=B0=D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81=D0=B0pir.approval">=D0=
+=A0=D0=B5=D0=B5=D1=81=D1=82=D1=80 =D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=
+=B4=D0=BE=D0=B2 =D0=B4=D0=BB=D1=8F =D1=82=D0=B8=D0=BF=D0=B0 =D0=BF=D1=80=D0=
+=BE=D1=86=D0=B5=D1=81=D1=81=D0=B0 pir.approval</a></li>
+</ul></li>
+</ul>
+</div></h1>
+<p>=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5 =D0=BC=D0=BE=D0=
+=B4=D0=B5=D0=BB=D0=B8 =D1=81=D1=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B5=D0=
+=B9 =D0=BF=D1=80=D0=B8=D0=B2=D0=B5=D0=B4=D0=B5=D0=BD=D1=8B =D0=BD=D0=B0 =D1=
+=81=D1=82=D1=80=D0=B0=D0=BD=D0=B8=D1=86=D0=B5 <a href=3D"/pages/viewpage.ac=
+tion?pageId=3D66749055">02.08.02.07 =D0=A1=D1=85=D0=B5=D0=BC=D0=B0 =D0=91=
+=D0=94 (=D0=94=D0=BE=D0=BC=D0=B5=D0=BD=D0=BD=D0=B0=D1=8F)</a></p>
+<h2 id=3D"id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=
+=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=D1=85=
+=D0=BE=D0=B4=D1=8B-=D0=9F=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B">=D0=9F=
+=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B</h2>
+<div class=3D"table-wrap">
+<table class=3D"wrapped confluenceTable">
+<tbody>
+<tr>
+<td style=3D"text-align: center;" class=3D"confluenceTd">
+<p><strong>=D0=A2=D1=80=D0=B8=D0=B3=D0=B3=D0=B5=D1=80</strong></p></td>
+<td style=3D"text-align: center;" class=3D"confluenceTd">
+<p><strong>=D0=9E=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=B5</strong></p></t=
+d>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p>userAction</p></td>
+<td class=3D"confluenceTd">
+<p>=D0=9F=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=D1=82=D0=B5=D0=BB=D1=8C=
+ =D0=BD=D0=B0=D0=B6=D0=B0=D0=BB =D0=BA=D0=BD=D0=BE=D0=BF=D0=BA=D1=83</p></t=
+d>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p>systemAction</p></td>
+<td class=3D"confluenceTd">
+<p>=D0=A1=D0=B8=D1=81=D1=82=D0=B5=D0=BC=D0=B0 =D0=B0=D0=B2=D1=82=D0=BE=D0=
+=BC=D0=B0=D1=82=D0=B8=D1=87=D0=B5=D1=81=D0=BA=D0=B8 =D0=B8=D0=BD=D0=B8=D1=
+=86=D0=B8=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BB=D0=B0</p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p>timer</p></td>
+<td class=3D"confluenceTd">
+<p>=D0=A1=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=B0=D0=BB =D1=82=D0=B0=D0=B9=D0=
+=BC=D0=B5=D1=80 =D0=B8=D0=BB=D0=B8 =D1=80=D0=B0=D1=81=D0=BF=D0=B8=D1=81=D0=
+=B0=D0=BD=D0=B8=D0=B5</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id=3D"id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=
+=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=D1=85=
+=D0=BE=D0=B4=D1=8B-=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5=
+=D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B=D0=B4=D0=BB=D1=8F=D1=81=D1=
+=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B8&quot;=D0=9F=D1=80=D0=BE=D1=86=D0=B5=
+=D1=81=D1=81&quot;(&quot;=D0=9C=D0=B0=D1=80=D1=88=D1=80=D1=83=D1=82&quot;)"=
+>=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5 =D0=BF=D0=B5=D1=80=
+=D0=B5=D1=85=D0=BE=D0=B4=D1=8B =D0=B4=D0=BB=D1=8F =D1=81=D1=83=D1=89=D0=BD=
+=D0=BE=D1=81=D1=82=D0=B8 "=D0=9F=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81" ("=D0=
+=9C=D0=B0=D1=80=D1=88=D1=80=D1=83=D1=82")</h3>
+<div class=3D"table-wrap">
+<table class=3D"wrapped confluenceTable">
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<tbody>
+<tr>
+<th scope=3D"col" class=3D"confluenceTh">=D0=98=D0=B7</th>
+<th scope=3D"col" class=3D"confluenceTh">=D0=92</th>
+<th scope=3D"col" class=3D"confluenceTh">=D0=A2=D1=80=D0=B8=D0=B3=D0=B3=D0=
+=B5=D1=80</th>
+<th scope=3D"col" class=3D"confluenceTh">=D0=A3=D1=81=D0=BB=D0=BE=D0=B2=D0=
+=B8=D1=8F</th>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=A7=D0=B5=D1=80=D0=BD=D0=BE=D0=B2=D0=B8=D0=BA=
+</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B2=D1=85=D0=BE=D0=B4=D0=BD=D0=
+=BE=D0=BC =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D0=B5</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=92 =D0=BC=D0=B0=D1=80=D1=88=D1=80=D1=83=D1=
+=82=D0=B5 =D0=B5=D1=81=D1=82=D1=8C =D1=8D=D1=82=D0=B0=D0=BF =D1=81 =D1=82=
+=D0=B8=D0=BF=D0=BE=D0=BC "=D0=92=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =D0=BA=
+=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C"</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=A7=D0=B5=D1=80=D0=BD=D0=BE=D0=B2=D0=B8=D0=BA=
+</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=
+=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B8</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=92 =D0=BC=D0=B0=D1=80=D1=88=D1=80=D1=83=D1=
+=82=D0=B5 =D0=BD=D0=B5=D1=82 =D1=8D=D1=82=D0=B0=D0=BF=D0=B0 =D1=81 =D1=82=
+=D0=B8=D0=BF=D0=BE=D0=BC "=D0=92=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =D0=BA=
+=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C", =D0=BD=D0=BE =D0=B5=D1=81=D1=
+=82=D1=8C =D1=8D=D1=82=D0=B0=D0=BF =D1=81 =D1=82=D0=B8=D0=BF=D0=BE=D0=BC "=
+=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5"</=
+td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=A7=D0=B5=D1=80=D0=BD=D0=BE=D0=B2=D0=B8=D0=BA=
+</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=BF=D0=BE=D0=B4=D0=BF=D0=B8=D1=
+=81=D0=B0=D0=BD=D0=B8=D0=B8</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=92 =D0=BC=D0=B0=D1=80=D1=88=D1=80=D1=83=D1=
+=82=D0=B5 =D0=BD=D0=B5=D1=82 =D1=8D=D1=82=D0=B0=D0=BF=D0=BE=D0=B2 =D1=81 =
+=D1=82=D0=B8=D0=BF=D0=BE=D0=BC "=D0=92=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =
+=D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C" =D0=B8 "=D0=A1=D0=BE=D0=
+=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5", =D0=B0 =D0=B5=
+=D1=81=D1=82=D1=8C =D1=82=D0=BE=D0=BB=D1=8C=D0=BA=D0=BE =D1=8D=D1=82=D0=B0=
+=D0=BF =D1=81 =D1=82=D0=B8=D0=BF=D0=BE=D0=BC "=D0=9F=D0=BE=D0=B4=D0=BF=D0=
+=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=B5"</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B2=D1=85=D0=BE=D0=B4=D0=BD=D0=
+=BE=D0=BC =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=
+=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B8</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=AD=D1=82=D0=B0=D0=BF "=D0=92=D1=85=D0=BE=D0=
+=B4=D0=BD=D0=BE=D0=B9 =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C" =D1=
+=83=D1=81=D0=BF=D0=B5=D1=88=D0=BD=D0=BE =D0=BF=D1=80=D0=BE=D0=B9=D0=B4=D0=
+=B5=D0=BD</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B2=D1=85=D0=BE=D0=B4=D0=BD=D0=
+=BE=D0=BC =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D0=B5</td>
+<td class=3D"confluenceTd">=D0=92=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =D0=
+=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C =D0=BD=D0=B5 =D0=BF=D1=80=D0=
+=BE=D0=B9=D0=B4=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=AD=D1=82=D0=B0=D0=BF "=D0=92=D1=85=D0=BE=D0=
+=B4=D0=BD=D0=BE=D0=B9 =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C" =D0=
+=BD=D0=B5 =D0=BF=D1=80=D0=BE=D0=B9=D0=B4=D0=B5=D0=BD</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=92=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =D0=
+=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C =D0=BD=D0=B5 =D0=BF=D1=80=D0=
+=BE=D0=B9=D0=B4=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B2=D1=85=D0=BE=D0=B4=D0=BD=D0=
+=BE=D0=BC =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D0=B5</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=9F=D0=BE=D0=B2=D1=82=D0=BE=D1=80=D0=BD=D0=B0=
+=D1=8F =D0=BE=D1=82=D0=BF=D1=80=D0=B0=D0=B2=D0=BA=D0=B0 =D0=BD=D0=B0 =D0=B2=
+=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=
+=D0=BB=D1=8C</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=
+=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B8</td>
+<td class=3D"confluenceTd">=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=
+=D0=B0=D0=BD=D0=BE</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=92=D1=81=D0=B5 =D1=8D=D1=82=D0=B0=D0=BF=D1=
+=8B =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D1=8B, =D1=
+=8D=D1=82=D0=B0=D0=BF=D0=B0 =D1=81 =D1=82=D0=B8=D0=BF=D0=BE=D0=BC "=D0=9F=
+=D0=BE=D0=B4=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=B5" =D0=BD=D0=B5=D1=82<=
+/td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=
+=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B8</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=
+=BE=D1=82=D0=BA=D0=B5</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=AD=D1=82=D0=B0=D0=BF =D0=BF=D0=B5=D1=80=D0=
+=B5=D1=85=D0=BE=D0=B4=D0=B8=D1=82 =D0=B2 =D1=81=D1=82=D0=B0=D1=82=D1=83=D1=
+=81 "=D0=9E=D1=82=D0=BA=D0=BB=D0=BE=D0=BD=D0=B5=D0=BD"</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=
+=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B8</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=BF=D0=BE=D0=B4=D0=BF=D0=B8=D1=
+=81=D0=B0=D0=BD=D0=B8=D0=B8</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=92=D1=81=D0=B5 =D1=8D=D1=82=D0=B0=D0=BF=D1=
+=8B =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D1=8B, =D0=
+=B5=D1=81=D1=82=D1=8C =D1=8D=D1=82=D0=B0=D0=BF =D1=81 =D1=82=D0=B8=D0=BF=D0=
+=BE=D0=BC "=D0=9F=D0=BE=D0=B4=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=B5"</t=
+d>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=
+=BE=D1=82=D0=BA=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B2=D1=85=D0=BE=D0=B4=D0=BD=D0=
+=BE=D0=BC =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D0=B5</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=9F=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=
+=D1=82=D0=B5=D0=BB=D1=8C =D1=83=D1=81=D1=82=D1=80=D0=B0=D0=BD=D0=B8=D0=BB =
+=D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F =D0=B8 =D0=B2=D0=BD=
+=D0=BE=D0=B2=D1=8C =D0=BD=D0=B0=D1=87=D0=B0=D0=BB =D1=81=D0=BE=D0=B3=D0=BB=
+=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5. =D0=92 =D0=BC=D0=B0=D1=80=
+=D1=88=D1=80=D1=83=D1=82=D0=B5 =D0=B5=D1=81=D1=82=D1=8C =D1=8D=D1=82=D0=B0=
+=D0=BF =D1=81 =D1=82=D0=B8=D0=BF=D0=BE=D0=BC "=D0=92=D1=85=D0=BE=D0=B4=D0=
+=BD=D0=BE=D0=B9 =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C"</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=
+=BE=D1=82=D0=BA=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=
+=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B8</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=9F=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=
+=D1=82=D0=B5=D0=BB=D1=8C =D1=83=D1=81=D1=82=D1=80=D0=B0=D0=BD=D0=B8=D0=BB =
+=D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F =D0=B8 =D0=B2=D0=BD=
+=D0=BE=D0=B2=D1=8C =D0=BD=D0=B0=D1=87=D0=B0=D0=BB =D1=81=D0=BE=D0=B3=D0=BB=
+=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5. =D0=92 =D0=BC=D0=B0=D1=80=
+=D1=88=D1=80=D1=83=D1=82=D0=B5 =D0=BD=D0=B5=D1=82 =D1=8D=D1=82=D0=B0=D0=BF=
+=D0=B0 =D1=81 =D1=82=D0=B8=D0=BF=D0=BE=D0=BC "=D0=92=D1=85=D0=BE=D0=B4=D0=
+=BD=D0=BE=D0=B9 =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C", =D0=BD=
+=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=BA=D1=83 =D0=B1=D1=8B=
+=D0=BB=D0=BE =D0=BE=D1=82=D0=BF=D1=80=D0=B0=D0=B2=D0=BB=D0=B5=D0=BD=D0=BE =
+=D1=81 =D1=8D=D1=82=D0=B0=D0=BF=D0=B0 =D1=81 =D1=82=D0=B8=D0=BF=D0=BE=D0=BC=
+ "=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5"=
+</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=
+=BE=D1=82=D0=BA=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=BF=D0=BE=D0=B4=D0=BF=D0=B8=D1=
+=81=D0=B0=D0=BD=D0=B8=D0=B8</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=9F=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=
+=D1=82=D0=B5=D0=BB=D1=8C =D1=83=D1=81=D1=82=D1=80=D0=B0=D0=BD=D0=B8=D0=BB =
+=D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F =D0=B8 =D0=B2=D0=BD=
+=D0=BE=D0=B2=D1=8C =D0=BD=D0=B0=D1=87=D0=B0=D0=BB =D1=81=D0=BE=D0=B3=D0=BB=
+=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5. =D0=92 =D0=BC=D0=B0=D1=80=
+=D1=88=D1=80=D1=83=D1=82=D0=B5 =D0=BD=D0=B5=D1=82 =D1=8D=D1=82=D0=B0=D0=BF=
+=D0=B0 =D1=81 =D1=82=D0=B8=D0=BF=D0=BE=D0=BC "=D0=92=D1=85=D0=BE=D0=B4=D0=
+=BD=D0=BE=D0=B9 =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C", =D0=BD=
+=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=BA=D1=83 =D0=B1=D1=8B=
+=D0=BB=D0=BE =D0=BE=D1=82=D0=BF=D1=80=D0=B0=D0=B2=D0=BB=D0=B5=D0=BD=D0=BE =
+=D1=81 =D1=8D=D1=82=D0=B0=D0=BF=D0=B0 =D1=81 =D1=82=D0=B8=D0=BF=D0=BE=D0=BC=
+ "=D0=9F=D0=BE=D0=B4=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=B5"</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=BF=D0=BE=D0=B4=D0=BF=D0=B8=D1=
+=81=D0=B0=D0=BD=D0=B8=D0=B8</td>
+<td class=3D"confluenceTd">=D0=9F=D0=BE=D0=B4=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=
+=D0=BE</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=AD=D1=82=D0=B0=D0=BF =D1=81 =D1=82=D0=B8=D0=
+=BF=D0=BE=D0=BC "=D0=9F=D0=BE=D0=B4=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=
+=B5" =D1=83=D1=81=D0=BF=D0=B5=D1=88=D0=BD=D0=BE =D0=BF=D1=80=D0=BE=D0=B9=D0=
+=B4=D0=B5=D0=BD</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=BF=D0=BE=D0=B4=D0=BF=D0=B8=D1=
+=81=D0=B0=D0=BD=D0=B8=D0=B8</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=
+=BE=D1=82=D0=BA=D0=B5</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=AD=D1=82=D0=B0=D0=BF =D1=81 =D1=82=D0=B8=D0=
+=BF=D0=BE=D0=BC "=D0=9F=D0=BE=D0=B4=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=
+=B5" =D0=BD=D0=B5 =D0=BF=D1=80=D0=BE=D0=B9=D0=B4=D0=B5=D0=BD</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B2=D1=85=D0=BE=D0=B4=D0=BD=D0=
+=BE=D0=BC =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9E=D1=82=D0=BE=D0=B7=D0=B2=D0=B0=D0=BD=D0=BE=
+</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=98=D0=BD=D0=B8=D1=86=D0=B8=D0=B0=D1=82=D0=BE=
+=D1=80 =D0=BE=D1=82=D0=B7=D1=8B=D0=B2=D0=B0=D0=B5=D1=82 =D0=BC=D0=B0=D1=80=
+=D1=88=D1=80=D1=83=D1=82</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=
+=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B8</td>
+<td class=3D"confluenceTd">=D0=9E=D1=82=D0=BE=D0=B7=D0=B2=D0=B0=D0=BD=D0=BE=
+</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=98=D0=BD=D0=B8=D1=86=D0=B8=D0=B0=D1=82=D0=BE=
+=D1=80 =D0=BE=D1=82=D0=B7=D1=8B=D0=B2=D0=B0=D0=B5=D1=82 =D0=BC=D0=B0=D1=80=
+=D1=88=D1=80=D1=83=D1=82</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=BF=D0=BE=D0=B4=D0=BF=D0=B8=D1=
+=81=D0=B0=D0=BD=D0=B8=D0=B8</td>
+<td class=3D"confluenceTd">=D0=9E=D1=82=D0=BE=D0=B7=D0=B2=D0=B0=D0=BD=D0=BE=
+</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=98=D0=BD=D0=B8=D1=86=D0=B8=D0=B0=D1=82=D0=BE=
+=D1=80 =D0=BE=D1=82=D0=B7=D1=8B=D0=B2=D0=B0=D0=B5=D1=82 =D0=BC=D0=B0=D1=80=
+=D1=88=D1=80=D1=83=D1=82</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id=3D"id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=
+=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=D1=85=
+=D0=BE=D0=B4=D1=8B-=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5=
+=D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B=D0=B4=D0=BB=D1=8F=D1=81=D1=
+=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B8&quot;=D0=AD=D1=82=D0=B0=D0=BF&quot;=
+(=D0=A2=D0=B8=D0=BF=D1=8D=D1=82=D0=B0=D0=BF=D0=B0&quot;=D0=A1=D0=BE=D0=B3=
+=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5&quot;)">=D0=A1=D1=82=
+=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5 =D0=BF=D0=B5=D1=80=D0=B5=D1=85=
+=D0=BE=D0=B4=D1=8B =D0=B4=D0=BB=D1=8F =D1=81=D1=83=D1=89=D0=BD=D0=BE=D1=81=
+=D1=82=D0=B8 "=D0=AD=D1=82=D0=B0=D0=BF" (=D0=A2=D0=B8=D0=BF =D1=8D=D1=82=D0=
+=B0=D0=BF=D0=B0 "=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=
+=BD=D0=B8=D0=B5")</h3>
+<div class=3D"table-wrap">
+<table class=3D"wrapped confluenceTable">
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<tbody>
+<tr>
+<th class=3D"confluenceTh">=D0=98=D0=B7</th>
+<th class=3D"confluenceTh">=D0=92</th>
+<th class=3D"confluenceTh">=D0=A2=D1=80=D0=B8=D0=B3=D0=B3=D0=B5=D1=80</th>
+<th class=3D"confluenceTh">=D0=A3=D1=81=D0=BB=D0=BE=D0=B2=D0=B8=D1=8F</th>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9E=D0=B6=D0=B8=D0=B4=D0=B0=D0=B5=D1=82</td>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">
+<p>=D0=9F=D1=80=D0=B5=D0=B4=D1=8B=D0=B4=D1=83=D1=89=D0=B8=D0=B9 =D1=8D=D1=
+=82=D0=B0=D0=BF =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=
+=BD</p>
+<p>=D0=BB=D0=B8=D0=B1=D0=BE</p>
+<p>=D0=9F=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81 =D1=81=D1=82=D0=B0=D1=80=D1=
+=82=D0=BE=D0=B2=D0=B0=D0=BB =D0=B8 =D1=8D=D1=82=D0=B0=D0=BF =D1=8F=D0=B2=D0=
+=BB=D1=8F=D0=B5=D1=82=D1=81=D1=8F =D0=BF=D0=B5=D1=80=D0=B2=D1=8B=D0=BC</p><=
+/td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=
+=D0=B0=D0=BD</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=AD=D1=82=D0=B0=D0=BF =D0=BF=D0=B5=D1=80=D0=
+=B5=D1=85=D0=BE=D0=B4=D0=B8=D1=82 =D0=B2 =D1=81=D1=82=D0=B0=D1=82=D1=83=D1=
+=81 "=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD" =D0=B2 =
+=D1=81=D0=BE=D0=BE=D1=82=D0=B2=D0=B5=D1=82=D1=81=D1=82=D0=B2=D0=B8=D0=B8 =
+=D1=81 =D0=B2=D1=8B=D0=B1=D1=80=D0=B0=D0=BD=D0=BD=D1=8B=D0=BC =D0=B0=D0=BB=
+=D0=B3=D0=BE=D1=80=D0=B8=D1=82=D0=BC=D0=BE=D0=BC =D0=B0=D0=B3=D1=80=D0=B5=
+=D0=B3=D0=B0=D1=86=D0=B8=D0=B8</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=
+=D0=B0=D0=BD =D1=81 =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F=
+=D0=BC=D0=B8</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=AD=D1=82=D0=B0=D0=BF =D0=BF=D0=B5=D1=80=D0=
+=B5=D1=85=D0=BE=D0=B4=D0=B8=D1=82 =D0=B2 =D1=81=D1=82=D0=B0=D1=82=D1=83=D1=
+=81 "=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD =D1=81 =
+=D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F=D0=BC=D0=B8" =D0=B2 =
+=D1=81=D0=BE=D0=BE=D1=82=D0=B2=D0=B5=D1=82=D1=81=D1=82=D0=B2=D0=B8=D0=B8 =
+=D1=81 =D0=B2=D1=8B=D0=B1=D1=80=D0=B0=D0=BD=D0=BD=D1=8B=D0=BC =D0=B0=D0=BB=
+=D0=B3=D0=BE=D1=80=D0=B8=D1=82=D0=BC=D0=BE=D0=BC =D0=B0=D0=B3=D1=80=D0=B5=
+=D0=B3=D0=B0=D1=86=D0=B8=D0=B8</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=
+=BE=D1=82=D0=BA=D0=B5</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=AD=D1=82=D0=B0=D0=BF =D0=BF=D0=B5=D1=80=D0=
+=B5=D1=85=D0=BE=D0=B4=D0=B8=D1=82 =D0=B2 =D1=81=D1=82=D0=B0=D1=82=D1=83=D1=
+=81 "=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=BA=D0=B5" =
+=D0=B2 =D1=81=D0=BE=D0=BE=D1=82=D0=B2=D0=B5=D1=82=D1=81=D1=82=D0=B2=D0=B8=
+=D0=B8 =D1=81 =D0=B2=D1=8B=D0=B1=D1=80=D0=B0=D0=BD=D0=BD=D1=8B=D0=BC =D0=B0=
+=D0=BB=D0=B3=D0=BE=D1=80=D0=B8=D1=82=D0=BC=D0=BE=D0=BC =D0=B0=D0=B3=D1=80=
+=D0=B5=D0=B3=D0=B0=D1=86=D0=B8=D0=B8</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">=D0=90=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=
+=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=AD=D1=82=D0=B0=D0=BF =D0=BF=D0=B5=D1=80=D0=
+=B5=D1=85=D0=BE=D0=B4=D0=B8=D1=82 =D0=B2 =D1=81=D1=82=D0=B0=D1=82=D1=83=D1=
+=81 "=D0=90=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=
+=B2=D0=B0=D0=BD" =D0=B2 =D1=81=D0=BE=D0=BE=D1=82=D0=B2=D0=B5=D1=82=D1=81=D1=
+=82=D0=B2=D0=B8=D0=B8 =D1=81 =D0=B2=D1=8B=D0=B1=D1=80=D0=B0=D0=BD=D0=BD=D1=
+=8B=D0=BC =D0=B0=D0=BB=D0=B3=D0=BE=D1=80=D0=B8=D1=82=D0=BC=D0=BE=D0=BC =D0=
+=B0=D0=B3=D1=80=D0=B5=D0=B3=D0=B0=D1=86=D0=B8=D0=B8</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=
+=BE=D1=82=D0=BA=D0=B5</td>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=9F=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=
+=D1=82=D0=B5=D0=BB=D1=8C =D1=83=D1=81=D1=82=D1=80=D0=B0=D0=BD=D0=B8=D0=BB =
+=D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F =D0=B8 =D0=B2=D0=BD=
+=D0=BE=D0=B2=D1=8C =D0=B7=D0=B0=D0=BF=D1=83=D1=81=D1=82=D0=B8=D0=BB =D1=81=
+=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5 =D1=8D=
+=D1=82=D0=B0=D0=BF=D0=B0</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9E=D0=B6=D0=B8=D0=B4=D0=B0=D0=B5=D1=82</td>
+<td class=3D"confluenceTd">=D0=9E=D1=82=D0=BC=D0=B5=D0=BD=D1=91=D0=BD</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=98=D0=BD=D0=B8=D1=86=D0=B8=D0=B0=D1=82=D0=BE=
+=D1=80 =D0=BE=D1=82=D0=BE=D0=B7=D0=B2=D0=B0=D0=BB =D0=BC=D0=B0=D1=80=D1=88=
+=D1=80=D1=83=D1=82, =D1=8D=D1=82=D0=B0=D0=BF =D0=B5=D1=89=D0=B5 =D0=BD=D0=
+=B5 =D1=81=D1=82=D0=B0=D1=80=D1=82=D0=BE=D0=B2=D0=B0=D0=BB</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">=D0=9E=D1=82=D0=BC=D0=B5=D0=BD=D1=91=D0=BD</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=98=D0=BD=D0=B8=D1=86=D0=B8=D0=B0=D1=82=D0=BE=
+=D1=80 =D0=BE=D1=82=D0=BE=D0=B7=D0=B2=D0=B0=D0=BB =D0=BC=D0=B0=D1=80=D1=88=
+=D1=80=D1=83=D1=82, =D1=8D=D1=82=D0=B0=D0=BF =D1=81=D1=82=D0=B0=D1=80=D1=82=
+=D0=BE=D0=B2=D0=B0=D0=BB, =D0=BD=D0=BE =D0=BD=D0=B5 =D1=84=D0=B8=D0=BD=D0=
+=B8=D1=88=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BB</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id=3D"id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=
+=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=D1=85=
+=D0=BE=D0=B4=D1=8B-=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5=
+=D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B=D0=B4=D0=BB=D1=8F=D1=81=D1=
+=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B8&quot;=D0=AD=D1=82=D0=B0=D0=BF&quot;=
+(=D0=A2=D0=B8=D0=BF=D1=8D=D1=82=D0=B0=D0=BF=D0=B0&quot;=D0=92=D1=85=D0=BE=
+=D0=B4=D0=BD=D0=BE=D0=B9=D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C&qu=
+ot;)">=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5 =D0=BF=D0=B5=
+=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B =D0=B4=D0=BB=D1=8F =D1=81=D1=83=D1=89=
+=D0=BD=D0=BE=D1=81=D1=82=D0=B8 "=D0=AD=D1=82=D0=B0=D0=BF" (=D0=A2=D0=B8=D0=
+=BF =D1=8D=D1=82=D0=B0=D0=BF=D0=B0 "=D0=92=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=
+=B9 =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C")</h3>
+<div class=3D"table-wrap">
+<table class=3D"wrapped confluenceTable">
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<tbody>
+<tr>
+<th class=3D"confluenceTh">=D0=98=D0=B7</th>
+<th class=3D"confluenceTh">=D0=92</th>
+<th class=3D"confluenceTh">=D0=A2=D1=80=D0=B8=D0=B3=D0=B3=D0=B5=D1=80</th>
+<th class=3D"confluenceTh">=D0=A3=D1=81=D0=BB=D0=BE=D0=B2=D0=B8=D1=8F</th>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9E=D0=B6=D0=B8=D0=B4=D0=B0=D0=B5=D1=82</td>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">
+<p>=D0=9F=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81 =D1=81=D1=82=D0=B0=D1=80=D1=
+=82=D0=BE=D0=B2=D0=B0=D0=BB. =D0=AD=D1=82=D0=B0=D0=BF "=D0=92=D1=85=D0=BE=
+=D0=B4=D0=BD=D0=BE=D0=B9 =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C" =
+=D0=B2=D1=81=D0=B5=D0=B3=D0=B4=D0=B0 =D0=BF=D0=B5=D1=80=D0=B2=D1=8B=D0=B9</=
+p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">=D0=92=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =D0=
+=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C =D0=BF=D1=80=D0=BE=D0=B9=D0=
+=B4=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=9F=D0=BE=D0=BB=D0=BE=D0=B6=D0=B8=D1=82=D0=B5=
+=D0=BB=D1=8C=D0=BD=D0=BE=D0=B5 =D0=B7=D0=B0=D0=BA=D0=BB=D1=8E=D1=87=D0=B5=
+=D0=BD=D0=B8=D0=B5 =D0=BF=D0=BE =D1=8D=D1=82=D0=B0=D0=BF=D1=83 =D0=B2 =D1=
+=81=D0=BE=D0=BE=D1=82=D0=B2=D0=B5=D1=82=D1=81=D1=82=D0=B2=D0=B8=D0=B8 =D1=
+=81 =D0=B2=D1=8B=D0=B1=D1=80=D0=B0=D0=BD=D0=BD=D1=8B=D0=BC =D0=B0=D0=BB=D0=
+=B3=D0=BE=D1=80=D0=B8=D1=82=D0=BC=D0=BE=D0=BC =D0=B0=D0=B3=D1=80=D0=B5=D0=
+=B3=D0=B0=D1=86=D0=B8=D0=B8</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">=D0=92=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =D0=
+=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C =D0=BD=D0=B5 =D0=BF=D1=80=D0=
+=BE=D0=B9=D0=B4=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=9E=D1=82=D1=80=D0=B8=D1=86=D0=B0=D1=82=D0=B5=
+=D0=BB=D1=8C=D0=BD=D0=BE=D0=B5 =D0=B7=D0=B0=D0=BA=D0=BB=D1=8E=D1=87=D0=B5=
+=D0=BD=D0=B8=D0=B5 =D0=BF=D0=BE =D1=8D=D1=82=D0=B0=D0=BF=D1=83 =D0=B2 =D1=
+=81=D0=BE=D0=BE=D1=82=D0=B2=D0=B5=D1=82=D1=81=D1=82=D0=B2=D0=B8=D0=B8 =D1=
+=81 =D0=B2=D1=8B=D0=B1=D1=80=D0=B0=D0=BD=D0=BD=D1=8B=D0=BC =D0=B0=D0=BB=D0=
+=B3=D0=BE=D1=80=D0=B8=D1=82=D0=BC=D0=BE=D0=BC =D0=B0=D0=B3=D1=80=D0=B5=D0=
+=B3=D0=B0=D1=86=D0=B8=D0=B8</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=92=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =D0=
+=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C =D0=BD=D0=B5 =D0=BF=D1=80=D0=
+=BE=D0=B9=D0=B4=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=9F=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=
+=D1=82=D0=B5=D0=BB=D1=8C =D1=83=D1=81=D1=82=D1=80=D0=B0=D0=BD=D0=B8=D0=BB =
+=D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F =D0=B2=D1=85=D0=BE=
+=D0=B4=D0=BD=D0=BE=D0=B3=D0=BE =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=
+=D1=8F =D0=B8 =D0=BF=D0=BE=D0=B2=D1=82=D0=BE=D1=80=D0=BD=D0=BE =D0=B7=D0=B0=
+=D0=BF=D1=83=D1=81=D1=82=D0=B8=D0=BB =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=
+=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">=D0=9E=D1=82=D0=BC=D0=B5=D0=BD=D1=91=D0=BD</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=98=D0=BD=D0=B8=D1=86=D0=B8=D0=B0=D1=82=D0=BE=
+=D1=80 =D0=BE=D1=82=D0=BE=D0=B7=D0=B2=D0=B0=D0=BB =D0=BC=D0=B0=D1=80=D1=88=
+=D1=80=D1=83=D1=82, =D1=8D=D1=82=D0=B0=D0=BF =D1=81=D1=82=D0=B0=D1=80=D1=82=
+=D0=BE=D0=B2=D0=B0=D0=BB, =D0=BD=D0=BE =D0=BD=D0=B5 =D1=84=D0=B8=D0=BD=D0=
+=B8=D1=88=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BB</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id=3D"id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=
+=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=D1=85=
+=D0=BE=D0=B4=D1=8B-=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5=
+=D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B=D0=B4=D0=BB=D1=8F=D1=81=D1=
+=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B8&quot;=D0=AD=D1=82=D0=B0=D0=BF&quot;=
+(=D0=A2=D0=B8=D0=BF=D1=8D=D1=82=D0=B0=D0=BF=D0=B0&quot;=D0=9F=D0=BE=D0=B4=
+=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=B5&quot;)">=D0=A1=D1=82=D0=B0=D1=82=
+=D1=83=D1=81=D0=BD=D1=8B=D0=B5 =D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=
+=D1=8B =D0=B4=D0=BB=D1=8F =D1=81=D1=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B8 =
+"=D0=AD=D1=82=D0=B0=D0=BF" (=D0=A2=D0=B8=D0=BF =D1=8D=D1=82=D0=B0=D0=BF=D0=
+=B0 "=D0=9F=D0=BE=D0=B4=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=B5")</h3>
+<div class=3D"table-wrap">
+<table class=3D"wrapped confluenceTable">
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<tbody>
+<tr>
+<th class=3D"confluenceTh">=D0=98=D0=B7</th>
+<th class=3D"confluenceTh">=D0=92</th>
+<th class=3D"confluenceTh">=D0=A2=D1=80=D0=B8=D0=B3=D0=B3=D0=B5=D1=80</th>
+<th class=3D"confluenceTh">=D0=A3=D1=81=D0=BB=D0=BE=D0=B2=D0=B8=D1=8F</th>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9E=D0=B6=D0=B8=D0=B4=D0=B0=D0=B5=D1=82</td>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">
+<p>=D0=9F=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81 =D1=81=D1=82=D0=B0=D1=80=D1=
+=82=D0=BE=D0=B2=D0=B0=D0=BB. =D0=AD=D1=82=D0=B0=D0=BF "=D0=9F=D0=BE=D0=B4=
+=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=B5" =D0=B5=D0=B4=D0=B8=D0=BD=D1=81=
+=D1=82=D0=B2=D0=B5=D0=BD=D0=BD=D1=8B=D0=B9</p>
+<p>=D0=BB=D0=B8=D0=B1=D0=BE</p>
+<p>=D0=B2=D1=81=D0=B5 =D0=BF=D1=80=D0=B5=D0=B4=D1=8B=D0=B4=D1=83=D1=89=D0=
+=B8=D0=B5 =D1=8D=D1=82=D0=B0=D0=BF=D1=8B =D1=81 =D1=82=D0=B8=D0=BF=D0=BE=D0=
+=BC "=D0=92=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =D0=BA=D0=BE=D0=BD=D1=82=D1=
+=80=D0=BE=D0=BB=D1=8C" =D0=B8 "=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=
+=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5" =D1=83=D1=81=D0=BF=D0=B5=D1=88=D0=BD=D0=BE =
+=D0=B7=D0=B0=D0=B2=D0=B5=D1=80=D1=88=D0=B5=D0=BD=D1=8B</p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">=D0=A3=D1=82=D0=B2=D0=B5=D1=80=D0=B6=D0=B4=D0=B5=
+=D0=BD=D0=BE</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=92=D1=81=D0=B5 =D1=81=D0=BB=D0=BE=D1=82=D1=
+=8B =D0=B8=D0=B7 =D1=8D=D1=82=D0=B0=D0=BF=D0=B0 =D0=BF=D0=BE=D0=B4=D0=BF=D0=
+=B8=D1=81=D0=B0=D0=BB=D0=B8 =D0=B2 =D1=81=D0=BE=D0=BE=D1=82=D0=B2=D0=B5=D1=
+=82=D1=81=D1=82=D0=B2=D0=B8=D0=B8 =D1=81 =D0=B2=D1=8B=D0=B1=D1=80=D0=B0=D0=
+=BD=D0=BD=D1=8B=D0=BC =D0=B0=D0=BB=D0=B3=D0=BE=D1=80=D0=B8=D1=82=D0=BC=D0=
+=BE=D0=BC =D0=B0=D0=B3=D1=80=D0=B5=D0=B3=D0=B0=D1=86=D0=B8=D0=B8</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=
+=BE=D1=82=D0=BA=D0=B5</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=95=D1=81=D1=82=D1=8C =D0=BE=D1=82=D1=80=D0=
+=B8=D1=86=D0=B0=D1=82=D0=B5=D0=BB=D1=8C=D0=BD=D0=BE=D0=B5 =D1=80=D0=B5=D1=
+=88=D0=B5=D0=BD=D0=B8=D0=B5 =D0=BF=D0=BE =D1=8D=D1=82=D0=B0=D0=BF=D1=83 =D0=
+=B2 =D1=81=D0=BE=D0=BE=D1=82=D0=B2=D0=B5=D1=82=D1=81=D1=82=D0=B2=D0=B8=D0=
+=B8 =D1=81 =D0=BF=D1=80=D0=B0=D0=B2=D0=B8=D0=BB=D0=B0=D0=BC=D0=B8 =D0=B0=D0=
+=B3=D1=80=D0=B5=D0=B3=D0=B0=D1=86=D0=B8=D0=B8</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=
+=BE=D1=82=D0=BA=D0=B5</td>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=9F=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=
+=D1=82=D0=B5=D0=BB=D1=8C =D1=83=D1=81=D1=82=D1=80=D0=B0=D0=BD=D0=B8=D0=BB =
+=D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F =D1=81 =D1=8D=D1=82=
+=D0=B0=D0=BF=D0=B0 =D0=BF=D0=BE=D0=B4=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=
+=D1=8F, =D0=BF=D0=BE=D0=B2=D1=82=D0=BE=D1=80=D0=BD=D0=BE =D0=B7=D0=B0=D0=BF=
+=D1=83=D1=81=D1=82=D0=B8=D0=BB =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=
+=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5, =D0=B2 =D0=BC=D0=B0=D1=80=D1=88=D1=80=D1=83=
+=D1=82=D0=B5 =D0=BD=D0=B5=D1=82 =D1=8D=D1=82=D0=B0=D0=BF=D0=B0 =D1=81 =D1=
+=82=D0=B8=D0=BF=D0=BE=D0=BC "=D0=92=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =D0=
+=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C"</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</td>
+<td class=3D"confluenceTd">=D0=9E=D1=82=D0=BC=D0=B5=D0=BD=D1=91=D0=BD</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=98=D0=BD=D0=B8=D1=86=D0=B8=D0=B0=D1=82=D0=BE=
+=D1=80 =D0=BE=D1=82=D0=BE=D0=B7=D0=B2=D0=B0=D0=BB =D0=BC=D0=B0=D1=80=D1=88=
+=D1=80=D1=83=D1=82, =D1=8D=D1=82=D0=B0=D0=BF =D1=81=D1=82=D0=B0=D1=80=D1=82=
+=D0=BE=D0=B2=D0=B0=D0=BB, =D0=BD=D0=BE =D0=BD=D0=B5 =D1=84=D0=B8=D0=BD=D0=
+=B8=D1=88=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BB</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id=3D"id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=
+=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=D1=85=
+=D0=BE=D0=B4=D1=8B-=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5=
+=D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B=D0=B4=D0=BB=D1=8F=D1=81=D1=
+=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B8&quot;=D0=98=D1=82=D0=B5=D1=80=D0=B0=
+=D1=86=D0=B8=D1=8F=D1=8D=D1=82=D0=B0=D0=BF=D0=B0&quot;">=D0=A1=D1=82=D0=B0=
+=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5 =D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=
+=D0=B4=D1=8B =D0=B4=D0=BB=D1=8F =D1=81=D1=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=
+=D0=B8 "=D0=98=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D1=8F =D1=8D=D1=82=D0=B0=
+=D0=BF=D0=B0"</h3>
+<div class=3D"table-wrap">
+<table class=3D"wrapped confluenceTable">
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<tbody>
+<tr>
+<th class=3D"confluenceTh">=D0=98=D0=B7</th>
+<th class=3D"confluenceTh">=D0=92</th>
+<th class=3D"confluenceTh">=D0=A2=D1=80=D0=B8=D0=B3=D0=B3=D0=B5=D1=80</th>
+<th class=3D"confluenceTh">=D0=A3=D1=81=D0=BB=D0=BE=D0=B2=D0=B8=D1=8F</th>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9E=D0=B6=D0=B8=D0=B4=D0=B0=D0=B5=D1=82</td>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=BD=D0=B0</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=A1=D1=82=D0=B0=D1=80=D1=82=D0=BE=D0=B2=D0=B0=
+=D0=BB=D0=B0 =D0=B8=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D1=8F =D1=8D=D1=82=
+=D0=B0=D0=BF=D0=B0</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=BD=D0=B0</td>
+<td class=3D"confluenceTd">=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=
+=D0=B0=D0=BD</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=98=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D1=8F=
+ =D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D0=B8=D1=82 =D0=B2 =D1=81=D1=82=
+=D0=B0=D1=82=D1=83=D1=81 "=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=
+=D0=B0=D0=BD" =D0=B2 =D1=81=D0=BE=D0=BE=D1=82=D0=B2=D0=B5=D1=82=D1=81=D1=82=
+=D0=B2=D0=B8=D0=B8 =D1=81 =D0=B2=D1=8B=D0=B1=D1=80=D0=B0=D0=BD=D0=BD=D1=8B=
+=D0=BC =D0=B0=D0=BB=D0=B3=D0=BE=D1=80=D0=B8=D1=82=D0=BC=D0=BE=D0=BC =D0=B0=
+=D0=B3=D1=80=D0=B5=D0=B3=D0=B0=D1=86=D0=B8=D0=B8</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=BD=D0=B0</td>
+<td class=3D"confluenceTd">=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=
+=D0=B0=D0=BD =D1=81 =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F=
+=D0=BC=D0=B8</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=98=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D1=8F=
+ =D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D0=B8=D1=82 =D0=B2 =D1=81=D1=82=
+=D0=B0=D1=82=D1=83=D1=81 "=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=
+=D0=B0=D0=BD =D1=81 =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F=
+=D0=BC=D0=B8" =D0=B2 =D1=81=D0=BE=D0=BE=D1=82=D0=B2=D0=B5=D1=82=D1=81=D1=82=
+=D0=B2=D0=B8=D0=B8 =D1=81 =D0=B2=D1=8B=D0=B1=D1=80=D0=B0=D0=BD=D0=BD=D1=8B=
+=D0=BC =D0=B0=D0=BB=D0=B3=D0=BE=D1=80=D0=B8=D1=82=D0=BC=D0=BE=D0=BC =D0=B0=
+=D0=B3=D1=80=D0=B5=D0=B3=D0=B0=D1=86=D0=B8=D0=B8</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=BD=D0=B0</td>
+<td class=3D"confluenceTd">=D0=9E=D1=82=D0=BA=D0=BB=D0=BE=D0=BD=D0=B5=D0=BD=
+=D0=BE</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=98=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D1=8F=
+ =D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D0=B8=D1=82 =D0=B2 =D1=81=D1=82=
+=D0=B0=D1=82=D1=83=D1=81 "=D0=9E=D1=82=D0=BA=D0=BB=D0=BE=D0=BD=D0=B5=D0=BD=
+=D0=BE" =D0=B2 =D1=81=D0=BE=D0=BE=D1=82=D0=B2=D0=B5=D1=82=D1=81=D1=82=D0=B2=
+=D0=B8=D0=B8 =D1=81 =D0=B2=D1=8B=D0=B1=D1=80=D0=B0=D0=BD=D0=BD=D1=8B=D0=BC =
+=D0=B0=D0=BB=D0=B3=D0=BE=D1=80=D0=B8=D1=82=D0=BC=D0=BE=D0=BC =D0=B0=D0=B3=
+=D1=80=D0=B5=D0=B3=D0=B0=D1=86=D0=B8=D0=B8</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=BD=D0=B0</td>
+<td class=3D"confluenceTd">=D0=90=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=
+=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=98=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D1=8F=
+ =D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D0=B8=D1=82 =D0=B2 =D1=81=D1=82=
+=D0=B0=D1=82=D1=83=D1=81 "=D0=90=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=
+=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B0" =D0=B2 =D1=81=D0=BE=D0=BE=D1=82=
+=D0=B2=D0=B5=D1=82=D1=81=D1=82=D0=B2=D0=B8=D0=B8 =D1=81 =D0=B2=D1=8B=D0=B1=
+=D1=80=D0=B0=D0=BD=D0=BD=D1=8B=D0=BC =D0=B0=D0=BB=D0=B3=D0=BE=D1=80=D0=B8=
+=D1=82=D0=BC=D0=BE=D0=BC =D0=B0=D0=B3=D1=80=D0=B5=D0=B3=D0=B0=D1=86=D0=B8=
+=D0=B8</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=BD=D0=B0</td>
+<td class=3D"confluenceTd">=D0=9E=D1=82=D0=BC=D0=B5=D0=BD=D0=B5=D0=BD=D0=B0=
+</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=9F=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=
+=D1=82=D0=B5=D0=BB=D1=8C =D0=BE=D1=82=D0=BE=D0=B7=D0=B2=D0=B0=D0=BB =D0=BC=
+=D0=B0=D1=80=D1=88=D1=80=D1=83=D1=82</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id=3D"id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=
+=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=D1=85=
+=D0=BE=D0=B4=D1=8B-=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5=
+=D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B=D0=B4=D0=BB=D1=8F=D1=81=D1=
+=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B8&quot;=D0=A3=D1=87=D0=B0=D1=81=D1=82=
+=D0=BD=D0=B8=D0=BA&quot;(=D1=81=D0=BB=D0=BE=D1=82)">=D0=A1=D1=82=D0=B0=D1=
+=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5 =D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=
+=B4=D1=8B =D0=B4=D0=BB=D1=8F =D1=81=D1=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=
+=B8 "=D0=A3=D1=87=D0=B0=D1=81=D1=82=D0=BD=D0=B8=D0=BA" (=D1=81=D0=BB=D0=BE=
+=D1=82)</h3>
+<div class=3D"table-wrap">
+<table class=3D"wrapped confluenceTable">
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<tbody>
+<tr>
+<th class=3D"confluenceTh">=D0=98=D0=B7</th>
+<th class=3D"confluenceTh">=D0=92</th>
+<th class=3D"confluenceTh">=D0=A2=D1=80=D0=B8=D0=B3=D0=B3=D0=B5=D1=80</th>
+<th class=3D"confluenceTh">=D0=A3=D1=81=D0=BB=D0=BE=D0=B2=D0=B8=D1=8F</th>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9E=D0=B6=D0=B8=D0=B4=D0=B0=D0=B5=D1=82 =D0=
+=BD=D0=B0=D0=B7=D0=BD=D0=B0=D1=87=D0=B5=D0=BD=D0=B8=D1=8F</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0=D0=B7=D0=BD=D0=B0=D1=87=D0=B5=D0=BD=
+</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">
+<p>=D0=A1=D0=BB=D0=BE=D1=82 =D0=BB=D1=8E=D0=B1=D0=BE=D0=B9 =D0=BF=D0=BE =D0=
+=BF=D0=BE=D1=80=D1=8F=D0=B4=D0=BA=D1=83 =D0=B2 =D1=8D=D1=82=D0=B0=D0=BF=D0=
+=B5, =D0=B5=D1=81=D0=BB=D0=B8 =D1=82=D0=B8=D0=BF =D1=81=D0=BE=D0=B3=D0=BB=
+=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D1=8F =D0=BF=D0=B0=D1=80=D0=B0=
+=D0=BB=D0=BB=D0=B5=D0=BB=D1=8C=D0=BD=D1=8B=D0=B9 =D0=B8 =D0=B2=D1=81=D0=B5 =
+=D1=80=D0=B0=D0=B2=D0=BD=D0=BE =D0=BA=D0=B0=D0=BA=D0=BE=D0=B9 =D1=81=D0=BB=
+=D0=BE=D1=82 =D0=BF=D0=BE =D0=BF=D0=BE=D1=80=D1=8F=D0=B4=D0=BA=D1=83</p>
+<p>=D0=BB=D0=B8=D0=B1=D0=BE</p>
+<p>=D0=A1=D0=BB=D0=BE=D1=82 =D0=BF=D0=B5=D1=80=D0=B2=D1=8B=D0=B9 =D0=B2 =D1=
+=8D=D1=82=D0=B0=D0=BF=D0=B5, =D0=BB=D0=B8=D0=B1=D0=BE =D0=BF=D1=80=D0=B5=D0=
+=B4=D1=8B=D0=B4=D1=83=D1=89=D0=B8=D0=B9 =D1=81=D0=BB=D0=BE=D1=82 =D0=BF=D0=
+=B5=D1=80=D0=B5=D1=88=D0=B5=D0=BB =D0=B2 =D1=81=D1=82=D0=B0=D1=82=D1=83=D1=
+=81 "=D0=A0=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B5 =D0=BF=D1=80=D0=B8=D0=BD=D1=
+=8F=D1=82=D0=BE" =D0=BF=D1=80=D0=B8 =D0=BF=D0=BE=D1=81=D0=BB=D0=B5=D0=B4=D0=
+=BE=D0=B2=D0=B0=D1=82=D0=B5=D0=BB=D1=8C=D0=BD=D0=BE=D0=BC =D1=82=D0=B8=D0=
+=BF=D0=B5 =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=
+=B8=D1=8F</p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0=D0=B7=D0=BD=D0=B0=D1=87=D0=B5=D0=BD=
+</td>
+<td class=3D"confluenceTd">=D0=A0=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B5 =D0=
+=BF=D1=80=D0=B8=D0=BD=D1=8F=D1=82=D0=BE</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D1=83=D1=8E=
+=D1=89=D0=B8=D0=B9 =D0=BD=D0=B0=D0=B6=D0=B8=D0=BC=D0=B0=D0=B5=D1=82 =D1=81=
+=D0=BE=D0=BE=D1=82=D0=B2=D0=B5=D1=82=D1=81=D1=82=D0=B2=D1=83=D1=8E=D1=89=D1=
+=83=D1=8E =D0=BA=D0=BD=D0=BE=D0=BF=D0=BA=D1=83</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0=D0=B7=D0=BD=D0=B0=D1=87=D0=B5=D0=BD=
+</td>
+<td class=3D"confluenceTd">=D0=9E=D1=82=D0=BE=D0=B7=D0=B2=D0=B0=D0=BD</td>
+<td class=3D"confluenceTd">systemAction</td>
+<td class=3D"confluenceTd">=D0=AD=D1=82=D0=B0=D0=BF =D0=B7=D0=B0=D0=BA=D1=
+=80=D1=8B=D1=82 =D0=B4=D1=80=D1=83=D0=B3=D0=B8=D0=BC =D1=80=D0=B5=D1=88=D0=
+=B5=D0=BD=D0=B8=D0=B5=D0=BC =D0=BF=D0=BE =D0=BF=D1=80=D0=B0=D0=B2=D0=B8=D0=
+=BB=D0=B0=D0=BC =D0=B0=D0=B3=D1=80=D0=B5=D0=B3=D0=B0=D1=86=D0=B8=D0=B8&nbsp=
+;</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9E=D0=B6=D0=B8=D0=B4=D0=B0=D0=B5=D1=82 =D0=
+=BD=D0=B0=D0=B7=D0=BD=D0=B0=D1=87=D0=B5=D0=BD=D0=B8=D1=8F</td>
+<td class=3D"confluenceTd">=D0=9E=D1=82=D0=BC=D0=B5=D0=BD=D1=91=D0=BD</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=9F=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81 =D0=
+=BE=D1=82=D0=BE=D0=B7=D0=B2=D0=B0=D0=BD</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0=D0=B7=D0=BD=D0=B0=D1=87=D0=B5=D0=BD=
+</td>
+<td class=3D"confluenceTd">=D0=9E=D1=82=D0=BC=D0=B5=D0=BD=D1=91=D0=BD</td>
+<td class=3D"confluenceTd">userAction</td>
+<td class=3D"confluenceTd">=D0=9F=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81 =D0=
+=BE=D1=82=D0=BE=D0=B7=D0=B2=D0=B0=D0=BD</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id=3D"id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=
+=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=D1=85=
+=D0=BE=D0=B4=D1=8B-=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=B5=
+=D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B=D0=B4=D0=BB=D1=8F=D1=81=D1=
+=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B8&quot;=D0=97=D0=B0=D0=BC=D0=B5=D1=87=
+=D0=B0=D0=BD=D0=B8=D0=B5&quot;">=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=
+=D1=8B=D0=B5 =D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D1=8B =D0=B4=D0=BB=
+=D1=8F =D1=81=D1=83=D1=89=D0=BD=D0=BE=D1=81=D1=82=D0=B8 "=D0=97=D0=B0=D0=BC=
+=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B5"</h3>
+<div class=3D"table-wrap">
+<table class=3D"wrapped confluenceTable">
+<colgroup>
+<col>
+<col>
+<col>
+<col>
+</colgroup>
+<tbody>
+<tr>
+<th class=3D"confluenceTh">=D0=98=D0=B7</th>
+<th class=3D"confluenceTh">=D0=92</th>
+<th class=3D"confluenceTh">=D0=A2=D1=80=D0=B8=D0=B3=D0=B3=D0=B5=D1=80</th>
+<th class=3D"confluenceTh">=D0=A3=D1=81=D0=BB=D0=BE=D0=B2=D0=B8=D1=8F</th>
+</tr>
+<tr>
+<td class=3D"confluenceTd">-</td>
+<td class=3D"confluenceTd">=D0=9D=D0=BE=D0=B2=D0=BE=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0=D0=B6=D0=B0=D1=82=D0=B8=D0=B5 =D0=
+=BA=D0=BD=D0=BE=D0=BF=D0=BA=D0=B8 ""</td>
+<td class=3D"confluenceTd">=D0=9D=D0=BE=D0=B2=D0=BE=D0=B5 =D0=B7=D0=B0=D0=
+=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B5 =D0=BE=D1=82 =D1=81=D0=BE=D0=B3=D0=
+=BB=D0=B0=D1=81=D1=83=D1=8E=D1=89=D0=B5=D0=B3=D0=BE/=D0=B4=D0=BE=D0=BF=D0=
+=BE=D0=BB=D0=BD=D0=B8=D1=82=D0=B5=D0=BB=D1=8C=D0=BD=D0=BE=D0=B3=D0=BE =D1=
+=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D1=83=D1=8E=D1=89=D0=B5=D0=B3=D0=BE</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=BE=D0=B2=D0=BE=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B5=D0=B0=D0=BA=D1=82=D1=83=D0=B0=D0=BB=
+=D1=8C=D0=BD=D0=BE=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0=D0=B6=D0=B0=D1=82=D0=B8=D0=B5 =D0=
+=BA=D0=BD=D0=BE=D0=BF=D0=BA=D0=B8 ""</td>
+<td class=3D"confluenceTd">=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D1=83=D1=8E=
+=D1=89=D0=B8=D0=B9 =D0=B8=D0=B7 =D1=87=D0=B8=D1=81=D0=BB=D0=B0 =D1=80=D0=BE=
+=D0=B4=D0=B8=D1=82=D0=B5=D0=BB=D0=B5=D0=B9 =D0=B8=D0=BB=D0=B8 =D0=BE=D1=82=
+=D0=B2=D0=B5=D1=82=D1=81=D1=82=D0=B2=D0=B5=D0=BD=D0=BD=D1=8B=D0=B9 =D0=B7=
+=D0=B0 =D1=8D=D1=82=D0=B0=D0=BF =D0=BF=D1=80=D0=B8=D0=B7=D0=BD=D0=B0=D0=BB =
+=D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B5 =D0=BD=D0=B5=D1=81=
+=D1=83=D1=89=D0=B5=D1=81=D1=82=D0=B2=D0=B5=D0=BD=D0=BD=D1=8B=D0=BC</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=BE=D0=B2=D0=BE=D0=B5</td>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D1=83=D0=B0=D0=BB=D1=8C=D0=BD=
+=D0=BE=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0=D0=B6=D0=B0=D1=82=D0=B8=D0=B5 =D0=
+=BA=D0=BD=D0=BE=D0=BF=D0=BA=D0=B8 ""</td>
+<td class=3D"confluenceTd">=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D1=83=D1=8E=
+=D1=89=D0=B8=D0=B9 =D0=B8=D0=B7 =D1=87=D0=B8=D1=81=D0=BB=D0=B0 =D1=80=D0=BE=
+=D0=B4=D0=B8=D1=82=D0=B5=D0=BB=D0=B5=D0=B9 =D0=B8=D0=BB=D0=B8 =D0=BE=D1=82=
+=D0=B2=D0=B5=D1=82=D1=81=D1=82=D0=B2=D0=B5=D0=BD=D0=BD=D1=8B=D0=B9 =D0=B7=
+=D0=B0 =D1=8D=D1=82=D0=B0=D0=BF =D0=BF=D1=80=D0=B8=D0=B7=D0=BD=D0=B0=D0=BB =
+=D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B5 =D1=81=D1=83=D1=89=
+=D0=B5=D1=81=D1=82=D0=B2=D0=B5=D0=BD=D0=BD=D1=8B=D0=BC</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=BE=D0=B2=D0=BE=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=
+=BE=D1=82=D0=BA=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0=D0=B6=D0=B0=D1=82=D0=B8=D0=B5 =D0=
+=BA=D0=BD=D0=BE=D0=BF=D0=BA=D0=B8 ""</td>
+<td class=3D"confluenceTd">=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D1=83=D1=8E=
+=D1=89=D0=B8=D0=B9 =D0=B8=D0=B7 =D1=87=D0=B8=D1=81=D0=BB=D0=B0 =D1=80=D0=BE=
+=D0=B4=D0=B8=D1=82=D0=B5=D0=BB=D0=B5=D0=B9 =D0=B8=D0=BB=D0=B8 =D0=BE=D1=82=
+=D0=B2=D0=B5=D1=82=D1=81=D1=82=D0=B2=D0=B5=D0=BD=D0=BD=D1=8B=D0=B9 =D0=B7=
+=D0=B0 =D1=8D=D1=82=D0=B0=D0=BF =D0=B2=D0=B5=D1=80=D0=BD=D1=83=D0=BB =D0=B7=
+=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B5 =D0=B0=D0=B2=D1=82=D0=BE=
+=D1=80=D1=83 =D0=BD=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=BA=
+=D1=83</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B5=D0=B0=D0=BA=D1=82=D1=83=D0=B0=D0=BB=
+=D1=8C=D0=BD=D0=BE=D0=B5</td>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D1=83=D0=B0=D0=BB=D1=8C=D0=BD=
+=D0=BE=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0=D0=B6=D0=B0=D1=82=D0=B8=D0=B5 =D0=
+=BA=D0=BD=D0=BE=D0=BF=D0=BA=D0=B8 ""</td>
+<td class=3D"confluenceTd">=D0=9E=D1=82=D0=B2=D0=B5=D1=82=D1=81=D1=82=D0=B2=
+=D0=B5=D0=BD=D0=BD=D1=8B=D0=B9 =D0=B7=D0=B0 =D1=8D=D1=82=D0=B0=D0=BF =D0=B8=
+=D0=B7=D0=BC=D0=B5=D0=BD=D1=8F=D0=B5=D1=82 =D1=80=D0=B5=D1=88=D0=B5=D0=BD=
+=D0=B8=D0=B5 =D0=BF=D0=BE =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=
+=D1=8E</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D1=83=D0=B0=D0=BB=D1=8C=D0=BD=
+=D0=BE=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B5=D0=B0=D0=BA=D1=82=D1=83=D0=B0=D0=BB=
+=D1=8C=D0=BD=D0=BE=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0=D0=B6=D0=B0=D1=82=D0=B8=D0=B5 =D0=
+=BA=D0=BD=D0=BE=D0=BF=D0=BA=D0=B8 ""</td>
+<td class=3D"confluenceTd">=D0=9E=D1=82=D0=B2=D0=B5=D1=82=D1=81=D1=82=D0=B2=
+=D0=B5=D0=BD=D0=BD=D1=8B=D0=B9 =D0=B7=D0=B0 =D1=8D=D1=82=D0=B0=D0=BF =D0=B8=
+=D0=B7=D0=BC=D0=B5=D0=BD=D1=8F=D0=B5=D1=82 =D1=80=D0=B5=D1=88=D0=B5=D0=BD=
+=D0=B8=D0=B5 =D0=BF=D0=BE =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=
+=D1=8E</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B5=D0=B0=D0=BA=D1=82=D1=83=D0=B0=D0=BB=
+=D1=8C=D0=BD=D0=BE=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=
+=BE=D1=82=D0=BA=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0=D0=B6=D0=B0=D1=82=D0=B8=D0=B5 =D0=
+=BA=D0=BD=D0=BE=D0=BF=D0=BA=D0=B8 ""</td>
+<td class=3D"confluenceTd">=D0=9E=D1=82=D0=B2=D0=B5=D1=82=D1=81=D1=82=D0=B2=
+=D0=B5=D0=BD=D0=BD=D1=8B=D0=B9 =D0=B7=D0=B0 =D1=8D=D1=82=D0=B0=D0=BF =D0=B8=
+=D0=B7=D0=BC=D0=B5=D0=BD=D1=8F=D0=B5=D1=82 =D1=80=D0=B5=D1=88=D0=B5=D0=BD=
+=D0=B8=D0=B5 =D0=BF=D0=BE =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=
+=D1=8E =D0=B8 =D0=BE=D1=82=D0=BF=D1=80=D0=B0=D0=B2=D0=BB=D1=8F=D0=B5=D1=82 =
+=D0=B5=D0=B3=D0=BE =D0=BD=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=BE=D1=82=
+=D0=BA=D1=83</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D1=83=D0=B0=D0=BB=D1=8C=D0=BD=
+=D0=BE=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=
+=BE=D1=82=D0=BA=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0=D0=B6=D0=B0=D1=82=D0=B8=D0=B5 =D0=
+=BA=D0=BD=D0=BE=D0=BF=D0=BA=D0=B8 ""</td>
+<td class=3D"confluenceTd">=D0=9E=D1=82=D0=B2=D0=B5=D1=82=D1=81=D1=82=D0=B2=
+=D0=B5=D0=BD=D0=BD=D1=8B=D0=B9 =D0=B7=D0=B0 =D1=8D=D1=82=D0=B0=D0=BF =D0=B8=
+=D0=B7=D0=BC=D0=B5=D0=BD=D1=8F=D0=B5=D1=82 =D1=80=D0=B5=D1=88=D0=B5=D0=BD=
+=D0=B8=D0=B5 =D0=BF=D0=BE =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=
+=D1=8E =D0=B8 =D0=BE=D1=82=D0=BF=D1=80=D0=B0=D0=B2=D0=BB=D1=8F=D0=B5=D1=82 =
+=D0=B5=D0=B3=D0=BE =D0=BD=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=BE=D1=82=
+=D0=BA=D1=83</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=
+=BE=D1=82=D0=BA=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=BE=D0=B2=D0=BE=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0=D0=B6=D0=B0=D1=82=D0=B8=D0=B5 =D0=
+=BA=D0=BD=D0=BE=D0=BF=D0=BA=D0=B8 ""</td>
+<td class=3D"confluenceTd">=D0=90=D0=B2=D1=82=D0=BE=D1=80 =D0=B7=D0=B0=D0=
+=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F =D0=B8=D0=B7=D0=BC=D0=B5=D0=BD=D0=
+=B8=D0=BB =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B5</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D1=83=D0=B0=D0=BB=D1=8C=D0=BD=
+=D0=BE=D0=B5</td>
+<td class=3D"confluenceTd">=D0=A3=D1=81=D1=82=D1=80=D0=B0=D0=BD=D0=B5=D0=BD=
+=D0=BE</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0=D0=B6=D0=B0=D1=82=D0=B8=D0=B5 =D0=
+=BA=D0=BD=D0=BE=D0=BF=D0=BA=D0=B8 ""</td>
+<td class=3D"confluenceTd">=D0=98=D0=BD=D0=B8=D1=86=D0=B8=D0=B0=D1=82=D0=BE=
+=D1=80 =D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81=D0=B0 =D1=83=D1=81=D1=82=
+=D1=80=D0=B0=D0=BD=D0=B8=D0=BB =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=
+=D0=B8=D0=B5</td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D1=83=D0=B0=D0=BB=D1=8C=D0=BD=
+=D0=BE=D0=B5</td>
+<td class=3D"confluenceTd">=D0=9E=D1=82=D0=BA=D0=BB=D0=BE=D0=BD=D0=B5=D0=BD=
+=D0=BE</td>
+<td class=3D"confluenceTd">=D0=9D=D0=B0=D0=B6=D0=B0=D1=82=D0=B8=D0=B5 =D0=
+=BA=D0=BD=D0=BE=D0=BF=D0=BA=D0=B8 ""</td>
+<td class=3D"confluenceTd">=D0=98=D0=BD=D0=B8=D1=86=D0=B8=D0=B0=D1=82=D0=BE=
+=D1=80 =D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81=D0=B0 =D0=BE=D1=82=D0=BA=
+=D0=BB=D0=BE=D0=BD=D0=B8=D0=BB =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=
+=D0=B8=D0=B5</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id=3D"id-02.08.02.08=D0=A1=D1=82=D0=B0=D1=82=D1=83=D1=81=D0=BD=D1=8B=D0=
+=B5=D0=BC=D0=BE=D0=B4=D0=B5=D0=BB=D0=B8=D0=B8=D0=BF=D0=B5=D1=80=D0=B5=D1=85=
+=D0=BE=D0=B4=D1=8B-=D0=A0=D0=B5=D0=B5=D1=81=D1=82=D1=80=D0=BF=D0=B5=D1=80=
+=D0=B5=D1=85=D0=BE=D0=B4=D0=BE=D0=B2=D0=B4=D0=BB=D1=8F=D1=82=D0=B8=D0=BF=D0=
+=B0=D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81=D0=B0pir.approval">=D0=A0=D0=
+=B5=D0=B5=D1=81=D1=82=D1=80 =D0=BF=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D0=
+=BE=D0=B2 =D0=B4=D0=BB=D1=8F =D1=82=D0=B8=D0=BF=D0=B0 =D0=BF=D1=80=D0=BE=D1=
+=86=D0=B5=D1=81=D1=81=D0=B0 pir.approval</h2>
+<div class=3D"table-wrap">
+<table class=3D"relative-table wrapped confluenceTable" style=3D"width: 132=
+.423%;">
+<colgroup>
+<col style=3D"width: 6.74318%;">
+<col style=3D"width: 3.02755%;">
+<col style=3D"width: 9.15146%;">
+<col style=3D"width: 15.4818%;">
+<col style=3D"width: 10.3212%;">
+<col style=3D"width: 7.56888%;">
+<col style=3D"width: 8.46338%;">
+<col style=3D"width: 11.6974%;">
+<col style=3D"width: 14.1744%;">
+<col style=3D"width: 13.3487%;">
+</colgroup>
+<tbody>
+<tr>
+<td class=3D"highlight-#f4f5f7 confluenceTd" data-highlight-colour=3D"#f4f5=
+f7"><strong title=3D"">=D0=A1=D1=86=D0=B5=D0=BD=D0=B0=D1=80=D0=B8=D0=B9</st=
+rong></td>
+<td class=3D"highlight-grey confluenceTd" data-highlight-colour=3D"grey"><s=
+trong title=3D"">=E2=84=96</strong></td>
+<td class=3D"highlight-grey confluenceTd" data-highlight-colour=3D"grey"><s=
+trong title=3D"">=D0=9E=D0=B1=D1=8A=D0=B5=D0=BA=D1=82</strong></td>
+<td class=3D"highlight-grey confluenceTd" data-highlight-colour=3D"grey"><s=
+trong title=3D"">=D0=9F=D0=B5=D1=80=D0=B5=D1=85=D0=BE=D0=B4</strong></td>
+<td class=3D"highlight-grey confluenceTd" data-highlight-colour=3D"grey"><s=
+trong title=3D"">=D0=98=D0=BD=D0=B8=D1=86=D0=B8=D0=B0=D1=82=D0=BE=D1=80 =C2=
+=B7 =D1=82=D1=80=D0=B8=D0=B3=D0=B3=D0=B5=D1=80</strong></td>
+<td class=3D"highlight-grey confluenceTd" data-highlight-colour=3D"grey"><s=
+trong title=3D"">=D0=98=D0=B7</strong></td>
+<td class=3D"highlight-grey confluenceTd" data-highlight-colour=3D"grey"><s=
+trong title=3D"">=D0=92</strong></td>
+<td class=3D"highlight-grey confluenceTd" data-highlight-colour=3D"grey"><s=
+trong title=3D"">=D0=9E=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=B5</strong><=
+/td>
+<td class=3D"highlight-grey confluenceTd" data-highlight-colour=3D"grey"><s=
+trong title=3D"">=D0=A3=D1=81=D0=BB=D0=BE=D0=B2=D0=B8=D1=8F =D0=B8 =D0=BF=
+=D1=80=D0=BE=D0=B2=D0=B5=D1=80=D0=BA=D0=B8</strong></td>
+<td class=3D"highlight-grey confluenceTd" data-highlight-colour=3D"grey"><s=
+trong title=3D"">=D0=94=D0=B5=D0=B9=D1=81=D1=82=D0=B2=D0=B8=D1=8F =D0=B8 =
+=D1=8D=D1=84=D1=84=D0=B5=D0=BA=D1=82=D1=8B</strong></td>
+</tr>
+<tr>
+<td class=3D"highlight-#f4f5f7 confluenceTd" colspan=3D"10" data-highlight-=
+colour=3D"#f4f5f7">
+<p title=3D""><strong>=D0=A1=D1=82=D0=B0=D1=80=D1=82 =D0=BF=D1=80=D0=BE=D1=
+=86=D0=B5=D1=81=D1=81=D0=B0</strong></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">P-S-01</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">PROCESS&nbsp;</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">StartProcess</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=98=D0=BD=D0=B8=D1=86=D0=B8=D0=
+=B0=D1=82=D0=BE=D1=80 =C2=B7 =F0=9F=91=A4</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A7=D0=B5=D1=80=D0=BD=D0=BE=D0=
+=B2=D0=B8=D0=BA</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=B0 =D0=B2=D1=85=D0=BE=D0=
+=B4=D0=BD=D0=BE=D0=BC =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D0=B5</spa=
+n></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=97=D0=B0=D0=BF=D1=83=D1=81=D0=
+=BA =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D1=
+=8F: =D0=BC=D0=B0=D1=80=D1=88=D1=80=D1=83=D1=82 =D0=B7=D0=B0=D1=84=D0=B8=D0=
+=BA=D1=81=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BD, =D1=8D=D1=82=D0=B0=D0=BF=D1=
+=8B =D0=BF=D0=BE=D1=88=D0=BB=D0=B8 =D0=B2 =D1=80=D0=B0=D0=B1=D0=BE=D1=82=D1=
+=83</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=
+=D0=BE=D0=B2=D0=B0=D1=82=D0=B5=D0=BB=D1=8C =E2=80=94 =D0=B8=D0=BD=D0=B8=D1=
+=86=D0=B8=D0=B0=D1=82=D0=BE=D1=80 =D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=
+=81=D0=B0;</span><br><span style=3D"color: rgb(0,51,102);">2) =D0=B7=D0=B0=
+=D0=BF=D0=BE=D0=BB=D0=BD=D0=B5=D0=BD=D1=8B =D0=B2=D1=81=D0=B5 =D0=BE=D0=B1=
+=D1=8F=D0=B7=D0=B0=D1=82=D0=B5=D0=BB=D1=8C=D0=BD=D1=8B=D0=B5 =D1=81=D0=BB=
+=D0=BE=D1=82=D1=8B;</span><br><span style=3D"color: rgb(0,51,102);">3) =D1=
+=83 =D0=B2=D1=81=D0=B5=D1=85 =D1=8D=D1=82=D0=B0=D0=BF=D0=BE=D0=B2 =D1=81=D1=
+=80=D0=BE=D0=BA =D0=B1=D0=BE=D0=BB=D1=8C=D1=88=D0=B5 =D0=BD=D1=83=D0=BB=D1=
+=8F;</span><br><span style=3D"color: rgb(0,51,102);">4) =D1=88=D0=B0=D0=B1=
+=D0=BB=D0=BE=D0=BD =D0=BE=D0=BF=D1=83=D0=B1=D0=BB=D0=B8=D0=BA=D0=BE=D0=B2=
+=D0=B0=D0=BD;</span><br><span style=3D"color: rgb(0,51,102);">5) =D0=B2 =D0=
+=BC=D0=B0=D1=80=D1=88=D1=80=D1=83=D1=82=D0=B5 =D0=B5=D1=81=D1=82=D1=8C =D1=
+=85=D0=BE=D1=82=D1=8F =D0=B1=D1=8B =D0=BE=D0=B4=D0=B8=D0=BD =D1=8D=D1=82=D0=
+=B0=D0=BF</span></p>
+<p><span style=3D"color: rgb(0,51,102);">6) =D0=92 =D0=BC=D0=B0=D1=80=D1=88=
+=D1=80=D1=83=D1=82=D0=B5 =D0=B5=D1=81=D1=82=D1=8C =D1=8D=D1=82=D0=B0=D0=BF =
+=D1=81 =D1=82=D0=B8=D0=BF=D0=BE=D0=BC "=D0=92=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=
+=D0=B9 =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C"</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=B7=D0=B0=D1=84=D0=B8=D0=BA=
+=D1=81=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D0=B2=D1=80=D0=B5=D0=BC=
+=D1=8F =D1=81=D1=82=D0=B0=D1=80=D1=82=D0=B0 =D0=BF=D1=80=D0=BE=D1=86=D0=B5=
+=D1=81=D1=81=D0=B0;</span><br><span style=3D"color: rgb(0,51,102);">2) <spa=
+n class=3D"inline-comment-marker" data-ref=3D"6ef627cb-d6fa-45d5-917b-2db33=
+db2c551">=D0=B0=D0=BA=D1=82=D0=B8=D0=B2=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=
+=D1=8C =D0=BF=D0=B5=D1=80=D0=B2=D1=8B=D0=B9 =D1=8D=D1=82=D0=B0=D0=BF;</span=
+></span><br><span style=3D"color: rgb(0,51,102);">3) <span class=3D"inline-=
+comment-marker" data-ref=3D"3cadca5b-ad86-4893-b19d-93bd72afbed4">=D1=81=D0=
+=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=
+=81=D1=81 =D0=B7=D0=B0=D0=BF=D1=83=D1=89=D0=B5=D0=BD=C2=BB;</span></span><b=
+r><span style=3D"color: rgb(0,51,102);">4) <span class=3D"inline-comment-ma=
+rker" data-ref=3D"84b413d0-1f02-428c-8287-6da453131081">=D0=B7=D0=B0=D0=BF=
+=D0=B8=D1=81=D1=8C =D0=B0=D1=83=D0=B4=D0=B8=D1=82=D0=B0</span></span></p></=
+td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=B0 =D1=81=D0=BE=D0=B3=D0=
+=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B8</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=97=D0=B0=D0=BF=D1=83=D1=81=D0=
+=BA =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D1=
+=8F: =D0=BC=D0=B0=D1=80=D1=88=D1=80=D1=83=D1=82 =D0=B7=D0=B0=D1=84=D0=B8=D0=
+=BA=D1=81=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BD, =D1=8D=D1=82=D0=B0=D0=BF=D1=
+=8B =D0=BF=D0=BE=D1=88=D0=BB=D0=B8 =D0=B2 =D1=80=D0=B0=D0=B1=D0=BE=D1=82=D1=
+=83</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=
+=D0=BE=D0=B2=D0=B0=D1=82=D0=B5=D0=BB=D1=8C =E2=80=94 =D0=B8=D0=BD=D0=B8=D1=
+=86=D0=B8=D0=B0=D1=82=D0=BE=D1=80 =D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=
+=81=D0=B0;</span><br><span style=3D"color: rgb(0,51,102);">2) =D0=B7=D0=B0=
+=D0=BF=D0=BE=D0=BB=D0=BD=D0=B5=D0=BD=D1=8B =D0=B2=D1=81=D0=B5 =D0=BE=D0=B1=
+=D1=8F=D0=B7=D0=B0=D1=82=D0=B5=D0=BB=D1=8C=D0=BD=D1=8B=D0=B5 =D1=81=D0=BB=
+=D0=BE=D1=82=D1=8B;</span><br><span style=3D"color: rgb(0,51,102);">3) =D1=
+=83 =D0=B2=D1=81=D0=B5=D1=85 =D1=8D=D1=82=D0=B0=D0=BF=D0=BE=D0=B2 =D1=81=D1=
+=80=D0=BE=D0=BA =D0=B1=D0=BE=D0=BB=D1=8C=D1=88=D0=B5 =D0=BD=D1=83=D0=BB=D1=
+=8F;</span><br><span style=3D"color: rgb(0,51,102);">4) =D1=88=D0=B0=D0=B1=
+=D0=BB=D0=BE=D0=BD =D0=BE=D0=BF=D1=83=D0=B1=D0=BB=D0=B8=D0=BA=D0=BE=D0=B2=
+=D0=B0=D0=BD;</span><br><span style=3D"color: rgb(0,51,102);">5) =D0=B2 =D0=
+=BC=D0=B0=D1=80=D1=88=D1=80=D1=83=D1=82=D0=B5 =D0=B5=D1=81=D1=82=D1=8C =D1=
+=85=D0=BE=D1=82=D1=8F =D0=B1=D1=8B =D0=BE=D0=B4=D0=B8=D0=BD =D1=8D=D1=82=D0=
+=B0=D0=BF</span></p>
+<p><span style=3D"color: rgb(0,51,102);">6) <span class=3D"inline-comment-m=
+arker" data-ref=3D"30e1c550-7d4e-4bba-ab23-8c9d8a3b923c">=D0=92 =D0=BC=D0=
+=B0=D1=80=D1=88=D1=80=D1=83=D1=82=D0=B5 =D0=B5=D1=81=D1=82=D1=8C =D1=8D=D1=
+=82=D0=B0=D0=BF =D1=81 =D1=82=D0=B8=D0=BF=D0=BE=D0=BC "=D0=A1=D0=BE=D0=B3=
+=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5" =D0=B8 =D0=BD=D0=B5=
+=D1=82 =D1=8D=D1=82=D0=B0=D0=BF=D0=B0 =D1=81 =D1=82=D0=B8=D0=BF=D0=BE=D0=BC=
+ =D0=B2=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =D0=BA=D0=BE=D0=BD=D1=82=D1=80=
+=D0=BE=D0=BB=D1=8C =D0=B8 =D0=BF=D0=BE=D0=B4=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=
+=D0=B8=D0=B5</span></span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=B7=D0=B0=D1=84=D0=B8=D0=BA=
+=D1=81=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D0=B2=D1=80=D0=B5=D0=BC=
+=D1=8F =D1=81=D1=82=D0=B0=D1=80=D1=82=D0=B0 =D0=BF=D1=80=D0=BE=D1=86=D0=B5=
+=D1=81=D1=81=D0=B0;</span><br><span style=3D"color: rgb(0,51,102);">2) <spa=
+n class=3D"inline-comment-marker" data-ref=3D"6591f20f-66e9-4ec9-9133-66679=
+7c914c9">=D0=B0=D0=BA=D1=82=D0=B8=D0=B2=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=
+=D1=8C =D0=BF=D0=B5=D1=80=D0=B2=D1=8B=D0=B9 =D1=8D=D1=82=D0=B0=D0=BF;</span=
+></span><br><span style=3D"color: rgb(0,51,102);">3) =D1=81=D0=BE=D0=B1=D1=
+=8B=D1=82=D0=B8=D0=B5 =C2=AB=D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81 =D0=
+=B7=D0=B0=D0=BF=D1=83=D1=89=D0=B5=D0=BD=C2=BB;</span><br><span style=3D"col=
+or: rgb(0,51,102);">4) =D0=B7=D0=B0=D0=BF=D0=B8=D1=81=D1=8C =D0=B0=D1=83=D0=
+=B4=D0=B8=D1=82=D0=B0</span></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=B0 =D0=BF=D0=BE=D0=B4=D0=
+=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=B8</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=97=D0=B0=D0=BF=D1=83=D1=81=D0=
+=BA =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D1=
+=8F: =D0=BC=D0=B0=D1=80=D1=88=D1=80=D1=83=D1=82 =D0=B7=D0=B0=D1=84=D0=B8=D0=
+=BA=D1=81=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BD, =D1=8D=D1=82=D0=B0=D0=BF=D1=
+=8B =D0=BF=D0=BE=D1=88=D0=BB=D0=B8 =D0=B2 =D1=80=D0=B0=D0=B1=D0=BE=D1=82=D1=
+=83</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=
+=D0=BE=D0=B2=D0=B0=D1=82=D0=B5=D0=BB=D1=8C =E2=80=94 =D0=B8=D0=BD=D0=B8=D1=
+=86=D0=B8=D0=B0=D1=82=D0=BE=D1=80 =D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=
+=81=D0=B0;</span><br><span style=3D"color: rgb(0,51,102);">2) =D0=B7=D0=B0=
+=D0=BF=D0=BE=D0=BB=D0=BD=D0=B5=D0=BD=D1=8B =D0=B2=D1=81=D0=B5 =D0=BE=D0=B1=
+=D1=8F=D0=B7=D0=B0=D1=82=D0=B5=D0=BB=D1=8C=D0=BD=D1=8B=D0=B5 =D1=81=D0=BB=
+=D0=BE=D1=82=D1=8B;</span><br><span style=3D"color: rgb(0,51,102);">3) =D1=
+=83 =D0=B2=D1=81=D0=B5=D1=85 =D1=8D=D1=82=D0=B0=D0=BF=D0=BE=D0=B2 =D1=81=D1=
+=80=D0=BE=D0=BA =D0=B1=D0=BE=D0=BB=D1=8C=D1=88=D0=B5 =D0=BD=D1=83=D0=BB=D1=
+=8F;</span><br><span style=3D"color: rgb(0,51,102);">4) =D1=88=D0=B0=D0=B1=
+=D0=BB=D0=BE=D0=BD =D0=BE=D0=BF=D1=83=D0=B1=D0=BB=D0=B8=D0=BA=D0=BE=D0=B2=
+=D0=B0=D0=BD;</span><br><span style=3D"color: rgb(0,51,102);">5) =D0=B2 =D0=
+=BC=D0=B0=D1=80=D1=88=D1=80=D1=83=D1=82=D0=B5 =D0=B5=D1=81=D1=82=D1=8C =D1=
+=85=D0=BE=D1=82=D1=8F =D0=B1=D1=8B =D0=BE=D0=B4=D0=B8=D0=BD =D1=8D=D1=82=D0=
+=B0=D0=BF</span></p>
+<p><span style=3D"color: rgb(0,51,102);">6) =D0=92 =D0=BC=D0=B0=D1=80=D1=88=
+=D1=80=D1=83=D1=82=D0=B5 =D0=B5=D1=81=D1=82=D1=8C =D1=8D=D1=82=D0=B0=D0=BF =
+=D1=81 =D1=82=D0=B8=D0=BF=D0=BE=D0=BC "=D0=9F=D0=BE=D0=B4=D0=BF=D0=B8=D1=81=
+=D0=B0=D0=BD=D0=B8=D0=B5" =D0=B8 =D0=BD=D0=B5=D1=82 =D0=B2=D1=85=D0=BE=D0=
+=B4=D0=BD=D0=BE=D0=B3=D0=BE =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=
+=8F =D0=B8 <span class=3D"inline-comment-marker" data-ref=3D"14d168b6-bddf-=
+4263-b42b-ea1188ba9fd1">=D0=BF=D0=BE=D0=B4=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=
+=B8=D1=8F</span></span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=B7=D0=B0=D1=84=D0=B8=D0=BA=
+=D1=81=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D0=B2=D1=80=D0=B5=D0=BC=
+=D1=8F =D1=81=D1=82=D0=B0=D1=80=D1=82=D0=B0 =D0=BF=D1=80=D0=BE=D1=86=D0=B5=
+=D1=81=D1=81=D0=B0;</span><br><span style=3D"color: rgb(0,51,102);"><span c=
+lass=3D"inline-comment-marker" data-ref=3D"c4b40738-f201-4393-8fe7-6c09677d=
+1652">2) =D0=B0=D0=BA=D1=82=D0=B8=D0=B2=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=
+=D1=8C =D0=BF=D0=B5=D1=80=D0=B2=D1=8B=D0=B9 =D1=8D=D1=82=D0=B0=D0=BF;</span=
+></span><br><span style=3D"color: rgb(0,51,102);"><span class=3D"inline-com=
+ment-marker" data-ref=3D"c4b40738-f201-4393-8fe7-6c09677d1652">3) =D1=81=D0=
+=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=
+=81=D1=81 =D0=B7=D0=B0=D0=BF=D1=83=D1=89=D0=B5=D0=BD=C2=BB;</span></span><b=
+r><span style=3D"color: rgb(0,51,102);"><span class=3D"inline-comment-marke=
+r" data-ref=3D"c4b40738-f201-4393-8fe7-6c09677d1652">4) =D0=B7=D0=B0=D0=BF=
+=D0=B8=D1=81=D1=8C =D0=B0=D1=83=D0=B4=D0=B8=D1=82=D0=B0</span></span></p></=
+td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">S-S-01</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">STAGE&nbsp;</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">ActivateStage</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=B8=D1=81=D1=82=D0=B5=D0=
+=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F =D0=B8=D0=B7 StartProcess / ActivateNex=
+tStage / ApproveRoute</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9E=D0=B6=D0=B8=D0=B4=D0=B0=D0=
+=B5=D1=82</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=
+=B5=D0=BD</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=
+=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D1=8D=D1=82=D0=B0=D0=BF: =D0=BD=D0=
+=B0=D0=B7=D0=BD=D0=B0=D1=87=D0=B8=D1=82=D1=8C =D0=B7=D0=B0=D0=B4=D0=B0=D1=
+=87=D0=B8 =D0=B8 =D1=80=D0=B0=D1=81=D1=81=D1=87=D0=B8=D1=82=D0=B0=D1=82=D1=
+=8C =D1=81=D1=80=D0=BE=D0=BA</span></p></td>
+<td class=3D"confluenceTd">
+<ul>
+<li><span style=3D"color: rgb(0,51,102);"><span class=3D"inline-comment-mar=
+ker" data-ref=3D"6dfaffaa-e61a-4070-90da-4745aabfd55e">G-S-001</span> Previ=
+ousStageCompleted =D0=BF=D1=80=D0=B5=D0=B4=D1=8B=D0=B4=D1=83=D1=89=D0=B8=D0=
+=B9 =D1=8D=D1=82=D0=B0=D0=BF Approved / ApprovedWithComments / Completed; =
+=D0=B4=D0=BB=D1=8F =D0=BF=D0=B5=D1=80=D0=B2=D0=BE=D0=B3=D0=BE =D1=8D=D1=82=
+=D0=B0=D0=BF=D0=B0 =E2=80=94 true</span></li>
+<li><span style=3D"color: rgb(0,51,102);"><span class=3D"inline-comment-mar=
+ker" data-ref=3D"3e3bd6c4-ccb5-409e-b3d3-5680326e6fd2">=D0=9F=D1=80=D0=BE=
+=D1=86=D0=B5=D1=81=D1=81 =D0=9D=D0=B0 =D0=B2=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=
+=D0=BC =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D0=B5/=D0=9D=D0=B0 =D0=B2=
+=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=BC =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=
+=D0=BB=D0=B5/=D0=9D=D0=B0 =D0=B2=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=BC =D0=BA=
+=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D0=B5</span></span></li>
+<li><span style=3D"color: rgb(0,51,102);">=D0=A3=D1=87=D0=B0=D1=81=D1=82=D0=
+=BD=D0=B8=D0=BA=D0=B8 =D0=BD=D0=B0=D0=B7=D0=BD=D0=B0=D1=87=D0=B5=D0=BD=D1=
+=8B</span></li>
+</ul></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D1=81=D0=BE=D0=B7=D0=B4=D0=B0=
+=D1=82=D1=8C =D0=B8=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D1=8E =D1=8D=D1=82=
+=D0=B0=D0=BF=D0=B0: =D0=BF=D0=B5=D1=80=D0=B2=D1=83=D1=8E =D0=B8=D0=BB=D0=B8=
+ =D1=81=D0=BB=D0=B5=D0=B4=D1=83=D1=8E=D1=89=D1=83=D1=8E =D0=BF=D0=BE =D0=BD=
+=D0=BE=D0=BC=D0=B5=D1=80=D1=83;</span><br><span style=3D"color: rgb(0,51,10=
+2);">2) <span class=3D"inline-comment-marker" data-ref=3D"320f7b45-ec32-470=
+1-841e-ed2709b0dff6">=D0=BD=D0=B0=D0=B7=D0=BD=D0=B0=D1=87=D0=B8=D1=82=D1=8C=
+ =D0=B7=D0=B0=D0=B4=D0=B0=D1=87=D0=B8 =D1=83=D1=87=D0=B0=D1=81=D1=82=D0=BD=
+=D0=B8=D0=BA=D0=B0=D0=BC</span>: =D0=BF=D1=80=D0=B8 =D0=BF=D0=B0=D1=80=D0=
+=B0=D0=BB=D0=BB=D0=B5=D0=BB=D1=8C=D0=BD=D0=BE=D0=BC =D0=BF=D0=BE=D1=80=D1=
+=8F=D0=B4=D0=BA=D0=B5 =E2=80=94 =D0=B2=D1=81=D0=B5=D0=BC, =D0=BF=D1=80=D0=
+=B8 =D0=BF=D0=BE=D1=81=D0=BB=D0=B5=D0=B4=D0=BE=D0=B2=D0=B0=D1=82=D0=B5=D0=
+=BB=D1=8C=D0=BD=D0=BE=D0=BC =E2=80=94 =D0=BF=D0=B5=D1=80=D0=B2=D0=BE=D0=BC=
+=D1=83;</span><br><span style=3D"color: rgb(0,51,102);">3) =D0=B7=D0=B0=D1=
+=84=D0=B8=D0=BA=D1=81=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D0=B2=D1=
+=80=D0=B5=D0=BC=D1=8F =D1=81=D1=82=D0=B0=D1=80=D1=82=D0=B0 =D1=8D=D1=82=D0=
+=B0=D0=BF=D0=B0;</span><br><span style=3D"color: rgb(0,51,102);">4) =D1=80=
+=D0=B0=D1=81=D1=81=D1=87=D0=B8=D1=82=D0=B0=D1=82=D1=8C =D1=81=D1=80=D0=BE=
+=D0=BA =D1=8D=D1=82=D0=B0=D0=BF=D0=B0;</span><br><span style=3D"color: rgb(=
+0,51,102);">5) <span class=3D"inline-comment-marker" data-ref=3D"6662b665-c=
+cd0-44a8-9768-26a5d5585ce1">=D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=
+=AB=D1=8D=D1=82=D0=B0=D0=BF =D0=B0=D0=BA=D1=82=D0=B8=D0=B2=D0=B8=D1=80=D0=
+=BE=D0=B2=D0=B0=D0=BD=C2=BB;</span></span><br><span style=3D"color: rgb(0,5=
+1,102);"><span class=3D"inline-comment-marker" data-ref=3D"6662b665-ccd0-44=
+a8-9768-26a5d5585ce1">6) =D0=B7=D0=B0=D0=BF=D0=B8=D1=81=D1=8C =D0=B0=D1=83=
+=D0=B4=D0=B8=D1=82=D0=B0</span></span></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">PA-01</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">PARTICIPANT</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">AssignTask</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=B8=D1=81=D1=82=D0=B5=D0=
+=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F <span class=3D"inline-comment-marker" d=
+ata-ref=3D"7b77b6a3-927a-4be5-835b-ed954deb8985">A-S-001 / A-S-009</span></=
+span></p></td>
+<td style=3D"text-align: left;vertical-align: top;" class=3D"confluenceTd">=
+<span style=3D"color: rgb(0,51,102);">=D0=9E=D0=B6=D0=B8=D0=B4=D0=B0=D0=B5=
+=D1=82 =D0=BD=D0=B0=D0=B7=D0=BD=D0=B0=D1=87=D0=B5=D0=BD=D0=B8=D1=8F</span><=
+/td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=B0=D0=B7=D0=BD=D0=B0=D1=
+=87=D0=B5=D0=BD</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);"><span class=3D"inline-comment-mark=
+er" data-ref=3D"1caffc2c-9864-4313-b536-0b28546ca09b">=D0=92=D1=8B=D0=B4=D0=
+=B0=D1=82=D1=8C =D0=B7=D0=B0=D0=B4=D0=B0=D1=87=D1=83 =D1=81=D0=BB=D0=B5=D0=
+=B4=D1=83=D1=8E=D1=89=D0=B5=D0=BC=D1=83 =D1=83=D1=87=D0=B0=D1=81=D1=82=D0=
+=BD=D0=B8=D0=BA=D1=83 =D0=BF=D1=80=D0=B8 =D0=BF=D0=BE=D1=81=D0=BB=D0=B5=D0=
+=B4=D0=BE=D0=B2=D0=B0=D1=82=D0=B5=D0=BB=D1=8C=D0=BD=D0=BE=D0=BC =D0=BF=D0=
+=BE=D1=80=D1=8F=D0=B4=D0=BA=D0=B5</span></span></p></td>
+<td class=3D"confluenceTd">
+<ul>
+<li><span style=3D"color: rgb(0,51,102);"><span class=3D"inline-comment-mar=
+ker" data-ref=3D"3f066b83-72c2-4af4-be76-3fff858acbbc">G-PA-007</span> <spa=
+n class=3D"inline-comment-marker" data-ref=3D"0769ed7c-8489-47d3-b536-fae8d=
+46798a7">CanAssignTask =E2=80=94 executionOrder =3D Sequential</span></span=
+></li>
+<li><span style=3D"color: rgb(0,51,102);"><span class=3D"inline-comment-mar=
+ker" data-ref=3D"0ab8a13f-39da-4dab-9146-109cb524e6bd">=D1=83=D1=87=D0=B0=
+=D1=81=D1=82=D0=BD=D0=B8=D0=BA Pending</span></span></li>
+<li><span style=3D"color: rgb(0,51,102);"><span class=3D"inline-comment-mar=
+ker" data-ref=3D"0ab8a13f-39da-4dab-9146-109cb524e6bd">=D0=B2=D1=81=D0=B5 =
+=D1=83=D1=87=D0=B0=D1=81=D1=82=D0=BD=D0=B8=D0=BA=D0=B8 =D1=81 =D0=BC=D0=B5=
+=D0=BD=D1=8C=D1=88=D0=B8=D0=BC orderIdx =E2=80=94 =D0=A0=D0=B5=D1=88=D0=B5=
+=D0=BD=D0=B8=D0=B5 =D0=BF=D1=80=D0=B8=D0=BD=D1=8F=D1=82=D0=BE</span></span>=
+</li>
+</ul></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+</tr>
+<tr>
+<td class=3D"highlight-#f4f5f7 confluenceTd" colspan=3D"10" data-highlight-=
+colour=3D"#f4f5f7">
+<p title=3D""><strong><span style=3D"color: rgb(0,51,102);">=D0=A3=D1=81=D0=
+=BF=D0=B5=D1=88=D0=BD=D0=BE=D0=B5 =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=
+=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5</span></strong></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">PA-03</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">PARTICIPANT</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">Decide</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A3=D1=87=D0=B0=D1=81=D1=82=D0=
+=BD=D0=B8=D0=BA (APPROVER / SIGNER) =C2=B7 =F0=9F=91=A4</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=B0=D0=B7=D0=BD=D0=B0=D1=
+=87=D0=B5=D0=BD</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A0=D0=B5=D1=88=D0=B5=D0=BD=D0=
+=B8=D0=B5 =D0=BF=D1=80=D0=B8=D0=BD=D1=8F=D1=82=D0=BE</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=97=D0=B0=D1=84=D0=B8=D0=BA=D1=
+=81=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D1=80=D0=B5=D1=88=D0=B5=D0=
+=BD=D0=B8=D0=B5: Approve / ApproveWithComments / Reject</span></p></td>
+<td class=3D"confluenceTd">
+<ul>
+<li>
+<p><span style=3D"color: rgb(0,51,102);">G-PA-001. IsParticipant =E2=80=94 =
+=D0=AF=D0=B2=D0=BB=D1=8F=D0=B5=D1=82=D1=81=D1=8F =D1=83=D1=87=D0=B0=D1=81=
+=D1=82=D0=BD=D0=B8=D0=BA=D0=BE=D0=BC</span></p></li>
+<li>
+<p><span style=3D"color: rgb(0,51,102);">G-PA-002. HasValidDecision =E2=80=
+=94 =D0=95=D1=81=D1=82=D1=8C =D0=BA=D0=BE=D1=80=D1=80=D0=B5=D0=BA=D1=82=D0=
+=BD=D0=BE=D0=B5 =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B5. =D0=A0=D0=B5=D0=
+=B7=D1=83=D0=BB=D1=8C=D1=82=D0=B0=D1=82 =D0=B8=D0=B7 =D1=82=D1=80=D1=91=D1=
+=85 =D0=B7=D0=BD=D0=B0=D1=87=D0=B5=D0=BD=D0=B8=D0=B9; =D0=B7=D0=B0=D0=BC=D0=
+=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B5 =D0=B4=D0=BB=D1=8F ApproveWithRemark</spa=
+n></p></li>
+</ul></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">RecordDecision (A-PA-001) RecordCo=
+mment</span></p>
+<p><span style=3D"color: rgb(0,51,102);">Parallel =E2=80=94 EvaluateAggrega=
+tion =E2=80=94 =D0=BC=D0=BE=D0=B6=D0=B5=D1=82 =D1=81=D1=80=D0=B0=D0=B7=D1=
+=83 =D0=B7=D0=B0=D0=BA=D1=80=D1=8B=D1=82=D1=8C =D1=8D=D1=82=D0=B0=D0=BF</sp=
+an></p>
+<p><span style=3D"color: rgb(0,51,102);">Sequential =E2=80=94 AssignNextPar=
+ticipantTask (A-S-009)</span></p>
+<p><span style=3D"color: rgb(0,51,102);">event approval.decision.recorded</=
+span></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">PARTICIPANT</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">AssignTask</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=B8=D1=81=D1=82=D0=B5=D0=
+=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">&nbsp;</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">&nbsp;</span></p></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=
+=B0=D0=B7=D0=BD=D0=B0=D1=87=D0=B8=D1=82=D1=8C =D0=B7=D0=B0=D0=B4=D0=B0=D1=
+=87=D1=83 =D1=81=D0=BB=D0=B5=D0=B4=D1=83=D1=8E=D1=89=D0=B5=D0=BC=D1=83 =D0=
+=BF=D1=80=D0=B8 =D0=BF=D0=BE=D1=81=D0=BB=D0=B5=D0=B4=D0=BE=D0=B2=D0=B0=D1=
+=82=D0=B5=D0=BB=D1=8C=D0=BD=D0=BE=D0=BC</span></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=BD=D0=B0 =D1=8D=D1=82=D0=B0=
+=D0=BF=D0=B5 =D0=BF=D0=BE=D1=81=D0=BB=D0=B5=D0=B4=D0=BE=D0=B2=D0=B0=D1=82=
+=D0=B5=D0=BB=D1=8C=D0=BD=D1=8B=D0=B9 =D0=BF=D0=BE=D1=80=D1=8F=D0=B4=D0=BE=
+=D0=BA =D1=80=D0=B0=D0=B1=D0=BE=D1=82=D1=8B;</span><br><span style=3D"color=
+: rgb(0,51,102);">2) =D0=B2=D1=81=D0=B5 =D1=83=D1=87=D0=B0=D1=81=D1=82=D0=
+=BD=D0=B8=D0=BA=D0=B8 =D1=81 =D0=BC=D0=B5=D0=BD=D1=8C=D1=88=D0=B8=D0=BC =D0=
+=BF=D0=BE=D1=80=D1=8F=D0=B4=D0=BA=D0=BE=D0=B2=D1=8B=D0=BC =D0=BD=D0=BE=D0=
+=BC=D0=B5=D1=80=D0=BE=D0=BC =D1=83=D0=B6=D0=B5 =D1=80=D0=B5=D1=88=D0=B8=D0=
+=BB=D0=B8 =D0=B8=D0=BB=D0=B8 =D0=B0=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=
+=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D1=8B</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=BD=D0=B0=D0=B7=D0=BD=D0=B0=
+=D1=87=D0=B8=D1=82=D1=8C =D0=B7=D0=B0=D0=B4=D0=B0=D1=87=D1=83 =D1=81=D0=BB=
+=D0=B5=D0=B4=D1=83=D1=8E=D1=89=D0=B5=D0=BC=D1=83 =D1=83=D1=87=D0=B0=D1=81=
+=D1=82=D0=BD=D0=B8=D0=BA=D1=83;</span><br><span style=3D"color: rgb(0,51,10=
+2);">2) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D0=B7=D0=B0=D0=B4=
+=D0=B0=D1=87=D0=B0 =D0=BD=D0=B0=D0=B7=D0=BD=D0=B0=D1=87=D0=B5=D0=BD=D0=B0=
+=C2=BB</span></p></td>
+</tr>
+<tr>
+<td rowspan=3D"4" class=3D"confluenceTd">
+<p style=3D"text-align: center;"><span style=3D"color: rgb(0,51,102);"><str=
+ong>=D0=A3=D1=87=D0=B0=D1=81=D1=82=D0=BD=D0=B8=D0=BA =D1=81=D0=BE=D0=B3=D0=
+=BB=D0=B0=D1=81=D1=83=D0=B5=D1=82 =D0=BF=D0=BE=D1=81=D0=BB=D0=B5=D0=B4=D0=
+=BD=D0=B8=D0=BC =D0=BD=D0=B0 =D1=8D=D1=82=D0=B0=D0=BF=D0=B5</strong></span>=
+</p>
+<p style=3D"text-align: center;"><span style=3D"color: rgb(0,51,102);"><str=
+ong>=D0=98=D0=9B=D0=98</strong></span></p>
+<p><br></p>
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">S-S-02</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">STAGE&nbsp;</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">StageApproved / StageApprovedWithC=
+omments</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=B8=D1=81=D1=82=D0=B5=D0=
+=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F =D0=BF=D0=BE=D1=81=D0=BB=D0=B5 Evaluate=
+Aggregation</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=
+=B5=D0=BD</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=
+=81=D0=BE=D0=B2=D0=B0=D0=BD</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=90=D0=B3=D1=80=D0=B5=D0=B3=D0=
+=B0=D1=86=D0=B8=D1=8F =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B9: =C2=AB=D0=
+=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=BE=C2=BB</span=
+></p></td>
+<td class=3D"confluenceTd">
+<ul>
+<li><span style=3D"color: rgb(0,51,102);">G-S-002. AggregationApproved =E2=
+=80=94 =D0=90=D0=B3=D1=80=D0=B5=D0=B3=D0=B0=D1=86=D0=B8=D1=8F: =D1=81=D0=BE=
+=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=BE</span></li>
+<li><span style=3D"color: rgb(0,51,102);">=D0=AD=D1=82=D0=B0=D0=BF =D1=81 =
+=D1=82=D0=B8=D0=BF=D0=BE=D0=BC =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=
+=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5</span></li>
+</ul></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">ActivateNextStage (A-S-006) Evalua=
+teProcessCompletion event approval.stage.completed CloseIteration =D0=B2 =
+=D0=BA=D0=B0=D1=80=D1=82=D0=B5 =D0=B4=D0=B5=D0=B9=D1=81=D1=82=D0=B2=D0=B8=
+=D0=B9 =D0=BE=D1=82=D1=81=D1=83=D1=82=D1=81=D1=82=D0=B2=D1=83=D0=B5=D1=82</=
+span></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=
+=81=D0=BE=D0=B2=D0=B0=D0=BD =D1=81 =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=
+=BD=D0=B8=D1=8F=D0=BC=D0=B8</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=90=D0=B3=D1=80=D0=B5=D0=B3=D0=
+=B0=D1=86=D0=B8=D1=8F =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B9: =C2=AB=D0=
+=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=BE =D1=81 =D0=
+=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F=D0=BC=D0=B8=C2=BB</span=
+></p></td>
+<td class=3D"confluenceTd">
+<ul>
+<li>
+<p><span style=3D"color: rgb(0,51,102);">G-S-002. AggregationApproved =E2=
+=80=94 =D0=90=D0=B3=D1=80=D0=B5=D0=B3=D0=B0=D1=86=D0=B8=D1=8F: =D1=81=D0=BE=
+=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=BE =D1=81 =D0=B7=D0=B0=
+=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F=D0=BC=D0=B8</span></p></li>
+<li><span style=3D"color: rgb(0,51,102);">=D0=AD=D1=82=D0=B0=D0=BF =D1=81 =
+=D1=82=D0=B8=D0=BF=D0=BE=D0=BC =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=
+=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5</span></li>
+</ul></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">ActivateNextStage (A-S-006) Evalua=
+teProcessCompletion event approval.stage.completed</span></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">&nbsp;</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=92=D1=85=D0=BE=D0=B4=D0=BD=D0=
+=BE=D0=B9 =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C =D0=BF=D1=80=D0=
+=BE=D0=B9=D0=B4=D0=B5=D0=BD</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=90=D0=B3=D1=80=D0=B5=D0=B3=D0=
+=B0=D1=86=D0=B8=D1=8F =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B9: =C2=AB=D0=
+=92=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=
+=BE=D0=BB=D1=8C =D0=BF=D1=80=D0=BE=D0=B9=D0=B4=D0=B5=D0=BD=C2=BB</span></p>=
+</td>
+<td class=3D"confluenceTd">
+<ul>
+<li><span style=3D"color: rgb(0,51,102);">G-S-002. AggregationApproved =E2=
+=80=94 =D0=90=D0=B3=D1=80=D0=B5=D0=B3=D0=B0=D1=86=D0=B8=D1=8F: =D0=B2=D1=85=
+=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=
+=D1=8C =D0=BF=D1=80=D0=BE=D0=B9=D0=B4=D0=B5=D0=BD</span></li>
+<li><span style=3D"color: rgb(0,51,102);">=D0=AD=D1=82=D0=B0=D0=BF =D1=81 =
+=D1=82=D0=B8=D0=BF=D0=BE=D0=BC =D0=92=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =
+=D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C</span></li>
+</ul></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">&nbsp;</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A3=D1=82=D0=B2=D0=B5=D1=80=D0=
+=B6=D0=B4=D0=B5=D0=BD=D0=BE</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=90=D0=B3=D1=80=D0=B5=D0=B3=D0=
+=B0=D1=86=D0=B8=D1=8F =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B9: =C2=AB=D0=
+=A3=D1=82=D0=B2=D0=B5=D1=80=D0=B6=D0=B4=D0=B5=D0=BD=D0=BE=C2=BB</span></p><=
+/td>
+<td class=3D"confluenceTd">
+<ul>
+<li><span style=3D"color: rgb(0,51,102);">G-S-002. AggregationApproved =E2=
+=80=94 =D0=90=D0=B3=D1=80=D0=B5=D0=B3=D0=B0=D1=86=D0=B8=D1=8F: =D1=83=D1=82=
+=D0=B2=D0=B5=D1=80=D0=B6=D0=B4=D0=B5=D0=BD=D0=BE</span></li>
+<li><span style=3D"color: rgb(0,51,102);">=D0=AD=D1=82=D0=B0=D0=BF =D1=81 =
+=D1=82=D0=B8=D0=BF=D0=BE=D0=BC =D0=9F=D0=BE=D0=B4=D0=BF=D0=B8=D1=81=D0=B0=
+=D0=BD=D0=B8=D0=B5</span></li>
+</ul></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">STAGE_ITERATION</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">CompleteIteration</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=B8=D1=81=D1=82=D0=B5=D0=
+=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=
+=BD=D0=B0</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=97=D0=B0=D0=B2=D0=B5=D1=80=D1=
+=88=D0=B5=D0=BD=D0=B0</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=97=D0=B0=D0=B2=D0=B5=D1=80=D1=
+=88=D0=B5=D0=BD=D0=B8=D0=B5 =D0=B8=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D0=
+=B8</span></p></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D1=8D=
+=D1=82=D0=B0=D0=BF =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=
+=D0=BD;</span><br><span style=3D"color: rgb(0,51,102);">2) =D0=B8=D1=82=D0=
+=B5=D1=80=D0=B0=D1=86=D0=B8=D1=8F =D0=B0=D0=BA=D1=82=D0=B8=D0=B2=D0=BD=D0=
+=B0</span></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=B7=D0=B0=D1=84=D0=B8=D0=BA=
+=D1=81=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D0=B7=D0=B0=D0=B2=D0=B5=
+=D1=80=D1=88=D0=B5=D0=BD=D0=B8=D0=B5 =D0=B8=D1=82=D0=B5=D1=80=D0=B0=D1=86=
+=D0=B8=D0=B8;</span><br><span style=3D"color: rgb(0,51,102);">2) =D1=81=D0=
+=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D0=B8=D1=82=D0=B5=D1=80=D0=B0=D1=
+=86=D0=B8=D1=8F =D0=B7=D0=B0=D0=B2=D0=B5=D1=80=D1=88=D0=B5=D0=BD=D0=B0=C2=
+=BB</span></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">A-S-006</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">STAGE</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">ActivateNextStage</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=B8=D1=81=D1=82=D0=B5=D0=
+=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9E=D0=B6=D0=B8=D0=B4=D0=B0=D0=
+=B5=D1=82</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=
+=B5=D0=BD</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=
+=B0=D1=86=D0=B8=D1=8F =D1=81=D0=BB=D0=B5=D0=B4=D1=83=D1=8E=D1=89=D0=B5=D0=
+=B3=D0=BE =D1=8D=D1=82=D0=B0=D0=BF=D0=B0</span></p></td>
+<td class=3D"confluenceTd">
+<ul>
+<li><span style=3D"color: rgb(0,51,102);">=D0=9F=D1=80=D0=BE=D0=B2=D0=B5=D1=
+=80=D0=B8=D1=82=D1=8C, =D0=B5=D1=81=D1=82=D1=8C =D0=BB=D0=B8 =D1=83 =D1=8D=
+=D1=82=D0=B0=D0=BF=D0=B0 =D0=BF=D1=80=D0=B5=D0=B4=D1=8B=D0=B4=D1=83=D1=89=
+=D0=B8=D0=B5 =D0=B8=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D0=B8.</span></li>
+<li><span style=3D"color: rgb(0,51,102);">=D0=95=D1=81=D0=BB=D0=B8 =D0=B5=
+=D1=81=D1=82=D1=8C =E2=80=94 =D1=81=D0=BE=D0=B7=D0=B4=D0=B0=D1=82=D1=8C =D0=
+=BD=D0=BE=D0=B2=D1=83=D1=8E (=D0=B8=D0=BD=D0=BA=D1=80=D0=B5=D0=BC=D0=B5=D0=
+=BD=D1=82&nbsp;`iterationIdx`).</span></li>
+<li><span style=3D"color: rgb(0,51,102);">=D0=98=D0=BD=D0=B0=D1=87=D0=B5 =
+=E2=80=94 =D1=81=D0=BE=D0=B7=D0=B4=D0=B0=D1=82=D1=8C Iter 1.</span></li>
+<li><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=B0=D0=B7=D0=BD=D0=B0=D1=
+=87=D0=B8=D1=82=D1=8C =D0=B7=D0=B0=D0=B4=D0=B0=D1=87=D0=B8 =D1=83=D1=87=D0=
+=B0=D1=81=D1=82=D0=BD=D0=B8=D0=BA=D0=B0=D0=BC (`AssignParticipantTasks`, =
+=D1=81 =D1=83=D1=87=D1=91=D1=82=D0=BE=D0=BC `executionOrder`)</span></li>
+</ul></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">S-S-01</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">STAGE&nbsp;</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">ActivateStage</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=B8=D1=81=D1=82=D0=B5=D0=
+=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F =D0=B8=D0=B7 StartProcess / ActivateNex=
+tStage</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9E=D0=B6=D0=B8=D0=B4=D0=B0=D0=
+=B5=D1=82</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=
+=B5=D0=BD</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=
+=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D1=8D=D1=82=D0=B0=D0=BF: =D0=BD=D0=
+=B0=D0=B7=D0=BD=D0=B0=D1=87=D0=B8=D1=82=D1=8C =D0=B7=D0=B0=D0=B4=D0=B0=D1=
+=87=D0=B8 =D0=B8 =D1=80=D0=B0=D1=81=D1=81=D1=87=D0=B8=D1=82=D0=B0=D1=82=D1=
+=8C =D1=81=D1=80=D0=BE=D0=BA</span></p></td>
+<td class=3D"confluenceTd">
+<ul>
+<li><span style=3D"color: rgb(0,51,102);">G-S-001 PreviousStageCompleted =
+=D0=BF=D1=80=D0=B5=D0=B4=D1=8B=D0=B4=D1=83=D1=89=D0=B8=D0=B9 =D1=8D=D1=82=
+=D0=B0=D0=BF Approved / ApprovedWithComments / Completed; =D0=B4=D0=BB=D1=
+=8F =D0=BF=D0=B5=D1=80=D0=B2=D0=BE=D0=B3=D0=BE =D1=8D=D1=82=D0=B0=D0=BF=D0=
+=B0 =E2=80=94 true</span></li>
+<li><span style=3D"color: rgb(0,51,102);">=D1=83=D1=87=D0=B0=D1=81=D1=82=D0=
+=BD=D0=B8=D0=BA=D0=B8 =D0=BD=D0=B0=D0=B7=D0=BD=D0=B0=D1=87=D0=B5=D0=BD=D1=
+=8B</span></li>
+</ul></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">AssignParticipantTasks (A-S-001):<=
+/span></p>
+<p><span style=3D"color: rgb(0,51,102);">Parallel =E2=80=94 =D0=B2=D1=81=D0=
+=B5 Assigned;</span></p>
+<p><span style=3D"color: rgb(0,51,102);">Sequential =E2=80=94 =D0=BF=D0=B5=
+=D1=80=D0=B2=D1=8B=D0=B9 Assigned, =D0=BE=D1=81=D1=82=D0=B0=D0=BB=D1=8C=D0=
+=BD=D1=8B=D0=B5 Pending</span></p>
+<p><span style=3D"color: rgb(0,51,102);">SetStageStartedAt (A-S-002) CalcSt=
+ageDueAt (A-S-003)</span></p>
+<p><span style=3D"color: rgb(0,51,102);">event approval.stage.activated</sp=
+an></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=95=D1=81=D0=BB=D0=B8 =D1=8D=D1=
+=82=D0=B0=D0=BF =D0=B1=D1=8B=D0=BB =D0=BF=D0=BE=D1=81=D0=BB=D0=B5=D0=B4=D0=
+=BD=D0=B8=D0=B9</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">P-S-04</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">PROCESS&nbsp;</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">ProcessApproved (=D0=B2 04 =E2=80=
+=94 AllStagesApproved)</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=B8=D1=81=D1=82=D0=B5=D0=
+=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F =D0=BF=D0=BE=D1=81=D0=BB=D0=B5 =D0=B7=
+=D0=B0=D0=BA=D1=80=D1=8B=D1=82=D0=B8=D1=8F =D0=BF=D0=BE=D1=81=D0=BB=D0=B5=
+=D0=B4=D0=BD=D0=B5=D0=B3=D0=BE =D1=8D=D1=82=D0=B0=D0=BF=D0=B0</span></p></t=
+d>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=B0 =D1=81=D0=BE=D0=B3=D0=
+=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D0=B8</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=
+=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=BE</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=92=D1=81=D0=B5 =D1=8D=D1=82=D0=
+=B0=D0=BF=D1=8B =D0=B7=D0=B0=D0=B2=D0=B5=D1=80=D1=88=D0=B5=D0=BD=D1=8B =D0=
+=B1=D0=B5=D0=B7 =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B9</spa=
+n></p></td>
+<td class=3D"confluenceTd">
+<ul>
+<li><span style=3D"color: rgb(0,51,102);">G-P-010. AllStagesCompleted =E2=
+=80=94 =D0=92=D1=81=D0=B5 =D1=8D=D1=82=D0=B0=D0=BF=D1=8B =D0=B7=D0=B0=D0=B2=
+=D0=B5=D1=80=D1=88=D0=B5=D0=BD=D1=8B =D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=
+=D0=BE=D0=B2=D0=B0=D0=BD / =D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=
+=D0=B0=D0=BD =D1=81 =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F=
+=D0=BC=D0=B8 / =D0=90=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=
+=D0=BE=D0=B2=D0=B0=D0=BD / =D0=92=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =D0=
+=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C =D0=BF=D1=80=D0=BE=D0=B9=D0=
+=B4=D0=B5=D0=BD / =D0=A3=D1=82=D0=B2=D0=B5=D1=80=D0=B6=D0=B4=D0=B5=D0=BD=D0=
+=BE</span></li>
+</ul></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">CompleteProcess (=D1=80=D0=B5=D0=
+=B0=D0=BB=D0=B8=D0=B7=D1=83=D0=B5=D1=82 A-P-003): =D1=82=D0=BE=D0=BB=D1=8C=
+=D0=BA=D0=BE completedAt event approval.process.completed</span></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=B0 =D0=BF=D0=BE=D0=B4=D0=
+=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=B8=D0=B8</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9F=D0=BE=D0=B4=D0=BF=D0=B8=D1=
+=81=D0=B0=D0=BD=D0=BE</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=92=D1=81=D0=B5 =D1=8D=D1=82=D0=
+=B0=D0=BF=D1=8B =D0=B7=D0=B0=D0=B2=D0=B5=D1=80=D1=88=D0=B5=D0=BD=D1=8B =D0=
+=B1=D0=B5=D0=B7 =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B9</spa=
+n></p></td>
+<td class=3D"confluenceTd">
+<ul>
+<li>
+<p><span style=3D"color: rgb(0,51,102);">G-P-010. AllStagesCompleted =E2=80=
+=94 =D0=92=D1=81=D0=B5 =D1=8D=D1=82=D0=B0=D0=BF=D1=8B =D0=B7=D0=B0=D0=B2=D0=
+=B5=D1=80=D1=88=D0=B5=D0=BD=D1=8B =D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=
+=BE=D0=B2=D0=B0=D0=BD / =D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=
+=B0=D0=BD =D1=81 =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F=D0=
+=BC=D0=B8 / =D0=90=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=
+=BE=D0=B2=D0=B0=D0=BD / =D0=92=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =D0=BA=
+=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8C =D0=BF=D1=80=D0=BE=D0=B9=D0=B4=
+=D0=B5=D0=BD / =D0=A3=D1=82=D0=B2=D0=B5=D1=80=D0=B6=D0=B4=D0=B5=D0=BD=D0=BE=
+</span></p></li>
+</ul></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+</tr>
+<tr>
+<td class=3D"highlight-#f4f5f7 confluenceTd" colspan=3D"10" data-highlight-=
+colour=3D"#f4f5f7">
+<p title=3D""><strong><span style=3D"color: rgb(0,51,102);"><span class=3D"=
+inline-comment-marker" data-ref=3D"f1102f77-e307-4718-866f-3b642d0bcef8">=
+=D0=9E=D1=82=D0=BA=D0=BB=D0=BE=D0=BD=D0=B5=D0=BD=D0=B8=D0=B5 =D0=B8 =D0=B2=
+=D0=BE=D0=B7=D0=B2=D1=80=D0=B0=D1=82</span></span></strong></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">PA-03</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">PARTICIPANT</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">Decide</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A3=D1=87=D0=B0=D1=81=D1=82=D0=
+=BD=D0=B8=D0=BA (APPROVER / SIGNER) =C2=B7 =F0=9F=91=A4</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=B0=D0=B7=D0=BD=D0=B0=D1=
+=87=D0=B5=D0=BD</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A0=D0=B5=D1=88=D0=B5=D0=BD=D0=
+=B8=D0=B5 =D0=BF=D1=80=D0=B8=D0=BD=D1=8F=D1=82=D0=BE</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=97=D0=B0=D1=84=D0=B8=D0=BA=D1=
+=81=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D1=80=D0=B5=D1=88=D0=B5=D0=
+=BD=D0=B8=D0=B5: Reject</span></p></td>
+<td class=3D"confluenceTd">
+<ul>
+<li>
+<p><span style=3D"color: rgb(0,51,102);">G-PA-001. IsParticipant =E2=80=94 =
+=D0=AF=D0=B2=D0=BB=D1=8F=D0=B5=D1=82=D1=81=D1=8F =D1=83=D1=87=D0=B0=D1=81=
+=D1=82=D0=BD=D0=B8=D0=BA=D0=BE=D0=BC</span></p></li>
+<li>
+<p><span style=3D"color: rgb(0,51,102);">G-PA-002. HasValidDecision =E2=80=
+=94 =D0=95=D1=81=D1=82=D1=8C =D0=BA=D0=BE=D1=80=D1=80=D0=B5=D0=BA=D1=82=D0=
+=BD=D0=BE=D0=B5 =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B5. Reject;</span><=
+/p></li>
+<li>
+<p><span style=3D"color: rgb(0,51,102);">=D0=BF=D1=80=D0=B8=D1=87=D0=B8=D0=
+=BD=D0=B0 =D0=B8=D0=BB=D0=B8 =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=
+=B8=D0=B5 =D0=B4=D0=BB=D1=8F Reject</span></p></li>
+</ul></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=B7=D0=B0=D0=BF=D0=B8=D1=81=
+=D0=B0=D1=82=D1=8C =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B5;</span><br><s=
+pan style=3D"color: rgb(0,51,102);">2) =D0=B7=D0=B0=D0=BF=D0=B8=D1=81=D0=B0=
+=D1=82=D1=8C =D0=BF=D1=80=D0=B8=D1=87=D0=B8=D0=BD=D1=83 =D0=B8 =D0=BA=D0=BE=
+=D0=BC=D0=BC=D0=B5=D0=BD=D1=82=D0=B0=D1=80=D0=B8=D0=B9;</span><br><span sty=
+le=3D"color: rgb(0,51,102);">3) =D0=BF=D0=B5=D1=80=D0=B5=D1=81=D1=87=D0=B8=
+=D1=82=D0=B0=D1=82=D1=8C =D0=B0=D0=B3=D1=80=D0=B5=D0=B3=D0=B0=D1=86=D0=B8=
+=D1=8E;</span><br><span style=3D"color: rgb(0,51,102);">4) =D1=81=D0=BE=D0=
+=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=
+=B5 =D0=B7=D0=B0=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=BE=C2=BB</span></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">S-S-04</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">STAGE&nbsp;</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">StageOnRework</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=B8=D1=81=D1=82=D0=B5=D0=
+=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=
+=B5=D0=BD</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=
+=B0=D0=B1=D0=BE=D1=82=D0=BA=D0=B5</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=90=D0=B3=D1=80=D0=B5=D0=B3=D0=
+=B0=D1=86=D0=B8=D1=8F: =C2=AB=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=
+=BE=D1=82=D0=BA=D1=83=C2=BB;</span></p>
+<p><span style=3D"color: rgb(0,51,102);">=D1=8D=D1=82=D0=B0=D0=BF =D0=BD=D0=
+=B5 =D0=B7=D0=B0=D0=BA=D1=80=D1=8B=D1=82, =D0=B2=D0=BE=D0=B7=D0=BC=D0=BE=D0=
+=B6=D0=BD=D0=B0 =D0=BD=D0=BE=D0=B2=D0=B0=D1=8F =D0=B8=D1=82=D0=B5=D1=80=D0=
+=B0=D1=86=D0=B8=D1=8F</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D1=80=D0=B5=D0=B6=D0=B8=D0=BC =
+=D1=8D=D1=82=D0=B0=D0=BF=D0=B0 =D0=B6=D0=B4=D1=91=D1=82 =D1=80=D0=B5=D1=88=
+=D0=B5=D0=BD=D0=B8=D1=8F =D0=B2=D1=81=D0=B5=D1=85 =D1=83=D1=87=D0=B0=D1=81=
+=D1=82=D0=BD=D0=B8=D0=BA=D0=BE=D0=B2;</span><br><span style=3D"color: rgb(0=
+,51,102);">2) =D1=81=D0=BE=D0=B1=D1=80=D0=B0=D0=BD=D1=8B =D0=BD=D0=B5=D0=BE=
+=D0=B1=D1=85=D0=BE=D0=B4=D0=B8=D0=BC=D1=8B=D0=B5 =D1=80=D0=B5=D1=88=D0=B5=
+=D0=BD=D0=B8=D1=8F =D0=BF=D0=BE =D1=80=D0=B5=D0=B6=D0=B8=D0=BC=D1=83 =D1=8D=
+=D1=82=D0=B0=D0=BF=D0=B0;</span><br><span style=3D"color: rgb(0,51,102);">3=
+) =D0=B0=D0=B3=D1=80=D0=B5=D0=B3=D0=B0=D1=86=D0=B8=D1=8F =D0=B4=D0=B0=D1=91=
+=D1=82 =C2=AB=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=BA=
+=D1=83=C2=BB;</span><br><span style=3D"color: rgb(0,51,102);">4) =D0=B5=D1=
+=81=D1=82=D1=8C =D1=85=D0=BE=D1=82=D1=8F =D0=B1=D1=8B =D0=BE=D0=B4=D0=BD=D0=
+=BE =D0=BE=D1=82=D0=BA=D0=BB=D0=BE=D0=BD=D0=B5=D0=BD=D0=B8=D0=B5</span></p>=
+</td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D1=8D=D1=82=D0=B0=D0=BF =D0=BD=
+=D0=B5 =D0=B7=D0=B0=D0=BA=D1=80=D1=8B=D0=B2=D0=B0=D0=B5=D1=82=D1=81=D1=8F;<=
+/span><br><span style=3D"color: rgb(0,51,102);">2) =D1=81=D0=BE=D1=85=D1=80=
+=D0=B0=D0=BD=D1=8F=D0=B5=D1=82=D1=81=D1=8F =D0=B2=D0=BE=D0=B7=D0=BC=D0=BE=
+=D0=B6=D0=BD=D0=BE=D1=81=D1=82=D1=8C =D0=BD=D0=BE=D0=B2=D0=BE=D0=B9 =D0=B8=
+=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D0=B8;</span><br><span style=3D"color:=
+ rgb(0,51,102);">3) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D1=8D=
+=D1=82=D0=B0=D0=BF =D0=BE=D1=82=D0=BF=D1=80=D0=B0=D0=B2=D0=BB=D0=B5=D0=BD =
+=D0=BD=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=BA=D1=83=C2=BB</=
+span></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">&nbsp;</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);"><span style=3D"color: rgb(0,51,102=
+);">STAGE_ITERATION</span></span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);"><span style=3D"color: rgb(0,51,102=
+);">StageIterationOnRework</span></span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);"><span style=3D"color: rgb(0,51,102=
+);">=D0=A1=D0=B8=D1=81=D1=82=D0=B5=D0=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F</s=
+pan></span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(23,43,77);">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=
+=BD=D0=B0</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);"><span style=3D"color: rgb(23,43,77=
+);">=D0=9E=D1=82=D0=BA=D0=BB=D0=BE=D0=BD=D0=B5=D0=BD=D0=BE</span></span></p=
+></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=90=D0=B3=D1=80=D0=B5=D0=B3=D0=
+=B0=D1=86=D0=B8=D1=8F: =C2=AB=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=
+=BE=D1=82=D0=BA=D1=83=C2=BB;</span></p>
+<p><span style=3D"color: rgb(0,51,102);">=D1=8D=D1=82=D0=B0=D0=BF =D0=BD=D0=
+=B5 =D0=B7=D0=B0=D0=BA=D1=80=D1=8B=D1=82, =D0=B2=D0=BE=D0=B7=D0=BC=D0=BE=D0=
+=B6=D0=BD=D0=B0 =D0=BD=D0=BE=D0=B2=D0=B0=D1=8F =D0=B8=D1=82=D0=B5=D1=80=D0=
+=B0=D1=86=D0=B8=D1=8F</span></p>
+<p><span style=3D"color: rgb(0,51,102);">&nbsp;</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=AD=D1=82=D0=B0=D0=BF =D0=BD=
+=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=BA=D0=B5</span></p>
+<p><span style=3D"color: rgb(0,51,102);">2) <span style=3D"color: rgb(0,51,=
+102);">=D0=B5=D1=81=D1=82=D1=8C =D1=85=D0=BE=D1=82=D1=8F =D0=B1=D1=8B =D0=
+=BE=D0=B4=D0=BD=D0=BE =D0=BE=D1=82=D0=BA=D0=BB=D0=BE=D0=BD=D0=B5=D0=BD=D0=
+=B8=D0=B5</span></span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);"><span style=3D"color: rgb(0,51,102=
+);">3) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D0=B8=D1=82=D0=B5=
+=D1=80=D0=B0=D1=86=D0=B8=D1=8F =D0=BE=D1=82=D0=BA=D0=BB=D0=BE=D0=BD=D0=B5=
+=D0=BD=D0=B0=C2=BB</span></span></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">P-S-02</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">PROCESS&nbsp;</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">ProcessRework (=D0=B2 04 =E2=80=94=
+ StageRejected)</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=B8=D1=81=D1=82=D0=B5=D0=
+=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F =D0=BF=D0=BE=D1=81=D0=BB=D0=B5 =D0=B0=
+=D0=B3=D1=80=D0=B5=D0=B3=D0=B0=D1=86=D0=B8=D0=B8 =D1=8D=D1=82=D0=B0=D0=BF=
+=D0=B0</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=B0 =D0=B2=D1=85=D0=BE=D0=
+=B4=D0=BD=D0=BE=D0=BC =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D0=B5 / =
+=D0=9D=D0=B0 =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=
+=D0=B8=D0=B8 / =D0=9D=D0=B0 =D0=BF=D0=BE=D0=B4=D0=BF=D0=B8=D1=81=D0=B0=D0=
+=BD=D0=B8=D0=B8</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=
+=B0=D0=B1=D0=BE=D1=82=D0=BA=D0=B5</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=AD=D1=82=D0=B0=D0=BF =D1=83=D1=
+=88=D1=91=D0=BB =D0=BD=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=
+=BA=D1=83 =E2=80=94 =D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81 =D0=BF=D0=B5=
+=D1=80=D0=B5=D1=85=D0=BE=D0=B4=D0=B8=D1=82 =D0=BD=D0=B0 =D0=B4=D0=BE=D1=80=
+=D0=B0=D0=B1=D0=BE=D1=82=D0=BA=D1=83</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">HasStageOnRework (=D0=B2 04 =E2=80=
+=94 AnyStageRejected, G-P-009): =D0=B5=D1=81=D1=82=D1=8C =D1=8D=D1=82=D0=B0=
+=D0=BF OnRework =D0=B2 =D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81=D0=B5</sp=
+an></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=BF=D0=B5=D1=80=D0=B5=D0=B2=
+=D0=B5=D1=81=D1=82=D0=B8 =D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81 =D0=BD=
+=D0=B0 =D0=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=BA=D1=83;</span><br><s=
+pan style=3D"color: rgb(0,51,102);">2) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=
+=D0=B5 =C2=AB=D1=82=D1=80=D0=B5=D0=B1=D1=83=D0=B5=D1=82=D1=81=D1=8F =D0=B4=
+=D0=BE=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=BA=D0=B0=C2=BB</span></p></td>
+</tr>
+<tr>
+<td class=3D"highlight-#f4f5f7 confluenceTd" colspan=3D"10" data-highlight-=
+colour=3D"#f4f5f7">
+<p title=3D""><strong><span style=3D"color: rgb(0,51,102);">=D0=98=D0=BD=D0=
+=B8=D1=86=D0=B8=D0=B0=D1=82=D0=BE=D1=80 =D0=BE=D0=B1=D1=80=D0=B0=D0=B1=D0=
+=BE=D1=82=D0=B0=D0=BB =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=
+=8F</span></strong></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">P-S-03</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">PROCESS&nbsp;</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">ResumeProcess</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=98=D0=BD=D0=B8=D1=86=D0=B8=D0=
+=B0=D1=82=D0=BE=D1=80 =C2=B7 =F0=9F=91=A4</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=
+=B0=D0=B1=D0=BE=D1=82=D0=BA=D0=B5</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=B0 =D0=B2=D1=85=D0=BE=D0=
+=B4=D0=BD=D0=BE=D0=BC =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D0=B5 / =
+=D0=9D=D0=B0 =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=
+=D0=B8=D0=B8 / =D0=9D=D0=B0 =D0=BF=D0=BE=D0=B4=D0=BF=D0=B8=D1=81=D0=B0=D0=
+=BD=D0=B8=D0=B8</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=92=D0=BE=D0=B7=D0=BE=D0=B1=D0=
+=BD=D0=BE=D0=B2=D0=BB=D0=B5=D0=BD=D0=B8=D0=B5 =D0=BF=D0=BE=D1=81=D0=BB=D0=
+=B5 =D0=BE=D0=B1=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=BA=D0=B8 =D0=B7=D0=B0=D0=
+=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B9 =D1=81 =D0=B2=D1=8B=D0=B1=D0=BE=D1=
+=80=D0=BE=D0=BC =D1=86=D0=B5=D0=BB=D0=B5=D0=B2=D0=BE=D0=B3=D0=BE =D1=8D=D1=
+=82=D0=B0=D0=BF=D0=B0</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=
+=D0=BE=D0=B2=D0=B0=D1=82=D0=B5=D0=BB=D1=8C =E2=80=94 =D0=B8=D0=BD=D0=B8=D1=
+=86=D0=B8=D0=B0=D1=82=D0=BE=D1=80;</span><br><span style=3D"color: rgb(0,51=
+,102);">2) =D0=B2=D1=81=D0=B5 =D0=B0=D0=BA=D1=82=D0=B8=D0=B2=D0=BD=D1=8B=D0=
+=B5 =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F =D0=BE=D0=B1=D1=
+=80=D0=B0=D0=B1=D0=BE=D1=82=D0=B0=D0=BD=D1=8B;</span><br><span style=3D"col=
+or: rgb(0,51,102);">3) =D0=B2=D1=8B=D0=B1=D1=80=D0=B0=D0=BD=D0=BD=D1=8B=D0=
+=B9 =D1=8D=D1=82=D0=B0=D0=BF =D0=BD=D0=B5 =D0=BF=D0=BE=D0=B7=D0=B6=D0=B5 =
+=D1=82=D0=B5=D0=BA=D1=83=D1=89=D0=B5=D0=B3=D0=BE</span></p>
+<p><span style=3D"color: rgb(0,51,102);">4) =D0=9F=D1=80=D0=B8 =D0=BD=D0=B0=
+=D0=BB=D0=B8=D1=87=D0=B8=D0=B8 =D0=B2=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=B3=
+=D0=BE =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D1=8F =D0=B2=D0=BE=D0=B7=
+=D0=B2=D1=80=D0=B0=D1=89=D0=B0=D0=B5=D0=BC=D1=81=D1=8F =D0=BD=D0=B0 =D0=B2=
+=D1=85=D0=BE=D0=B4=D0=BD=D0=BE=D0=B9 =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=
+=D0=BB=D1=8C</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=BF=D0=BE=D0=BC=D0=B5=D1=82=
+=D0=B8=D1=82=D1=8C =D1=8D=D1=82=D0=B0=D0=BF=D1=8B =D0=B2=D1=8B=D1=88=D0=B5 =
+=D1=86=D0=B5=D0=BB=D0=B8 =D0=BE=D1=82=D0=BA=D0=BB=D0=BE=D0=BD=D1=91=D0=BD=
+=D0=BD=D1=8B=D0=BC=D0=B8;</span><br><span style=3D"color: rgb(0,51,102);">2=
+) =D1=81=D0=BE=D0=B7=D0=B4=D0=B0=D1=82=D1=8C =D0=BD=D0=BE=D0=B2=D1=83=D1=8E=
+ =D0=B8=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D1=8E =D1=86=D0=B5=D0=BB=D0=B5=
+=D0=B2=D0=BE=D0=B3=D0=BE =D1=8D=D1=82=D0=B0=D0=BF=D0=B0;</span><br><span st=
+yle=3D"color: rgb(0,51,102);">3) =D0=B0=D0=BA=D1=82=D0=B8=D0=B2=D0=B8=D1=80=
+=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D1=86=D0=B5=D0=BB=D0=B5=D0=B2=D0=BE=D0=B9 =
+=D1=8D=D1=82=D0=B0=D0=BF;</span><br><span style=3D"color: rgb(0,51,102);">4=
+) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D0=BF=D1=80=D0=BE=D1=86=
+=D0=B5=D1=81=D1=81 =D0=B2=D0=BE=D0=B7=D0=BE=D0=B1=D0=BD=D0=BE=D0=B2=D0=BB=
+=D1=91=D0=BD=C2=BB</span></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">S-S-07</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">STAGE&nbsp;</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">StageRejectedByReturn</span></p></=
+td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=B8=D1=81=D1=82=D0=B5=D0=
+=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F =D0=BF=D0=BE =D0=B4=D0=B5=D0=B9=D1=81=
+=D1=82=D0=B2=D0=B8=D1=8E =D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81=D0=B0 A=
+-RT-002</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=
+=B5=D0=BD</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9E=D0=B6=D0=B8=D0=B4=D0=B0=D0=
+=B5=D1=82</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=97=D0=B0=D0=BA=D1=80=D1=8B=D1=
+=82=D1=8C =D1=8D=D1=82=D0=B0=D0=BF =D0=BA=D0=B0=D0=BA =D0=BE=D1=82=D0=BA=D0=
+=BB=D0=BE=D0=BD=D1=91=D0=BD=D0=BD=D1=8B=D0=B9, =D0=B5=D1=81=D0=BB=D0=B8 =D1=
+=86=D0=B5=D0=BB=D1=8C =D0=B2=D0=BE=D0=B7=D0=B2=D1=80=D0=B0=D1=82=D0=B0 =D0=
+=B2=D1=8B=D1=88=D0=B5 =D0=BD=D0=B5=D0=B3=D0=BE</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D1=8D=D1=82=D0=B0=D0=BF =D0=B0=
+=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD;</span><br><span style=3D"color: rgb(0=
+,51,102);">2) =D1=8D=D1=82=D0=B0=D0=BF =D0=BD=D0=B0=D1=85=D0=BE=D0=B4=D0=B8=
+=D1=82=D1=81=D1=8F =D0=B2=D1=8B=D1=88=D0=B5 =D0=B2=D1=8B=D0=B1=D1=80=D0=B0=
+=D0=BD=D0=BD=D0=BE=D0=B9 =D1=86=D0=B5=D0=BB=D0=B8;</span><br><span style=3D=
+"color: rgb(0,51,102);">3) =D0=B2=D0=BE=D0=B7=D0=B2=D1=80=D0=B0=D1=82 =D0=
+=B8=D0=B4=D1=91=D1=82 =D0=BD=D0=B0 =D0=B1=D0=BE=D0=BB=D0=B5=D0=B5 =D1=80=D0=
+=B0=D0=BD=D0=BD=D0=B8=D0=B9 =D1=8D=D1=82=D0=B0=D0=BF</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=B7=D0=B0=D0=BA=D1=80=D1=8B=
+=D1=82=D1=8C =D1=8D=D1=82=D0=B0=D0=BF =D0=BA=D0=B0=D0=BA =D0=BE=D1=82=D0=BA=
+=D0=BB=D0=BE=D0=BD=D1=91=D0=BD=D0=BD=D1=8B=D0=B9;</span><br><span style=3D"=
+color: rgb(0,51,102);">2) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=
+=D1=8D=D1=82=D0=B0=D0=BF =D0=BE=D1=82=D0=BA=D0=BB=D0=BE=D0=BD=D1=91=D0=BD =
+=D0=BF=D1=80=D0=B8 =D0=B2=D0=BE=D0=B7=D0=B2=D1=80=D0=B0=D1=82=D0=B5=C2=BB</=
+span></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">STAGE_ITERATION</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">SupersedeIteration</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=B8=D1=81=D1=82=D0=B5=D0=
+=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=
+=BD=D0=B0</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(23,43,77);">=D0=9E=D1=82=D0=BA=D0=BB=D0=BE=D0=
+=BD=D0=B5=D0=BD=D0=BE</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=97=D0=B0=D0=BC=D0=B5=D0=BD=D0=
+=B0 =D0=B8=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D0=B8</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D1=8D=D1=82=D0=B0=D0=BF =D0=B2=
+=D1=8B=D1=88=D0=B5 =D1=86=D0=B5=D0=BB=D0=B8 =D0=B2=D0=BE=D0=B7=D0=B2=D1=80=
+=D0=B0=D1=82=D0=B0;<br>
+ 2) =D0=B4=D0=BB=D1=8F =D1=8D=D1=82=D0=B0=D0=BF=D0=B0 =D1=81=D0=BE=D0=B7=D0=
+=B4=D0=B0=D1=91=D1=82=D1=81=D1=8F =D0=BD=D0=BE=D0=B2=D0=B0=D1=8F =D0=B8=D1=
+=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D1=8F</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=B7=D0=B0=D0=BC=D0=B5=D0=BD=
+=D0=B8=D1=82=D1=8C =D0=B8=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D1=8E;<br>
+ 2) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D0=B8=D1=82=D0=B5=D1=
+=80=D0=B0=D1=86=D0=B8=D1=8F =D0=B7=D0=B0=D0=BC=D0=B5=D0=BD=D0=B5=D0=BD=D0=
+=B0=C2=BB</span></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">S-S-08</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">STAGE&nbsp;</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">StageResume (=D1=84=D0=B0=D0=BA=D1=
+=82. ReactivateStage)</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=B8=D1=81=D1=82=D0=B5=D0=
+=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F =D0=B8=D0=B7 ActivateTargetStage; =D0=
+=B8=D0=BD=D0=B8=D1=86=D0=B8=D0=B0=D1=82=D0=BE=D1=80 =E2=80=94 =F0=9F=91=A4 =
+=D0=B2 ResumeProcess</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=B0 =D0=B4=D0=BE=D1=80=D0=
+=B0=D0=B1=D0=BE=D1=82=D0=BA=D0=B5</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=
+=B5=D0=BD</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);"><span class=3D"inline-comment-mark=
+er" data-ref=3D"31d103d8-4210-4250-b8b3-f7308dbe026f">=D0=92=D0=BE=D0=B7=D0=
+=BE=D0=B1=D0=BD=D0=BE=D0=B2=D0=B8=D1=82=D1=8C =D1=8D=D1=82=D0=B0=D0=BF =D1=
+=81 =D0=BD=D0=BE=D0=B2=D0=BE=D0=B9 =D0=B8=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=
+=B8=D0=B5=D0=B9 =D0=BF=D0=BE=D1=81=D0=BB=D0=B5 =D0=B4=D0=BE=D1=80=D0=B0=D0=
+=B1=D0=BE=D1=82=D0=BA=D0=B8</span></span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D1=86=D0=B5=D0=BB=D0=B5=D0=B2=
+=D0=BE=D0=B9 =D1=8D=D1=82=D0=B0=D0=BF =D0=B1=D1=8B=D0=BB =D0=BD=D0=B0 =D0=
+=B4=D0=BE=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=BA=D0=B5;</span><br><span style=
+=3D"color: rgb(0,51,102);">2) =D0=B4=D0=BB=D1=8F =D0=BD=D0=B5=D0=B3=D0=BE =
+=D1=81=D0=BE=D0=B7=D0=B4=D0=B0=D0=BD=D0=B0 =D0=BD=D0=BE=D0=B2=D0=B0=D1=8F =
+=D0=B8=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D1=8F</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=B0=D0=BA=D1=82=D0=B8=D0=B2=
+=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D1=8D=D1=82=D0=B0=D0=BF;&nbsp;<=
+/span><br><span style=3D"color: rgb(0,51,102);">2) =D0=BD=D0=B0=D0=B7=D0=BD=
+=D0=B0=D1=87=D0=B8=D1=82=D1=8C =D0=B7=D0=B0=D0=B4=D0=B0=D1=87=D0=B8;</span>=
+<br><span style=3D"color: rgb(0,51,102);">3) =D0=B7=D0=B0=D1=84=D0=B8=D0=BA=
+=D1=81=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D1=81=D1=82=D0=B0=D1=80=
+=D1=82 =D0=B8 =D1=81=D1=80=D0=BE=D0=BA;</span><br><span style=3D"color: rgb=
+(0,51,102);">4) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D1=8D=D1=
+=82=D0=B0=D0=BF =D0=B0=D0=BA=D1=82=D0=B8=D0=B2=D0=B8=D1=80=D0=BE=D0=B2=D0=
+=B0=D0=BD=C2=BB</span></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">S-S-09</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">STAGE&nbsp;</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">ReactivateStage</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=B8=D1=81=D1=82=D0=B5=D0=
+=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F =D0=B8=D0=B7 ActivateTargetStage</span>=
+</p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=
+=81=D0=BE=D0=B2=D0=B0=D0=BD / =D0=A1=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=
+=B2=D0=B0=D0=BD =D1=81 =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=
+=8F=D0=BC=D0=B8</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">Active</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=92=D0=B5=D1=80=D0=BD=D1=83=D1=
+=82=D1=8C =D1=80=D0=B0=D0=BD=D0=B5=D0=B5 =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=
+=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=BD=D1=8B=D0=B9 =D1=8D=D1=82=D0=B0=D0=BF =D0=
+=B2 =D1=80=D0=B0=D0=B1=D0=BE=D1=82=D1=83: =D0=BD=D0=BE=D0=B2=D0=B0=D1=8F =
+=D0=B8=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D1=8F, =D0=BF=D0=BE=D0=B2=D1=82=
+=D0=BE=D1=80=D0=BD=D0=BE=D0=B5 =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=
+=D0=B2=D0=B0=D0=BD=D0=B8=D0=B5</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=B2=D0=BE=D0=B7=D0=B2=D1=80=
+=D0=B0=D1=82 =D0=B8=D0=B4=D1=91=D1=82 =D0=BD=D0=B0 =D1=80=D0=B0=D0=BD=D0=B5=
+=D0=B5 =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=BD=
+=D1=8B=D0=B9 =D1=8D=D1=82=D0=B0=D0=BF;</span><br><span style=3D"color: rgb(=
+0,51,102);">2) =D0=B4=D0=BB=D1=8F =D0=BD=D0=B5=D0=B3=D0=BE =D1=81=D0=BE=D0=
+=B7=D0=B4=D0=B0=D0=BD=D0=B0 =D0=BD=D0=BE=D0=B2=D0=B0=D1=8F =D0=B8=D1=82=D0=
+=B5=D1=80=D0=B0=D1=86=D0=B8=D1=8F</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=B2=D0=B5=D1=80=D0=BD=D1=83=
+=D1=82=D1=8C =D1=8D=D1=82=D0=B0=D0=BF =D0=B2 =D1=80=D0=B0=D0=B1=D0=BE=D1=82=
+=D1=83;</span><br><span style=3D"color: rgb(0,51,102);">2) =D0=BD=D0=B0=D0=
+=B7=D0=BD=D0=B0=D1=87=D0=B8=D1=82=D1=8C =D0=B7=D0=B0=D0=B4=D0=B0=D1=87=D0=
+=B8;</span><br><span style=3D"color: rgb(0,51,102);">3) =D0=B7=D0=B0=D1=84=
+=D0=B8=D0=BA=D1=81=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D1=81=D1=82=
+=D0=B0=D1=80=D1=82 =D0=B8 =D1=81=D1=80=D0=BE=D0=BA;</span><br><span style=
+=3D"color: rgb(0,51,102);">4) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =
+=C2=AB=D1=8D=D1=82=D0=B0=D0=BF =D0=B0=D0=BA=D1=82=D0=B8=D0=B2=D0=B8=D1=80=
+=D0=BE=D0=B2=D0=B0=D0=BD=C2=BB</span></p></td>
+</tr>
+<tr>
+<td class=3D"highlight-#f4f5f7 confluenceTd" colspan=3D"10" data-highlight-=
+colour=3D"#f4f5f7">
+<p title=3D""><strong><span style=3D"color: rgb(0,51,102);">=D0=9E=D1=82=D0=
+=B7=D1=8B=D0=B2 =D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81=D0=B0</span></st=
+rong></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">P-S-06</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">PROCESS&nbsp;</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">RecallProcess</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=98=D0=BD=D0=B8=D1=86=D0=B8=D0=
+=B0=D1=82=D0=BE=D1=80 =C2=B7 =F0=9F=91=A4</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=B0 =D0=B2=D1=85=D0=BE=D0=
+=B4=D0=BD=D0=BE=D0=BC =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=BE=D0=BB=D0=B5 =D0=
+=9D=D0=B0 =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=
+=B8=D0=B8 =D0=9D=D0=B0 =D0=BF=D0=BE=D0=B4=D0=BF=D0=B8=D1=81=D0=B0=D0=BD=D0=
+=B8=D0=B8</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9E=D1=82=D0=BE=D0=B7=D0=B2=D0=
+=B0=D0=BD=D0=BE</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">=D0=9E=D1=82=D0=B7=D1=8B=D0=B2 =D0=
+=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81=D0=B0 =D0=B8=D0=BD=D0=B8=D1=86=D0=
+=B8=D0=B0=D1=82=D0=BE=D1=80=D0=BE=D0=BC =D0=B4=D0=BE =D0=B7=D0=B0=D0=B2=D0=
+=B5=D1=80=D1=88=D0=B5=D0=BD=D0=B8=D1=8F</span></p></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=BF=D0=BE=D0=BB=D1=8C=D0=B7=
+=D0=BE=D0=B2=D0=B0=D1=82=D0=B5=D0=BB=D1=8C =E2=80=94 =D0=B8=D0=BD=D0=B8=D1=
+=86=D0=B8=D0=B0=D1=82=D0=BE=D1=80;</span><br><span style=3D"color: rgb(0,51=
+,102);">2) =D1=83=D0=BA=D0=B0=D0=B7=D0=B0=D0=BD=D0=B0 =D0=BF=D1=80=D0=B8=D1=
+=87=D0=B8=D0=BD=D0=B0 =D0=BE=D1=82=D0=B7=D1=8B=D0=B2=D0=B0;</span><br><span=
+ style=3D"color: rgb(0,51,102);">3) =D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=
+=81 =D0=BD=D0=B5 =D0=B7=D0=B0=D0=B2=D0=B5=D1=80=D1=88=D1=91=D0=BD</span></p=
+></td>
+<td class=3D"confluenceTd">
+<p><span style=3D"color: rgb(0,51,102);">1) =D0=BE=D1=82=D0=BC=D0=B5=D0=BD=
+=D0=B8=D1=82=D1=8C =D0=B0=D0=BA=D1=82=D0=B8=D0=B2=D0=BD=D1=8B=D0=B5 =D0=B7=
+=D0=B0=D0=B4=D0=B0=D1=87=D0=B8;</span><br><span style=3D"color: rgb(0,51,10=
+2);">2) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D0=BF=D1=80=D0=BE=
+=D1=86=D0=B5=D1=81=D1=81 =D0=BE=D1=82=D0=BE=D0=B7=D0=B2=D0=B0=D0=BD=C2=BB</=
+span></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">STAGE&nbsp=
+;</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);"><code>Canc=
+elStage</code></span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=
+=B8=D1=81=D1=82=D0=B5=D0=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);"><span clas=
+s=3D"inline-comment-marker" data-ref=3D"652a437a-4eea-47c7-8d0e-83370aefa58=
+0">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</span></span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=9E=D0=
+=B6=D0=B8=D0=B4=D0=B0=D0=B5=D1=82</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=9E=D1=
+=82=D0=BC=D0=B5=D0=BD=D0=B0 =D1=8D=D1=82=D0=B0=D0=BF=D0=B0</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=BF=
+=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81 =D0=BE=D1=82=D0=BE=D0=B7=D0=B2=D0=B0=
+=D0=BD</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=BE=
+=D1=82=D0=BC=D0=B5=D0=BD=D0=B8=D1=82=D1=8C =D0=B7=D0=B0=D0=B4=D0=B0=D1=87=
+=D0=B8 =D1=8D=D1=82=D0=B0=D0=BF=D0=B0;</span><br><span style=3D"color: rgb(=
+0,51,102);">2) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D1=8D=D1=
+=82=D0=B0=D0=BF =D0=BE=D1=82=D0=BC=D0=B5=D0=BD=D1=91=D0=BD=C2=BB</span></td=
+>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">STAGE_ITER=
+ATION</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);"><code>Canc=
+elIteration</code></span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=
+=B8=D1=81=D1=82=D0=B5=D0=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=90=D0=
+=BA=D1=82=D0=B8=D0=B2=D0=BD=D0=B0</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(23,43,77);">=D0=9E=D1=
+=82=D0=BC=D0=B5=D0=BD=D0=B5=D0=BD=D0=B0</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=9E=D1=
+=82=D0=BC=D0=B5=D0=BD=D0=B0 =D0=B8=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D0=
+=B8</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=BF=
+=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81 =D0=BE=D1=82=D0=BE=D0=B7=D0=B2=D0=B0=
+=D0=BD</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=BE=
+=D1=82=D0=BC=D0=B5=D0=BD=D0=B8=D1=82=D1=8C =D0=B8=D1=82=D0=B5=D1=80=D0=B0=
+=D1=86=D0=B8=D1=8E;</span><br><span style=3D"color: rgb(0,51,102);">2) =D1=
+=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D0=B8=D1=82=D0=B5=D1=80=D0=
+=B0=D1=86=D0=B8=D1=8F =D0=BE=D1=82=D0=BC=D0=B5=D0=BD=D0=B5=D0=BD=D0=B0=C2=
+=BB</span></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">PARTICIPAN=
+T</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);"><code>Canc=
+elParticipant</code></span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=
+=B8=D1=81=D1=82=D0=B5=D0=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=
+=B0=D0=B7=D0=BD=D0=B0=D1=87=D0=B5=D0=BD / =D0=92 =D1=80=D0=B0=D0=B1=D0=BE=
+=D1=82=D0=B5</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(23,43,77);">=D0=9E=D1=
+=82=D0=BC=D0=B5=D0=BD=D1=91=D0=BD</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=9E=D1=
+=82=D0=BC=D0=B5=D0=BD=D0=B0 =D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81=D0=
+=B0</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=BF=
+=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81 =D0=BE=D1=82=D0=BE=D0=B7=D0=B2=D0=B0=
+=D0=BD</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=BE=
+=D1=82=D0=BC=D0=B5=D0=BD=D0=B8=D1=82=D1=8C =D0=B7=D0=B0=D0=B4=D0=B0=D1=87=
+=D1=83 =D1=83=D1=87=D0=B0=D1=81=D1=82=D0=BD=D0=B8=D0=BA=D0=B0;</span><br><s=
+pan style=3D"color: rgb(0,51,102);">2) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=
+=D0=B5 =C2=AB=D0=B7=D0=B0=D0=B4=D0=B0=D1=87=D0=B0 =D0=BE=D1=82=D0=BC=D0=B5=
+=D0=BD=D0=B5=D0=BD=D0=B0=C2=BB</span></td>
+</tr>
+<tr>
+<td class=3D"highlight-grey confluenceTd" colspan=3D"10" data-highlight-col=
+our=3D"grey">
+<p title=3D""><strong><span style=3D"color: rgb(0,51,102);">=D0=92=D0=BE=D0=
+=B7=D0=B2=D1=80=D0=B0=D1=82 =D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81=D0=
+=B0 =D0=BF=D0=BE=D1=81=D0=BB=D0=B5 =D0=BE=D1=82=D0=B7=D1=8B=D0=B2=D0=B0</sp=
+an></strong></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+</tr>
+<tr>
+<td class=3D"highlight-grey confluenceTd" colspan=3D"10" data-highlight-col=
+our=3D"grey">
+<p title=3D""><strong><span style=3D"color: rgb(0,51,102);">=D0=A2=D0=B0=D0=
+=B9=D0=BC=D0=B5=D1=80 =D0=B0=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=D0=
+=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B8=D1=8F</span></strong></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">STAGE&nbsp=
+;</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">StageAutoA=
+pproved</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=
+=B8=D1=81=D1=82=D0=B5=D0=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=90=D0=
+=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=90=D0=
+=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=
+</span></td>
+<td class=3D"confluenceTd">=D0=90=D0=B2=D1=82=D0=BE=D0=BC=D0=B0=D1=82=D0=B8=
+=D1=87=D0=B5=D1=81=D0=BA=D0=BE=D0=B5 =D0=B7=D0=B0=D0=BA=D1=80=D1=8B=D1=82=
+=D0=B8=D0=B5 =D1=8D=D1=82=D0=B0=D0=BF=D0=B0 =D0=BF=D1=80=D0=B8 =D0=B8=D1=81=
+=D1=82=D0=B5=D1=87=D0=B5=D0=BD=D0=B8=D0=B8 =D1=81=D1=80=D0=BE=D0=BA=D0=B0 =
+=D0=BF=D1=80=D0=B8=D0=BD=D1=8F=D1=82=D0=B8=D1=8F =D1=80=D0=B5=D1=88=D0=B5=
+=D0=BD=D0=B8=D0=B9</td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D1=81=
+=D1=80=D0=BE=D0=BA =D1=8D=D1=82=D0=B0=D0=BF=D0=B0 =D0=B8=D1=81=D1=82=D1=91=
+=D0=BA;</span><br><span style=3D"color: rgb(0,51,102);">2) =D0=BF=D1=80=D0=
+=BE=D1=86=D0=B5=D1=81=D1=81 =D0=BD=D0=B5 =D0=BE=D1=82=D0=BE=D0=B7=D0=B2=D0=
+=B0=D0=BD;</span><br><span style=3D"color: rgb(0,51,102);">3) =D0=B5=D1=81=
+=D1=82=D1=8C =D1=83=D1=87=D0=B0=D1=81=D1=82=D0=BD=D0=B8=D0=BA=D0=B8 =D0=B1=
+=D0=B5=D0=B7 =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D1=8F</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=B0=
+=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D1=
+=82=D1=8C =D0=B2=D1=81=D0=B5=D1=85 =D1=83=D1=87=D0=B0=D1=81=D1=82=D0=BD=D0=
+=B8=D0=BA=D0=BE=D0=B2 =D0=B1=D0=B5=D0=B7 =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=
+=B8=D1=8F;</span><br><span style=3D"color: rgb(0,51,102);">2) =D0=B7=D0=B0=
+=D0=BA=D1=80=D1=8B=D1=82=D1=8C =D0=B8=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=
+=D1=8E;</span><br><span style=3D"color: rgb(0,51,102);">3) =D0=B0=D0=BA=D1=
+=82=D0=B8=D0=B2=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D1=81=D0=BB=D0=
+=B5=D0=B4=D1=83=D1=8E=D1=89=D0=B8=D0=B9 =D1=8D=D1=82=D0=B0=D0=BF =D0=B8=D0=
+=BB=D0=B8 =D0=B7=D0=B0=D0=B2=D0=B5=D1=80=D1=88=D0=B8=D1=82=D1=8C =D0=BF=D1=
+=80=D0=BE=D1=86=D0=B5=D1=81=D1=81;</span><br><span style=3D"color: rgb(0,51=
+,102);">4) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D1=8D=D1=82=D0=
+=B0=D0=BF =D0=B0=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=
+=BE=D0=B2=D0=B0=D0=BD=C2=BB</span></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">PARTICIPAN=
+T</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">AutoApprov=
+e</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=
+=B8=D1=81=D1=82=D0=B5=D0=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=9D=D0=
+=B0=D0=B7=D0=BD=D0=B0=D1=87=D0=B5=D0=BD</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=90=D0=
+=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=
+</span></td>
+<td class=3D"confluenceTd">=D0=90=D0=B2=D1=82=D0=BE=D0=BC=D0=B0=D1=82=D0=B8=
+=D1=87=D0=B5=D1=81=D0=BA=D0=BE=D0=B5 =D0=B7=D0=B0=D0=BA=D1=80=D1=8B=D1=82=
+=D0=B8=D0=B5 =D1=83=D1=87=D0=B0=D1=81=D1=82=D0=BD=D0=B8=D0=BA=D0=BE=D0=B2 =
+=D0=BF=D1=80=D0=B8 =D0=B8=D1=81=D1=82=D0=B5=D1=87=D0=B5=D0=BD=D0=B8=D0=B8 =
+=D1=81=D1=80=D0=BE=D0=BA=D0=B0 =D0=BF=D1=80=D0=B8=D0=BD=D1=8F=D1=82=D0=B8=
+=D1=8F =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B9 =D0=B2 =D1=8D=D1=82=D0=B0=
+=D0=BF=D0=B5</td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D1=81=
+=D1=80=D0=BE=D0=BA <span class=3D"inline-comment-marker" data-ref=3D"09f4dc=
+80-dcb1-4f0e-874d-0bfd93ff33cd">=D1=8D=D1=82=D0=B0=D0=BF=D0=B0</span> =D0=
+=B8=D1=81=D1=82=D1=91=D0=BA;</span><br><span style=3D"color: rgb(0,51,102);=
+">2) =D1=83=D1=87=D0=B0=D1=81=D1=82=D0=BD=D0=B8=D0=BA =D0=B5=D1=89=D1=91 =
+=D0=BD=D0=B5 =D0=BF=D1=80=D0=B8=D0=BD=D1=8F=D0=BB =D1=80=D0=B5=D1=88=D0=B5=
+=D0=BD=D0=B8=D0=B5;</span><br><span style=3D"color: rgb(0,51,102);">3) =D1=
+=8D=D1=82=D0=B0=D0=BF =D0=B0=D0=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</span></td=
+>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=B7=
+=D0=B0=D0=BF=D0=B8=D1=81=D0=B0=D1=82=D1=8C =D0=B0=D0=B2=D1=82=D0=BE=D1=80=
+=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B5;</span><br><span style=3D"color: rgb(0=
+,51,102);">2) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D0=B7=D0=B0=
+=D0=B4=D0=B0=D1=87=D0=B0 =D0=B0=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=
+=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=B0=C2=BB</span></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">STAGE_ITER=
+ATION</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">CompleteIt=
+eration</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=
+=B8=D1=81=D1=82=D0=B5=D0=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=90=D0=
+=BA=D1=82=D0=B8=D0=B2=D0=BD=D0=B0</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=97=D0=
+=B0=D0=B2=D0=B5=D1=80=D1=88=D0=B5=D0=BD=D0=B0</span></td>
+<td class=3D"confluenceTd">=D0=90=D0=B2=D1=82=D0=BE=D0=BC=D0=B0=D1=82=D0=B8=
+=D1=87=D0=B5=D1=81=D0=BA=D0=BE=D0=B5 =D0=B7=D0=B0=D0=BA=D1=80=D1=8B=D1=82=
+=D0=B8=D0=B5 =D0=B8=D1=82=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D0=B8 =D0=BF=D1=80=
+=D0=B8 =D0=B8=D1=81=D1=82=D0=B5=D1=87=D0=B5=D0=BD=D0=B8=D0=B8 =D1=81=D1=80=
+=D0=BE=D0=BA=D0=B0 =D0=BF=D1=80=D0=B8=D0=BD=D1=8F=D1=82=D0=B8=D1=8F =D1=80=
+=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B9 =D0=B2 =D1=8D=D1=82=D0=B0=D0=BF=D0=B5<=
+/td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D1=8D=
+=D1=82=D0=B0=D0=BF =D0=B0=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=D0=B0=
+=D1=81=D0=BE=D0=B2=D0=B0=D0=BD</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=B7=
+=D0=B0=D1=84=D0=B8=D0=BA=D1=81=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =
+=D0=B7=D0=B0=D0=B2=D0=B5=D1=80=D1=88=D0=B5=D0=BD=D0=B8=D0=B5 =D0=B8=D1=82=
+=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D0=B8;</span><br><span style=3D"color: rgb(0=
+,51,102);">2) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D0=B8=D1=82=
+=D0=B5=D1=80=D0=B0=D1=86=D0=B8=D1=8F =D0=B7=D0=B0=D0=B2=D0=B5=D1=80=D1=88=
+=D0=B5=D0=BD=D0=B0=C2=BB</span></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">STAGE&nbsp=
+;</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">ActivateSt=
+age</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=
+=B8=D1=81=D1=82=D0=B5=D0=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=9E=D0=
+=B6=D0=B8=D0=B4=D0=B0=D0=B5=D1=82</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=90=D0=
+=BA=D1=82=D0=B8=D0=B2=D0=B5=D0=BD</span></td>
+<td class=3D"confluenceTd">=D0=90=D0=BA=D1=82=D0=B8=D0=B2=D0=B0=D1=86=D0=B8=
+=D1=8F =D1=81=D0=BB=D0=B5=D0=B4=D1=83=D1=8E=D1=89=D0=B5=D0=B3=D0=BE =D1=8D=
+=D1=82=D0=B0=D0=BF=D0=B0, =D0=B5=D1=81=D0=BB=D0=B8 =D0=B0=D0=B2=D1=82=D0=BE=
+=D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD=D0=BD=D1=8B=D0=
+=B9 =D1=8D=D1=82=D0=B0=D0=BF =D0=B1=D1=8B=D0=BB =D0=BD=D0=B5 =D0=BF=D0=BE=
+=D1=81=D0=BB=D0=B5=D0=B4=D0=BD=D0=B8=D0=BC</td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=B0=
+=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=
+=BD=D0=BD=D1=8B=D0=B9 =D1=8D=D1=82=D0=B0=D0=BF =D0=BD=D0=B5 =D0=BF=D0=BE=D1=
+=81=D0=BB=D0=B5=D0=B4=D0=BD=D0=B8=D0=B9;</span><br><span style=3D"color: rg=
+b(0,51,102);">2) =D0=B5=D1=81=D1=82=D1=8C =D1=81=D0=BB=D0=B5=D0=B4=D1=83=D1=
+=8E=D1=89=D0=B8=D0=B9 =D1=8D=D1=82=D0=B0=D0=BF</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D1=81=
+=D0=BE=D0=B7=D0=B4=D0=B0=D1=82=D1=8C =D0=B8=D1=82=D0=B5=D1=80=D0=B0=D1=86=
+=D0=B8=D1=8E =D1=81=D0=BB=D0=B5=D0=B4=D1=83=D1=8E=D1=89=D0=B5=D0=B3=D0=BE =
+=D1=8D=D1=82=D0=B0=D0=BF=D0=B0;</span><br><span style=3D"color: rgb(0,51,10=
+2);">2) =D0=BD=D0=B0=D0=B7=D0=BD=D0=B0=D1=87=D0=B8=D1=82=D1=8C =D0=B7=D0=B0=
+=D0=B4=D0=B0=D1=87=D0=B8;</span><br><span style=3D"color: rgb(0,51,102);">3=
+) =D1=81=D1=80=D0=BE=D0=BA;</span><br><span style=3D"color: rgb(0,51,102);"=
+>4) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D1=8D=D1=82=D0=B0=D0=
+=BF =D0=B0=D0=BA=D1=82=D0=B8=D0=B2=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BD=C2=
+=BB</span></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">PROCESS&nb=
+sp;</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">ProcessApp=
+roved</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=
+=B8=D1=81=D1=82=D0=B5=D0=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=92 =D0=
+=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81=D0=B5</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=
+=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD</span></td>
+<td class=3D"confluenceTd">=D0=90=D0=B2=D1=82=D0=BE=D0=BC=D0=B0=D1=82=D0=B8=
+=D1=87=D0=B5=D1=81=D0=BA=D0=BE=D0=B5 =D0=B7=D0=B0=D0=B2=D0=B5=D1=80=D1=88=
+=D0=B5=D0=BD=D0=B8=D0=B5 =D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81=D0=B0 =
+=D0=BF=D1=80=D0=B8 =D0=B8=D1=81=D1=82=D0=B5=D1=87=D0=B5=D0=BD=D0=B8=D0=B8 =
+=D1=81=D1=80=D0=BE=D0=BA=D0=B0 =D0=BF=D1=80=D0=B8=D0=BD=D1=8F=D1=82=D0=B8=
+=D1=8F =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B9 =D0=BD=D0=B0 =D0=BF=D0=BE=
+=D1=81=D0=BB=D0=B5=D0=B4=D0=BD=D0=B5=D0=BC =D1=8D=D1=82=D0=B0=D0=BF=D0=B5 (=
+=D0=B0=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=
+=B0=D0=BD=D0=BD=D0=BE=D0=BC)</td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=B0=
+=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=
+=BD=D0=BD=D1=8B=D0=B9 =D1=8D=D1=82=D0=B0=D0=BF =D0=BF=D0=BE=D1=81=D0=BB=D0=
+=B5=D0=B4=D0=BD=D0=B8=D0=B9;</span><br><span style=3D"color: rgb(0,51,102);=
+">2) =D0=B2=D1=81=D0=B5 =D1=8D=D1=82=D0=B0=D0=BF=D1=8B =D0=B7=D0=B0=D0=B2=
+=D0=B5=D1=80=D1=88=D0=B5=D0=BD=D1=8B, =D0=B2=D0=BA=D0=BB=D1=8E=D1=87=D0=B0=
+=D1=8F =D0=B0=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=
+=D0=B2=D0=B0=D0=BD=D0=BD=D1=8B=D0=B5;</span><br><span style=3D"color: rgb(0=
+,51,102);">3) =D1=8D=D1=82=D0=B0=D0=BF=D0=BE=D0=B2 =D1=81 =D0=B7=D0=B0=D0=
+=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F=D0=BC=D0=B8 =D0=BD=D0=B5=D1=82</spa=
+n></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=B7=
+=D0=B0=D1=84=D0=B8=D0=BA=D1=81=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =
+=D0=B7=D0=B0=D0=B2=D0=B5=D1=80=D1=88=D0=B5=D0=BD=D0=B8=D0=B5 =D0=BF=D1=80=
+=D0=BE=D1=86=D0=B5=D1=81=D1=81=D0=B0;</span><br><span style=3D"color: rgb(0=
+,51,102);">3) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D0=BF=D1=80=
+=D0=BE=D1=86=D0=B5=D1=81=D1=81 =D0=B7=D0=B0=D0=B2=D0=B5=D1=80=D1=88=D1=91=
+=D0=BD=C2=BB</span></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">PROCESS&nb=
+sp;</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">ProcessApp=
+rovedWithComments</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=
+=B8=D1=81=D1=82=D0=B5=D0=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=92 =D0=
+=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81=D0=B5</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=
+=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=BD =D1=81 =D0=B7=D0=B0=D0=
+=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F=D0=BC=D0=B8</span></td>
+<td class=3D"confluenceTd">=D0=90=D0=B2=D1=82=D0=BE=D0=BC=D0=B0=D1=82=D0=B8=
+=D1=87=D0=B5=D1=81=D0=BA=D0=BE=D0=B5 =D0=B7=D0=B0=D0=B2=D0=B5=D1=80=D1=88=
+=D0=B5=D0=BD=D0=B8=D0=B5 =D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81=D0=B0 =
+=D0=BF=D1=80=D0=B8 =D0=B8=D1=81=D1=82=D0=B5=D1=87=D0=B5=D0=BD=D0=B8=D0=B8 =
+=D1=81=D1=80=D0=BE=D0=BA=D0=B0 =D0=BF=D1=80=D0=B8=D0=BD=D1=8F=D1=82=D0=B8=
+=D1=8F =D1=80=D0=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B9 =D0=BD=D0=B0 =D0=BF=D0=BE=
+=D1=81=D0=BB=D0=B5=D0=B4=D0=BD=D0=B5=D0=BC =D1=8D=D1=82=D0=B0=D0=BF=D0=B5 (=
+=D0=B0=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=
+=B0=D0=BD=D0=BD=D0=BE=D0=BC)</td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=B0=
+=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=B2=D0=B0=D0=
+=BD=D0=BD=D1=8B=D0=B9 =D1=8D=D1=82=D0=B0=D0=BF =D0=BF=D0=BE=D1=81=D0=BB=D0=
+=B5=D0=B4=D0=BD=D0=B8=D0=B9;</span><br><span style=3D"color: rgb(0,51,102);=
+">2) =D0=B2=D1=81=D0=B5 =D1=8D=D1=82=D0=B0=D0=BF=D1=8B =D0=B7=D0=B0=D0=B2=
+=D0=B5=D1=80=D1=88=D0=B5=D0=BD=D1=8B, =D0=B2=D0=BA=D0=BB=D1=8E=D1=87=D0=B0=
+=D1=8F =D0=B0=D0=B2=D1=82=D0=BE=D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=
+=D0=B2=D0=B0=D0=BD=D0=BD=D1=8B=D0=B5;</span><br><span style=3D"color: rgb(0=
+,51,102);">3) =D0=B5=D1=81=D1=82=D1=8C =D1=8D=D1=82=D0=B0=D0=BF =D1=81 =D0=
+=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F=D0=BC=D0=B8</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=B7=
+=D0=B0=D1=84=D0=B8=D0=BA=D1=81=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =
+=D0=B7=D0=B0=D0=B2=D0=B5=D1=80=D1=88=D0=B5=D0=BD=D0=B8=D0=B5 =D0=BF=D1=80=
+=D0=BE=D1=86=D0=B5=D1=81=D1=81=D0=B0;</span><br><span style=3D"color: rgb(0=
+,51,102);">3) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D0=BF=D1=80=
+=D0=BE=D1=86=D0=B5=D1=81=D1=81 =D0=B7=D0=B0=D0=B2=D0=B5=D1=80=D1=88=D1=91=
+=D0=BD=C2=BB</span></td>
+</tr>
+<tr>
+<td class=3D"highlight-grey confluenceTd" colspan=3D"10" data-highlight-col=
+our=3D"grey">
+<p title=3D""><strong><span style=3D"color: rgb(0,51,102);">=D0=97=D0=B0=D0=
+=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D1=8F</span></strong></p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">REMARK</sp=
+an></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);"><code>Acti=
+vateRemark</code></span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=A3=D1=
+=87=D0=B0=D1=81=D1=82=D0=BD=D0=B8=D0=BA =C2=B7 =F0=9F=91=A4</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(23,43,77);">=D0=9D=D0=
+=BE=D0=B2=D0=BE=D0=B5</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);"><span clas=
+s=3D"inline-comment-marker" data-ref=3D"2886b76a-12e6-44d4-910d-ae4ce3296f4=
+9"><span style=3D"color: rgb(23,43,77);">=D0=90=D0=BA=D1=82=D1=83=D0=B0=D0=
+=BB=D1=8C=D0=BD=D0=BE=D0=B5</span></span></span></td>
+<td class=3D"confluenceTd">=D0=A1=D0=BE=D0=B7=D0=B4=D0=B0=D0=BD=D0=BE =D0=
+=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B5 =D0=BE=D1=82 =D0=BE=D1=
+=81=D0=BD=D0=BE=D0=B2=D0=BD=D0=BE=D0=B3=D0=BE =D1=81=D0=BE=D0=B3=D0=BB=D0=
+=B0=D1=81=D1=83=D1=8E=D1=89=D0=B5=D0=B3=D0=BE</td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=BF=
+=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=D1=82=D0=B5=D0=BB=D1=8C =E2=80=
+=94 =D0=BE=D1=81=D0=BD=D0=BE=D0=B2=D0=BD=D0=BE=D0=B9 =D1=81=D0=BE=D0=B3=D0=
+=BB=D0=B0=D1=81=D1=83=D1=8E=D1=89=D0=B8=D0=B9;</span><br><span style=3D"col=
+or: rgb(0,51,102);">2) =D0=BE=D1=81=D0=BD=D0=BE=D0=B2=D0=BD=D0=BE=D0=B9 =D0=
+=B5=D1=89=D1=91 =D0=BD=D0=B5 =D0=BF=D1=80=D0=B8=D0=BD=D1=8F=D0=BB =D1=80=D0=
+=B5=D1=88=D0=B5=D0=BD=D0=B8=D0=B5</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=B0=
+=D0=BA=D1=82=D0=B8=D0=B2=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D1=82=D1=8C =D0=B7=
+=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B5;</span><br><span style=3D"=
+color: rgb(0,51,102);">2) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=
+=D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B5 =D0=B0=D0=BA=D1=82=
+=D0=B8=D0=B2=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BD=D0=BE=C2=BB</span></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">REMARK</sp=
+an></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);"><code>Mark=
+NotRequired</code></span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=A3=D1=
+=87=D0=B0=D1=81=D1=82=D0=BD=D0=B8=D0=BA =C2=B7 =F0=9F=91=A4</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(23,43,77);">=D0=9D=D0=
+=BE=D0=B2=D0=BE=D0=B5</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(23,43,77);">=D0=9D=D0=
+=B5=D0=B0=D0=BA=D1=82=D1=83=D0=B0=D0=BB=D1=8C=D0=BD=D0=BE=D0=B5</span></td>
+<td class=3D"confluenceTd">=D0=9E=D1=81=D0=BD=D0=BE=D0=B2=D0=BD=D0=BE=D0=B9=
+ =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D1=83=D1=8E=D1=89=D0=B8=D0=B9 =D0=BF=
+=D1=80=D0=B8=D0=BD=D1=8F=D0=BB =D0=BD=D0=B5 =D0=B0=D0=BA=D1=82=D1=83=D0=B0=
+=D0=BB=D1=8C=D0=BD=D1=8B=D0=BC</td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=BF=
+=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=D1=82=D0=B5=D0=BB=D1=8C =E2=80=
+=94 =D0=BE=D1=81=D0=BD=D0=BE=D0=B2=D0=BD=D0=BE=D0=B9 =D1=81=D0=BE=D0=B3=D0=
+=BB=D0=B0=D1=81=D1=83=D1=8E=D1=89=D0=B8=D0=B9</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=BE=
+=D1=82=D0=BC=D0=B5=D1=82=D0=B8=D1=82=D1=8C =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=
+=D0=B0=D0=BD=D0=B8=D0=B5 =D0=BA=D0=B0=D0=BA =D0=BD=D0=B5 =D1=82=D1=80=D0=B5=
+=D0=B1=D1=83=D1=8E=D1=89=D0=B5=D0=B5 =D1=80=D0=B5=D0=B0=D0=BA=D1=86=D0=B8=
+=D0=B8;</span><br><span style=3D"color: rgb(0,51,102);">2) =D1=81=D0=BE=D0=
+=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=
+=BD=D0=B8=D0=B5 =D0=BD=D0=B5 =D1=82=D1=80=D0=B5=D0=B1=D1=83=D0=B5=D1=82=D1=
+=81=D1=8F=C2=BB</span></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">REMARK</sp=
+an></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);"><code>Auto=
+ProcessRemark</code></span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=A1=D0=
+=B8=D1=81=D1=82=D0=B5=D0=BC=D0=B0 =C2=B7 =E2=9A=99=EF=B8=8F</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(23,43,77);">=D0=9D=D0=
+=BE=D0=B2=D0=BE=D0=B5</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(23,43,77);">=D0=9D=D0=
+=B5=D0=B0=D0=BA=D1=82=D1=83=D0=B0=D0=BB=D1=8C=D0=BD=D0=BE=D0=B5</span></td>
+<td class=3D"confluenceTd">=D0=AD=D1=82=D0=B0=D0=BF =D0=B7=D0=B0=D0=BA=D1=
+=80=D1=8B=D0=BB=D1=81=D1=8F =D1=81=D0=BE=D0=B3=D0=BB=D0=B0=D1=81=D0=BE=D0=
+=B2=D0=B0=D0=BD=D0=BD=D1=8B=D0=BC, =D0=B0 =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=
+=B0=D0=BD=D0=B8=D1=8F =D0=BD=D0=B5 =D0=B1=D1=8B=D0=BB=D0=B8 =D0=BE=D0=B1=D1=
+=80=D0=B0=D0=B1=D0=BE=D1=82=D0=B0=D0=BD=D1=8B =D0=B4=D0=BE =D1=8D=D1=82=D0=
+=BE=D0=B3=D0=BE</td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D1=8D=
+=D1=82=D0=B0=D0=BF =D0=B7=D0=B0=D0=BA=D1=80=D1=8B=D1=82;</span><br><span st=
+yle=3D"color: rgb(0,51,102);">2) =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=
+=D0=B8=D0=B5 =D0=BD=D0=B5 =D0=B1=D1=8B=D0=BB=D0=BE =D0=B0=D0=BA=D1=82=D0=B8=
+=D0=B2=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BD=D0=BE</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=B0=
+=D0=B2=D1=82=D0=BE-=D0=BE=D0=B1=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=B0=D1=82=
+=D1=8C =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B5;</span><br><s=
+pan style=3D"color: rgb(0,51,102);">2) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=
+=D0=B5 =C2=AB=D0=B7=D0=B0=D0=BC=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B5 =D0=B0=
+=D0=B2=D1=82=D0=BE-=D0=BE=D0=B1=D1=80=D0=B0=D0=B1=D0=BE=D1=82=D0=B0=D0=BD=
+=D0=BE=C2=BB</span></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">REMARK</sp=
+an></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);"><code>Reso=
+lveRemark</code></span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=A3=D1=
+=87=D0=B0=D1=81=D1=82=D0=BD=D0=B8=D0=BA =C2=B7 =F0=9F=91=A4</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);"><span styl=
+e=3D"color: rgb(23,43,77);">=D0=90=D0=BA=D1=82=D1=83=D0=B0=D0=BB=D1=8C=D0=
+=BD=D0=BE=D0=B5</span></span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(23,43,77);">=D0=A3=D1=
+=81=D1=82=D1=80=D0=B0=D0=BD=D0=B5=D0=BD=D0=BE</span></td>
+<td class=3D"confluenceTd">=D0=98=D0=BD=D0=B8=D1=86=D0=B8=D0=B0=D1=82=D0=BE=
+=D1=80 =D1=83=D1=81=D1=82=D1=80=D0=B0=D0=BD=D0=B8=D0=BB =D0=B7=D0=B0=D0=BC=
+=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B5</td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=BF=
+=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=D1=82=D0=B5=D0=BB=D1=8C =E2=80=
+=94 =D0=B8=D0=BD=D0=B8=D1=86=D0=B8=D0=B0=D1=82=D0=BE=D1=80</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=BE=
+=D1=82=D0=BC=D0=B5=D1=82=D0=B8=D1=82=D1=8C =D0=B7=D0=B0=D0=BC=D0=B5=D1=87=
+=D0=B0=D0=BD=D0=B8=D0=B5 =D0=B8=D1=81=D0=BF=D1=80=D0=B0=D0=B2=D0=BB=D0=B5=
+=D0=BD=D0=BD=D1=8B=D0=BC;</span><br><span style=3D"color: rgb(0,51,102);">2=
+) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D0=B7=D0=B0=D0=BC=D0=B5=
+=D1=87=D0=B0=D0=BD=D0=B8=D0=B5 =D0=B8=D1=81=D0=BF=D1=80=D0=B0=D0=B2=D0=BB=
+=D0=B5=D0=BD=D0=BE=C2=BB</span></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd"><br></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">REMARK</sp=
+an></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);"><code>Reje=
+ctRemark</code></span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=A3=D1=
+=87=D0=B0=D1=81=D1=82=D0=BD=D0=B8=D0=BA =C2=B7 =F0=9F=91=A4</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);"><span styl=
+e=3D"color: rgb(23,43,77);">=D0=90=D0=BA=D1=82=D1=83=D0=B0=D0=BB=D1=8C=D0=
+=BD=D0=BE=D0=B5</span></span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">=D0=9E=D1=
+=82=D0=BA=D0=BB=D0=BE=D0=BD=D0=B5=D0=BD=D0=BE</span></td>
+<td class=3D"confluenceTd">=D0=98=D0=BD=D0=B8=D1=86=D0=B8=D0=B0=D1=82=D0=BE=
+=D1=80 =D0=BE=D1=82=D0=BA=D0=BB=D0=BE=D0=BD=D0=B8=D0=BB =D0=B7=D0=B0=D0=BC=
+=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B5</td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=BF=
+=D0=BE=D0=BB=D1=8C=D0=B7=D0=BE=D0=B2=D0=B0=D1=82=D0=B5=D0=BB=D1=8C =E2=80=
+=94 =D0=B8=D0=BD=D0=B8=D1=86=D0=B8=D0=B0=D1=82=D0=BE=D1=80;</span><br><span=
+ style=3D"color: rgb(0,51,102);">2) =D1=83=D0=BA=D0=B0=D0=B7=D0=B0=D0=BD=D0=
+=B0 =D0=BF=D1=80=D0=B8=D1=87=D0=B8=D0=BD=D0=B0 =D0=BE=D1=82=D0=BA=D0=BB=D0=
+=BE=D0=BD=D0=B5=D0=BD=D0=B8=D1=8F</span></td>
+<td class=3D"confluenceTd"><span style=3D"color: rgb(0,51,102);">1) =D0=BE=
+=D1=82=D0=BA=D0=BB=D0=BE=D0=BD=D0=B8=D1=82=D1=8C =D0=B7=D0=B0=D0=BC=D0=B5=
+=D1=87=D0=B0=D0=BD=D0=B8=D0=B5;</span><br><span style=3D"color: rgb(0,51,10=
+2);">2) =D1=81=D0=BE=D0=B1=D1=8B=D1=82=D0=B8=D0=B5 =C2=AB=D0=B7=D0=B0=D0=BC=
+=D0=B5=D1=87=D0=B0=D0=BD=D0=B8=D0=B5 =D0=BE=D1=82=D0=BA=D0=BB=D0=BE=D0=BD=
+=D0=B5=D0=BD=D0=BE=C2=BB</span></td>
+</tr>
+<tr>
+<td class=3D"highlight-#f4f5f7 confluenceTd" colspan=3D"10" data-highlight-=
+colour=3D"#f4f5f7">
+<p title=3D""><strong>=D0=A8=D0=B0=D0=B1=D0=BB=D0=BE=D0=BD=D1=8B</strong></=
+p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p>T-01</p></td>
+<td class=3D"confluenceTd">
+<p>TEMPLATE</p></td>
+<td class=3D"confluenceTd">
+<p>PublishTemplate</p></td>
+<td class=3D"confluenceTd">
+<p>=D0=90=D0=B4=D0=BC=D0=B8=D0=BD=D0=B8=D1=81=D1=82=D1=80=D0=B0=D1=82=D0=BE=
+=D1=80 =C2=B7 =F0=9F=91=A4</p></td>
+<td class=3D"confluenceTd">
+<p>=D0=A7=D0=B5=D1=80=D0=BD=D0=BE=D0=B2=D0=B8=D0=BA</p></td>
+<td class=3D"confluenceTd">
+<p><span class=3D"inline-comment-marker" data-ref=3D"1f095497-2b6c-4612-821=
+4-9a5df6f95187">=D0=9E=D0=BF=D1=83=D0=B1=D0=BB=D0=B8=D0=BA=D0=BE=D0=B2=D0=
+=B0=D0=BD</span></p></td>
+<td class=3D"confluenceTd">
+<p>=D0=9E=D0=BF=D1=83=D0=B1=D0=BB=D0=B8=D0=BA=D0=BE=D0=B2=D0=B0=D1=82=D1=8C=
+ =D0=B2=D0=B5=D1=80=D1=81=D0=B8=D1=8E =D1=88=D0=B0=D0=B1=D0=BB=D0=BE=D0=BD=
+=D0=B0</p></td>
+<td class=3D"confluenceTd">
+<p>AllMandatorySlotsValid: =D1=83 =D0=BA=D0=B0=D0=B6=D0=B4=D0=BE=D0=B3=D0=
+=BE =D0=BE=D0=B1=D1=8F=D0=B7=D0=B0=D1=82=D0=B5=D0=BB=D1=8C=D0=BD=D0=BE=D0=
+=B3=D0=BE =D1=81=D0=BB=D0=BE=D1=82=D0=B0 =D0=B5=D1=81=D1=82=D1=8C userId =
+=D0=B8=D0=BB=D0=B8 acceptableRoles ValidateTemplateStructure: =D0=BA=D0=BE=
+=D1=80=D1=80=D0=B5=D0=BA=D1=82=D0=BD=D0=B0=D1=8F =D1=81=D1=82=D1=80=D1=83=
+=D0=BA=D1=82=D1=83=D1=80=D0=B0 =D1=8D=D1=82=D0=B0=D0=BF=D0=BE=D0=B2 =D0=B8 =
+=D1=81=D0=BB=D0=BE=D1=82=D0=BE=D0=B2 =D0=B2=D0=B5=D1=80=D1=81=D0=B8=D1=8F =
+=D0=B2 DRAFT =D0=BE=D0=BF=D1=83=D0=B1=D0=BB=D0=B8=D0=BA=D0=BE=D0=B2=D0=B0=
+=D0=BD=D0=BD=D0=B0=D1=8F =D0=B2=D0=B5=D1=80=D1=81=D0=B8=D1=8F =D0=BD=D0=B5=
+=D0=B8=D0=B7=D0=BC=D0=B5=D0=BD=D1=8F=D0=B5=D0=BC=D0=B0: =D0=BF=D1=80=D0=B0=
+=D0=B2=D0=BA=D0=B0 =3D =D0=BD=D0=BE=D0=B2=D0=B0=D1=8F =D0=B2=D0=B5=D1=80=D1=
+=81=D0=B8=D1=8F</p></td>
+<td class=3D"confluenceTd">
+<p>ValidateTemplateStructure SetPublishedTimestamp event approval.config.pu=
+blished ConfigAuditEvent PUBLISHED</p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p>T-02</p></td>
+<td class=3D"confluenceTd">
+<p>TEMPLATE</p></td>
+<td class=3D"confluenceTd">
+<p>DeprecateTemplate</p></td>
+<td class=3D"confluenceTd">
+<p>=D0=90=D0=B4=D0=BC=D0=B8=D0=BD=D0=B8=D1=81=D1=82=D1=80=D0=B0=D1=82=D0=BE=
+=D1=80 =C2=B7 =F0=9F=91=A4</p></td>
+<td class=3D"confluenceTd">
+<p>=D0=9E=D0=BF=D1=83=D0=B1=D0=BB=D0=B8=D0=BA=D0=BE=D0=B2=D0=B0=D0=BD</p></=
+td>
+<td class=3D"confluenceTd">
+<p>=D0=A3=D1=81=D1=82=D0=B0=D1=80=D0=B5=D0=B2=D1=88=D0=B8=D0=B9</p></td>
+<td class=3D"confluenceTd">
+<p>=D0=A1=D0=BD=D1=8F=D1=82=D1=8C =D0=B2=D0=B5=D1=80=D1=81=D0=B8=D1=8E =D1=
+=81 =D0=BF=D1=83=D0=B1=D0=BB=D0=B8=D0=BA=D0=B0=D1=86=D0=B8=D0=B8: =D0=BD=D0=
+=BE=D0=B2=D1=8B=D0=B5 =D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81=D1=8B =D0=
+=BD=D0=B5 =D1=81=D0=BE=D0=B7=D0=B4=D0=B0=D1=8E=D1=82=D1=81=D1=8F, =D0=BD=D0=
+=B0=D1=87=D0=B0=D1=82=D1=8B=D0=B5 =D0=BF=D1=80=D0=BE=D0=B4=D0=BE=D0=BB=D0=
+=B6=D0=B0=D1=8E=D1=82=D1=81=D1=8F</p></td>
+<td class=3D"confluenceTd">
+<p>=D1=88=D0=B0=D0=B1=D0=BB=D0=BE=D0=BD PUBLISHED =D0=BF=D0=BE =D1=81=D0=BF=
+=D0=B5=D1=86=D0=B8=D1=84=D0=B8=D0=BA=D0=B0=D1=86=D0=B8=D0=B8 =E2=80=94 =D0=
+=BD=D0=B5=D1=82 =D0=B0=D0=BA=D1=82=D0=B8=D0=B2=D0=BD=D1=8B=D1=85 =D0=BF=D1=
+=80=D0=BE=D1=86=D0=B5=D1=81=D1=81=D0=BE=D0=B2 (=D1=81=D0=B5=D0=B9=D1=87=D0=
+=B0=D1=81 NoActiveProcesses =D0=BD=D0=B5 =D0=BF=D1=80=D0=BE=D0=B2=D0=B5=D1=
+=80=D1=8F=D0=B5=D1=82=D1=81=D1=8F) Fork &amp; Drain: =D0=BD=D0=B0=D1=87=D0=
+=B0=D1=82=D1=8B=D0=B5 =D0=BF=D1=80=D0=BE=D1=86=D0=B5=D1=81=D1=81=D1=8B =D0=
+=BF=D1=80=D0=BE=D0=B4=D0=BE=D0=BB=D0=B6=D0=B0=D1=8E=D1=82 =D0=BF=D0=BE =D1=
+=81=D0=BD=D0=B8=D0=BC=D0=BA=D1=83</p></td>
+<td class=3D"confluenceTd">
+<p>event approval.config.deprecated ConfigAuditEvent DEPRECATED</p></td>
+</tr>
+<tr>
+<td class=3D"confluenceTd">
+<p><br></p></td>
+<td class=3D"confluenceTd">
+<p>T-03</p></td>
+<td class=3D"confluenceTd">
+<p>TEMPLATE</p></td>
+<td class=3D"confluenceTd">
+<p>ArchiveTemplate</p></td>
+<td class=3D"confluenceTd">
+<p>=D0=90=D0=B4=D0=BC=D0=B8=D0=BD=D0=B8=D1=81=D1=82=D1=80=D0=B0=D1=82=D0=BE=
+=D1=80 =C2=B7 =F0=9F=91=A4</p></td>
+<td class=3D"confluenceTd">
+<p>=D0=A3=D1=81=D1=82=D0=B0=D1=80=D0=B5=D0=B2=D1=88=D0=B8=D0=B9</p></td>
+<td class=3D"confluenceTd">
+<p>=D0=90=D1=80=D1=85=D0=B8=D0=B2=D0=B8=D1=80=D0=BE=D0=B2=D0=B0=D0=BD</p></=
+td>
+<td class=3D"confluenceTd">
+<p>=D0=92=D1=8B=D0=B2=D0=B5=D1=81=D1=82=D0=B8 =D0=B2=D0=B5=D1=80=D1=81=D0=
+=B8=D1=8E =D0=B8=D0=B7 =D0=BE=D0=B1=D0=BE=D1=80=D0=BE=D1=82=D0=B0 =D0=BE=D0=
+=BA=D0=BE=D0=BD=D1=87=D0=B0=D1=82=D0=B5=D0=BB=D1=8C=D0=BD=D0=BE</p></td>
+<td class=3D"confluenceTd">
+<p>NoActiveProcesses: activeProcessCount =3D 0 =D1=88=D0=B0=D0=B1=D0=BB=D0=
+=BE=D0=BD DEPRECATED</p></td>
+<td class=3D"confluenceTd">
+<p>SetArchivedTimestamp ConfigAuditEvent ARCHIVED =D1=81=D0=BE=D0=B1=D1=8B=
+=D1=82=D0=B8=D1=8F =D0=B0=D1=80=D1=85=D0=B8=D0=B2=D0=B0=D1=86=D0=B8=D0=B8 =
+=D0=BD=D0=B5=D1=82: =D1=82=D0=B8=D0=BF =D0=BD=D0=B5 =D0=BE=D0=BF=D0=B8=D1=
+=81=D0=B0=D0=BD =D0=B2 =D0=BA=D0=BE=D0=BD=D1=82=D1=80=D0=B0=D0=BA=D1=82=D0=
+=B5</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><br></p>
+    </div>
+</body>
+</html>
+------=_Part_1388_1146571588.1794191827957--
